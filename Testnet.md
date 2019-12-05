@@ -10,9 +10,15 @@ You can visit a live-updating [dashboard of the current testnet state](https://a
 
 The following releases have been made to the testnet:
 
+* [testnet-1.16.6](/Agoric/agoric-sdk/tree/testnet-1.16.6) (2019-12-05T00:34:16Z):
+  - Transition to new `agoric-sdk` mostly-monorepo
+  - Move Zoe from ERTP to her own package
+
 * testnet-1.16.4 (2019-11-22T18:49:18Z):
   - [cosmic-swingset v0.11.0](/Agoric/cosmic-swingset/tree/v0.11.0)
     * Minor cleanups
+  - killed by planned upgrade
+    * height=188,942
 
 * testnet-1.16.3 (2019-11-08T20:32:53Z):
   - [cosmic-swingset v0.10.15](/Agoric/cosmic-swingset/tree/v0.10.15)
