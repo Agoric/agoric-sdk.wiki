@@ -10,9 +10,15 @@ You can visit a live-updating [dashboard of the current testnet state](https://a
 
 The following releases have been made to the testnet:
 
+* [testnet-1.16.7](/Agoric/agoric-sdk/tree/testnet-1.16.7) (2019-12-12T20:17:36Z):
+  - use new `@agoric/eventual-send` HandledPromise interface
+  - use a single timer vat initialization function
+
 * [testnet-1.16.6](/Agoric/agoric-sdk/tree/testnet-1.16.6) (2019-12-05T00:34:16Z):
   - Transition to new `agoric-sdk` mostly-monorepo
   - Move Zoe from ERTP to her own package
+  - killed by planned upgrade
+    * height=120,580
 
 * testnet-1.16.4 (2019-11-22T18:49:18Z):
   - [cosmic-swingset v0.11.0](/Agoric/cosmic-swingset/tree/v0.11.0)
