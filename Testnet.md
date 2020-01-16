@@ -11,6 +11,7 @@ You can visit a live-updating [dashboard of the current testnet state](https://a
 The following releases have been made to the testnet:
 
 * [testnet-1.16.8](/Agoric/agoric-sdk/tree/testnet-1.16.8) (2020-01-16T18:40:10Z):
+  - cosmos-sdk v0.37.5
   - improvements to external validator setup
 
 * [testnet-1.16.7](/Agoric/agoric-sdk/tree/testnet-1.16.7) (2019-12-12T20:17:36Z):
