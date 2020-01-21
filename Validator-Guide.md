@@ -11,20 +11,21 @@ git clone https://github.com/Agoric/agoric-sdk
 
 ### Testnet Status
 
-The latest testnet is `testnet-1.16.8`.  Network configuration is at https://testnet.agoric.com/network-config and Genesis file is at https://testnet.agoric.com/genesis.json
-
-There is currently no proposed new Testnet.
+| release | active | software version | genesis | network config |
+| --- | --- | --- | --- | --- |
+| `testnet-1.16.8` | current [[Testnet]] | unspecified | [genesis.json](https://testnet.agoric.com/genesis.json) | [network-config](https://testnet.agoric.com/network-config) |
+| ~~`testnet-1.16.9`~~ | ~~2020-01-29T18:00:00Z~~ | ~~`0.12.0`~~ | ~~[genesis.json](https://testnet.agoric.com/testnet-1.16.9/genesis.json)~~ | ~~[chain.json](https://testnet.agoric.com/testnet-1.16.9/chain.json)~~ |
 
 ### To join a given testnet release
 
-1. Check out the proposed or latest `testnet-*` tag (listed above):
+1. Check out the proposed or latest `testnet-*` release (listed above):
 ```sh
 cd agoric-sdk
 git fetch
-git checkout testnet-1.16.8 # fill out the appropriate version
+git checkout testnet-1.16.8 # fill out the appropriate release from above
 ```
-2. Follow the instructions in `README.md` to build the branch.
-3. Build the Cosmos SDK support.  You will need Golang 1.13 or later.
+2. Follow the instructions in `README.md` to build the release.
+3. Additionally, build the Cosmos SDK support.  You will need Golang 1.13 or later.
 ```sh
 cd packages/cosmic-swingset
 make
@@ -33,8 +34,8 @@ make
 ```sh
 sudo ln -sf $PWD/lib/ag-chain-cosmos /usr/local/bin/
 ```
-5. Test that the installed software version matches the version in the [[Testnet]] page.
+5. Test that the built software version matches the prescribed software version above.
 ```sh
-ag-chain-cosmos version --long
+ag-chain-cosmos version
 ```
 6. FIXME: Set up your validator.
