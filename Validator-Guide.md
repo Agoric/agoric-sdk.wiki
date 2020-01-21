@@ -39,3 +39,5 @@ sudo ln -sf $PWD/lib/ag-chain-cosmos /usr/local/bin/
 ag-chain-cosmos version
 ```
 6. FIXME: Set up your validator.
+
+NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.  By default, this is `$HOME/.ag-chain-cosmos/data`.
