@@ -1,10 +1,10 @@
 # Agoric Cosmos Testnet
 
-To get started, you need to [fill out a provisioning request for the testnet](https://testnet.agoric.com/).
+You can visit a live-updating [Testnet Block Explorer](https://explorer-testnet.agoric.com/).
+
+To get started as a user or validator, you need to [fill out a provisioning request for the testnet](https://testnet.agoric.com/).  Potential validators should take a look at the [Validator Guide].
 
 Be sure to upgrade your clients if they have detected that the testnet has been redeployed.  You can use the `--pull` option to one of the [`packages/cosmic-swingset/docker`](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/docker) scripts, or [pull from Git](/Agoric/agoric-sdk).  Notably, it is safe to upgrade your chain by rerunning `ag-setup-solo` at any time.
-
-You can visit a live-updating [dashboard of the current testnet state](https://app.logz.io/goto/30acbb9f4bf0236a661cbaa9cbc79a81?shareToken=214e407e-1d3b-4df8-ad31-87e2fa020c49).
 
 ## Release history
 
