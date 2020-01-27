@@ -4,21 +4,23 @@ Next, join the `agoric.testnet.validators` team on [Keybase](https://keybase.io)
 
 ## Set up your validator
 
-You will need a Linux box with a recent Node.js (11 or later) installed.  Clone the `agoric-sdk` repository.
+You will need a Linux box with a recent Node.js (11 or later) and Golang (1.13 or later) installed.  Clone the `agoric-sdk` repository.
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
 ```
 
 ### Testnet Status
 
-| release | active | software version | genesis | network config |
+CAVEAT: The testnets are prerelease software, intended to be used for testing the Agoric chain, not for production.
+
+| branch | active | software version | genesis | network config |
 | --- | --- | --- | --- | --- |
 | `testnet-1.16.8` | current [[Testnet]] | unspecified | [genesis.json](https://testnet.agoric.com/genesis.json) | [network-config](https://testnet.agoric.com/network-config) |
 | ~~`testnet-1.16.9`~~ | ~~2020-01-29T18:00:00Z~~ | ~~`0.12.0`~~ | ~~[genesis.json](https://testnet.agoric.com/testnet-1.16.9/genesis.json)~~ | ~~[chain.json](https://testnet.agoric.com/testnet-1.16.9/chain.json)~~ |
 
 ### To join a given testnet release
 
-1. Check out the proposed or latest `testnet-*` release (listed above):
+1. Check out the proposed or latest `testnet-*` branch (listed above):
 ```sh
 cd agoric-sdk
 git fetch
