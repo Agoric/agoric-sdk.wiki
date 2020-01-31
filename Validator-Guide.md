@@ -67,47 +67,191 @@ go version
 # Should return go version go1.13.4 linux/amd64
 ```
 
-## Set up your validator
+## Install Agoric SDK
 
-You will need a Linux box with a recent Node.js (11 or later) and Golang (1.13 or later) installed.  Clone the `agoric-sdk` repository.
+We’ll install the Agoric SDK using git clone. Note that, as of this writing on 2020-02-03, version `cosmic-swingset-0.11.3` is the correct version for the next testnet.  For future networks, please check the [Network Status section](#Network-Status).
+
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
+cd agoric-sdk
+git checkout cosmic-swingset-0.11.3
+yarn install
+yarn build
+(cd packages/cosmic-swingset && make)
 ```
 
-### Testnet Status
+Note that you will need to keep the `agoric-sdk` directory intact when running the validator, as it contains data files necessary for correct operation.
+
+To verify that Agoric has been built:
+
+```sh
+ag-chain-cosmos version --long
+
+name: '@agoric/cosmic-swingset'
+server_name: ag-chain-cosmos
+client_name: ag-cosmos-helper
+version: 0.11.3
+commit: d4af74fbc090383f9e2bdcd564a72f3a6433e164
+build_tags: ""
+go: go version go1.13.4 linux/amd64
+```
+
+# Configuring Your Node
+
+Next, we need to download the correct genesis file and sync our node with the Agoric testnet. To download the genesis file:
+
+```sh
+# First, get the network config for the current network.
+curl https://testnet.agoric.com/network-config > chain.json
+# Set chain name to the correct value
+eval chainName=`jq .chainName < chain.json`
+# Confirm value: should be something like testnet-1.16.9
+echo $chainName
+# Then initialize ag-chain-cosmos. Replace <your_moniker> with the public name of your node
+# NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
+# By default, this is `$HOME/.ag-chain-cosmos/data`.
+ag-chain-cosmos init --chain-id $chainName <your_moniker>
+# Download the genesis file
+curl https://testnet.agoric.com/$chainName/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
+```
+
+Next, we want to adjust some configurations. Add the peers from the network config:
+
+```
+# Set peers variable to the correct value
+peers=`jq '.peers | join(",")' < chain.json`
+# Confirm value, should be something like "077c58e4b207d02bbbb1b68d6e7e1df08ce18a8a@178.62.245.23:26656,..."
+echo $peers
+# Replace the persistent_peers value
+sed -i -e "s/^persistent_peers.*/persistent_peers = $peers/" ~/.ag-chain-cosmos/config/config.toml
+```
+
+# Syncing Your Node
+
+To sync our node, we will use `systemd`, which manages the Agoric Cosmos daemon and automatically restarts it in case of failure. To use `systemd`, we will create a service file. Be sure to replace `<your_user>` with the user on your server:
+
+```sh
+# Set bootstrap address
+eval bootstrapAddress=`jq .bootstrapAddress < chain.json`
+# Confirm value, should be something like cosmos1k20fp48na0cg4dfcz436ede0ejfy7xqh9euxpe
+echo $bootstrapAddress
+
+sudo tee /etc/systemd/system/ag-chain-cosmos.service > /dev/null <<EOF
+[Unit]
+Description=Agoric Cosmos daemon
+After=network-online.target
+
+[Service]
+User=<your_user>
+Environment=BOOT_ADDRESS=$bootAddress
+ExecStart=/home/<your_user>/go/bin/ag-chain-cosmos start
+Restart=on-failure
+RestartSec=3
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target
+EOF
+```
+
+To start syncing:
+
+```sh
+# Start the node
+sudo systemctl enable ag-chain-cosmos
+sudo systemctl start ag-chain-cosmos
+```
+
+To check on the status of syncing:
+
+```sh
+ag-cosmos-helper status --output json | jq '.sync_info'
+```
+
+This will give output like:
+
+```json
+{
+  "latest_block_hash": "6B87878277C9164006F2E7C544A27C2A4010D0107F436645BFE35BAEBE50CDF2",
+  "latest_app_hash": "010EF4A62021F88D097591D6A31906CF9E5FA4359DC523B535E3C411DC6010B1",
+  "latest_block_height": "233053",
+  "latest_block_time": "2020-01-31T22:12:45.006715122Z",
+  "catching_up": true
+}
+```
+
+The main thing to watch is that the block height is increasing. Once you are caught up with the chain, `catching_up` will become false. At that point, you can start using your node to create a validator.
+
+# Creating a Validator
+
+First, create a wallet, which will give you a private key / public key pair for your node.
+
+```
+# Replace <your-key-name> with a name for your key that you will remember
+kvcli keys add <your-key-name>
+# To see a list of wallets on your node
+kvcli keys list
+Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of KAVA tokens.
+
+You will need to tell this public key an Agoric admin on [Keybase](https://keybase.io) `agoric.testnet.validators` to receive `uagstake` tokens.  Once that is complete, you can view the tokens in your account:
+
+```sh
+# View the "coins" associated with your account.  The "uagstake" are the millionths of Agoric staking tokens
+ag-cosmos-helper query account `ag-cosmos-helper keys show -a <your-key-name>`
+```
+
+To see the options when creating a validator:
+
+```sh
+ag-cosmos-helper tx staking create-validator -h
+```
+
+An example of creating a validator with 50 agstake self-delegation and 10% commission:
+
+```sh
+# Set the chainName value again
+eval chainName=`curl https://testnet.agoric.com/network-config | jq .chainName`
+# Confirm value: should be something like testnet-1.16.9
+echo $chainName
+# Replace <key_name> with the key you created previously
+ag-cosmos-helper tx staking create-validator \
+--amount=50000000uagstake \
+--pubkey=$(ag-chain-cosmos tendermint show-validator) \
+--moniker="choose moniker" \
+--website="optional website for your validator"
+--details="optional details for your validator"
+--commission-rate="0.10" \
+--commission-max-rate="0.20" \
+--commission-max-change-rate="0.01" \
+--min-self-delegation="1" \
+--from=<key_name> \
+--chain-id=$chainName \
+--gas=auto
+--gas-adjustment=1.4
+```
+
+To check on the status of your validator:
+
+```sh
+ag-cosmos-helper status --output json | jq '.validator_info'
+```
+
+After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer:
+
+[explorer-testnet.agoric.com](https://explorer-testnet.agoric.com/).
+
+For technical questions and troubleshooting: `agoric.testnet.validators` on [Keybase](https://keybase.io).
+
+# Network Status
 
 CAVEAT: The testnets are prerelease software, intended to be used for testing the Agoric chain, not for production.
 
-| branch | active | software version | genesis | network config |
-| --- | --- | --- | --- | --- |
-| `testnet-1.16.8` | current [[Testnet]] | unspecified | [genesis.json](https://testnet.agoric.com/genesis.json) | [network-config](https://testnet.agoric.com/network-config) |
-| ~~`testnet-1.16.9`~~ | ~~2020-01-29T18:00:00Z~~ | ~~`0.12.0`~~ | ~~[genesis.json](https://testnet.agoric.com/testnet-1.16.9/genesis.json)~~ | ~~[chain.json](https://testnet.agoric.com/testnet-1.16.9/chain.json)~~ |
-
-### To join a given testnet release
-
-1. Check out the proposed or latest `testnet-*` branch (listed above):
-```sh
-cd agoric-sdk
-git fetch
-git checkout testnet-1.16.8 # fill out the appropriate release from above
-```
-2. Follow the instructions in `README.md` to build the release.
-3. Additionally, build the Cosmos SDK support.  You will need Golang 1.13 or later.
-```sh
-cd packages/cosmic-swingset
-make
-```
-4. Symlink the entry points somewhere you can find them.
-```sh
-sudo ln -sf $PWD/lib/ag-chain-cosmos /usr/local/bin/
-```
-5. Test that the built software version matches the prescribed software version above.
-```sh
-ag-chain-cosmos version
-```
-6. FIXME: Set up your validator.
-
-NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.  By default, this is `$HOME/.ag-chain-cosmos/data`.
+| active | software version (Git tag) | genesis | network config |
+| --- | --- | --- | --- |
+| current [[Testnet]] | `testnet-1.16.8` | [genesis.json](https://testnet.agoric.com/testnet-1.16.8/genesis.json) | [network-config](https://testnet.agoric.com/network-config) |
+| 2020-02-05T18:00:00Z | `cosmic-swingset-0.11.3` | [genesis.json](https://testnet.agoric.com/testnet-1.16.9/genesis.json) | [chain.json](https://testnet.agoric.com/testnet-1.16.9/chain.json) |
 
 ---
+*Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
+
 This work, ["Agoric Validator Guide"](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide), is a derivative of ["Validating Kava Mainnet"](https://medium.com/kava-labs/validating-kava-mainnet-72fa1b6ea579) by [Kevin Davis](https://medium.com/@kevin_35106), used under [CC BY](http://creativecommons.org/licenses/by/4.0/). "Agoric Validator Guide" is licensed under [CC BY](http://creativecommons.org/licenses/by/4.0/) by [Agoric](https://agoric.com/).  It was extensively modified to make relevant to the Agoric Cosmos Chain.
