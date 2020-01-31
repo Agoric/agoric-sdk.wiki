@@ -193,7 +193,7 @@ kvcli keys add <your-key-name>
 kvcli keys list
 Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of KAVA tokens.
 
-You will need to tell this public key an Agoric admin on [Keybase](https://keybase.io) `agoric.testnet.validators` to receive `uagstake` tokens.  Once that is complete, you can view the tokens in your account:
+You will need to tell this public key an Agoric admin on [Keybase](https://keybase.io) `agoric.testnet.validators` to receive `uagstake` (formerly `stake`) tokens.  Once that is complete, you can view the tokens in your account:
 
 ```sh
 # View the "coins" associated with your account.  The "uagstake" are the millionths of Agoric staking tokens
@@ -248,7 +248,7 @@ CAVEAT: The testnets are prerelease software, intended to be used for testing th
 
 | active | software version (Git tag) | genesis | network config |
 | --- | --- | --- | --- |
-| current [[Testnet]] | `testnet-1.16.8` | [genesis.json](https://testnet.agoric.com/testnet-1.16.8/genesis.json) | [network-config](https://testnet.agoric.com/network-config) |
+| current [[Testnet]] | `testnet-1.16.8` | [genesis.json](https://testnet.agoric.com/genesis.json) | [network-config](https://testnet.agoric.com/network-config) |
 | 2020-02-05T18:00:00Z | `cosmic-swingset-0.11.3` | [genesis.json](https://testnet.agoric.com/testnet-1.16.9/genesis.json) | [chain.json](https://testnet.agoric.com/testnet-1.16.9/chain.json) |
 
 ---
