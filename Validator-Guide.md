@@ -4,7 +4,7 @@ Before beginning, you should announce your intent to [join the testnet](https://
 
 ## Caveats
 
-The Agoric Testnet is still under active development, and should not be used for production storage of value.  Please wait until our "Mainnet" before doing any transactions outside of research and testing.
+The Agoric Testnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" before doing any transactions outside of research and testing.
 
 Note also that this is a minimal guide and does not cover more advanced topics like [sentry node architecture](https://github.com/bitfishlabs/cosmos-validator-design) and [double-signing protection](https://github.com/tendermint/kms). It is strongly recommended that any parties considering validating do additional research.
 
@@ -12,7 +12,7 @@ Note also that this is a minimal guide and does not cover more advanced topics l
 
 ## Prerequisites
 
-You should select an all-purpose server with at least 4 GB of RAM, good connectivity, and a solid state drive with at sufficient disk space. Storage requirements are discussed further in the section below. In addition, you’ll need to open port **26656** to connect to the Agoric peer-to-peer network. As the usage of the blockchain grows, the server requirements may increase as well, so you should have a plan for updating your server as well.
+You should select an all-purpose server with at least 4 GB of RAM, good connectivity, and a solid-state drive with at sufficient disk space. Storage requirements are discussed further in the section below. In addition, you’ll need to open port **26656** to connect to the Agoric peer-to-peer network. As the usage of the blockchain grows, the server requirements may increase as well, so you should have a plan for updating your server as well.
 
 ### Storage
 
@@ -25,26 +25,28 @@ The monthly storage requirements for a node are as follows. These are estimated 
 The Agoric platform currently uses Node.js (version 11 or higher) to evaluate Javascript smart contracts.  See [Node.js download instructions](https://nodejs.org/en/download/) for details.  In this example, we will be installing Node.js on a fresh install of Ubuntu 18.04:
 
 ```sh
+# Download the nodesource PPA for Node.js
+curl https://deb.nodesource.com/setup_12.sh | sudo bash
+
+# Download the Yarn repository configuration
+# See instructions on https://legacy.yarnpkg.com/en/docs/install/
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+
 # Update ubuntu
 sudo apt update
 sudo apt upgrade -y
 
-# Download the nodesource PPA
-curl https://deb.nodesource.com/setup_12.sh | sudo bash
-
-# Install from nodesource package repository
-sudo apt install nodejs=12.*
+# Install Node.js, Yarn, and build tools
+# Install jq for formatting of JSON data
+sudo apt install nodejs=12.* yarn build-essential jq -y
 ```
 
 ## Install Go
 
-Agoric's Cosmos integration is built using Go and requires Go version 1.13+. In this example, we will be installing Go on a fresh install of Ubuntu 18.04:
+Agoric's Cosmos integration is built using Go and requires Go version 1.13+. In this example, we will be installing Go on the above Ubuntu 18.04 with Node.js installed:
 
 ```sh
-# Install packages necessary to run go
-# Install jq for pretty formatting command line outputs
-sudo apt install build-essential jq -y
-
 # Install go
 wget https://dl.google.com/go/go1.13.4.linux-amd64.tar.gz
 sudo tar -xvf go1.13.4.linux-amd64.tar.gz
@@ -69,20 +71,24 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using git clone. Note that, as of this writing on 2020-02-03, version `cosmic-swingset-0.11.3` is the correct version for the next testnet.  For future networks, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-03, version `cosmic-swingset-0.11.3` is the correct version for the next testnet.  For future networks, please check the [Network Status section](#Network-Status).
 
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
 cd agoric-sdk
 git checkout cosmic-swingset-0.11.3
+
+# Install and build Agoric Javascript packages
 yarn install
 yarn build
+
+# Install and build Agoric Cosmos SDK support
 (cd packages/cosmic-swingset && make)
 ```
 
 Note that you will need to keep the `agoric-sdk` directory intact when running the validator, as it contains data files necessary for correct operation.
 
-To verify that Agoric has been built:
+To verify that Agoric Cosmos support has been built:
 
 ```sh
 ag-chain-cosmos version --long
@@ -115,7 +121,7 @@ ag-chain-cosmos init --chain-id $chainName <your_moniker>
 curl https://testnet.agoric.com/$chainName/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
 ```
 
-Next, we want to adjust some configurations. Add the peers from the network config:
+Next, we want to adjust the validator configuration to add the peers from the network config:
 
 ```
 # Set peers variable to the correct value
@@ -165,7 +171,7 @@ sudo systemctl start ag-chain-cosmos
 To check on the status of syncing:
 
 ```sh
-ag-cosmos-helper status --output json | jq '.sync_info'
+ag-cosmos-helper status --output json | jq .sync_info
 ```
 
 This will give output like:
@@ -186,21 +192,24 @@ The main thing to watch is that the block height is increasing. Once you are cau
 
 First, create a wallet, which will give you a private key / public key pair for your node.
 
-```
+```sh
 # Replace <your-key-name> with a name for your key that you will remember
-kvcli keys add <your-key-name>
+ag-cosmos-helper keys add <your-key-name>
 # To see a list of wallets on your node
-kvcli keys list
-Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of KAVA tokens.
+ag-cosmos-helper keys list
+```
 
-You will need to tell this public key an Agoric admin on [Keybase](https://keybase.io) `agoric.testnet.validators` to receive `uagstake` (formerly `stake`) tokens.  Once that is complete, you can view the tokens in your account:
+Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.
+
+You will need to tell this public key to an Agoric admin on [Keybase](https://keybase.io) `agoric.testnet.validators` to receive `uagstake` (formerly `stake`) tokens.  Once that is complete, you can view the tokens in your account:
 
 ```sh
-# View the "coins" associated with your account.  The "uagstake" are the millionths of Agoric staking tokens
-ag-cosmos-helper query account `ag-cosmos-helper keys show -a <your-key-name>`
+# View the tokens ("coins") currently deposited in your account.
+# The "uagstake" tokens are millionths of Agoric staking tokens
+ag-cosmos-helper query account `ag-cosmos-helper keys show -a <your-key-name>` --output json | jq .value.coins
 ```
 
-To see the options when creating a validator:
+After you verify that you have at least 1 agstake (*1000000uagstake*), you can see the options when creating a validator:
 
 ```sh
 ag-cosmos-helper tx staking create-validator -h
@@ -215,19 +224,19 @@ eval chainName=`curl https://testnet.agoric.com/network-config | jq .chainName`
 echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx staking create-validator \
---amount=50000000uagstake \
---pubkey=$(ag-chain-cosmos tendermint show-validator) \
---moniker="choose moniker" \
---website="optional website for your validator"
---details="optional details for your validator"
---commission-rate="0.10" \
---commission-max-rate="0.20" \
---commission-max-change-rate="0.01" \
---min-self-delegation="1" \
---from=<key_name> \
---chain-id=$chainName \
---gas=auto
---gas-adjustment=1.4
+  --amount=50000000uagstake \
+  --pubkey=$(ag-chain-cosmos tendermint show-validator) \
+  --moniker="choose moniker" \
+  --website="optional website for your validator"
+  --details="optional details for your validator"
+  --commission-rate="0.10" \
+  --commission-max-rate="0.20" \
+  --commission-max-change-rate="0.01" \
+  --min-self-delegation="1" \
+  --from=<key_name> \
+  --chain-id=$chainName \
+  --gas=auto \
+  --gas-adjustment=1.4
 ```
 
 To check on the status of your validator:
