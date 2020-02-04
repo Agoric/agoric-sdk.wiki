@@ -8,6 +8,19 @@ The Agoric Testnet is still under active development, and should not be used for
 
 Note also that this is a minimal guide and does not cover more advanced topics like [sentry node architecture](https://github.com/bitfishlabs/cosmos-validator-design) and [double-signing protection](https://github.com/tendermint/kms). It is strongly recommended that any parties considering validating do additional research.
 
+## Network Status
+
+You can browse the current testnet at an Agoric block explorer:
+
+* [explorer-testnet.agoric.com](https://explorer-testnet.agoric.com/).
+
+From `testnet.agoric.com`, you can find the current [`chain.json`](https://testnet.agoric.com/current/chain.json) and [`genesis.json`](https://testnet.agoric.com/current/genesis.json).
+
+| launch | software version | Git branch/tag |
+| --- | --- | --- |
+| current | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) |
+| 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) |
+
 # Installing an Agoric Validator
 
 ## Prerequisites
@@ -69,7 +82,7 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-05, version `testnet-1.16.9` is the correct version for the current testnet.  For future networks, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-05, Git branch `testnet-1.16.9` is the correct branch for the current testnet.  For future networks, please check the [Network Status section](#Network-Status).
 
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
@@ -86,7 +99,7 @@ yarn build
 
 Note that you will need to keep the `agoric-sdk` directory intact when running the validator, as it contains data files necessary for correct operation.
 
-To verify that Agoric Cosmos support has been built:
+To verify that Agoric Cosmos support has been built, check especially the `version` matches the software version described in the [Network Status section](#Network-Status):
 
 ```sh
 ag-chain-cosmos version --long
@@ -94,10 +107,11 @@ ag-chain-cosmos version --long
 name: '@agoric/cosmic-swingset'
 server_name: ag-chain-cosmos
 client_name: ag-cosmos-helper
-version: 0.11.3
-commit: de7248741811f1ae91db17554bae59bc1e7ee2b3
+version: 0.11.4
+commit: f387287c861b5b77137071b8ee2fff3208ec159f
 build_tags: ""
 go: go version go1.13.4 linux/amd64
+
 ```
 
 # Configuring Your Node
@@ -253,20 +267,9 @@ To check on the status of your validator:
 ag-cosmos-helper status --output json | jq '.validator_info'
 ```
 
-After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer:
-
-* [explorer-testnet.agoric.com](https://explorer-testnet.agoric.com/).
+After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer (in the [Network Status section](#Network-Status)).
 
 For technical questions and troubleshooting: `agoric.testnet.validators` on [Keybase](https://keybase.io).
-
-# Network Status
-
-CAVEAT: The testnets are prerelease software, intended to be used for testing the Agoric chain, not for production.
-
-| launch | software version (Git branch) | genesis | network config |
-| --- | --- | --- | --- |
-| current [[Testnet]] | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) | [genesis.json](https://testnet.agoric.com/genesis.json) | [network-config](https://testnet.agoric.com/network-config) |
-| 2020-02-05T18:00:00Z | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) | *see above after launch* | *see above* |
 
 ---
 *Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
