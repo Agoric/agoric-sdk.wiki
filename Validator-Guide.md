@@ -18,7 +18,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag |
 | --- | --- | --- |
-| current | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) |
+| 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) |
 | 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) |
 
 # Installing an Agoric Validator
