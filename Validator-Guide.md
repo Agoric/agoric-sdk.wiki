@@ -26,7 +26,7 @@ The Agoric platform currently uses Node.js (version 11 or higher) to evaluate Ja
 
 ```sh
 # Download the nodesource PPA for Node.js
-curl https://deb.nodesource.com/setup_12.sh | sudo bash
+curl https://deb.nodesource.com/setup_12.x | sudo bash
 
 # Download the Yarn repository configuration
 # See instructions on https://legacy.yarnpkg.com/en/docs/install/
@@ -48,18 +48,16 @@ Agoric's Cosmos integration is built using Go and requires Go version 1.13+. In 
 
 ```sh
 # Install go
-wget https://dl.google.com/go/go1.13.4.linux-amd64.tar.gz
-sudo tar -xvf go1.13.4.linux-amd64.tar.gz
-sudo mv go /usr/local
+curl https://dl.google.com/go/go1.13.4.linux-amd64.tar.gz | sudo tar -C/usr/local -zxvf -
 
 # Update environment variables to include go
-cat <<EOF >>~/.profile
+cat <<EOF >>$HOME/.profile
 export GOROOT=/usr/local/go
 export GOPATH=$HOME/go
 export GO111MODULE=on
 export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin
 EOF
-source ~/.profile
+source $HOME/.profile
 ```
 
 To verify that Go is installed:
@@ -71,12 +69,12 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-03, version `cosmic-swingset-0.11.3` is the correct version for the next testnet.  For future networks, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-05, version `testnet-1.16.9` is the correct version for the current testnet.  For future networks, please check the [Network Status section](#Network-Status).
 
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
 cd agoric-sdk
-git checkout cosmic-swingset-0.11.3
+git checkout testnet-1.16.9
 
 # Install and build Agoric Javascript packages
 yarn install
@@ -97,7 +95,7 @@ name: '@agoric/cosmic-swingset'
 server_name: ag-chain-cosmos
 client_name: ag-cosmos-helper
 version: 0.11.3
-commit: d4af74fbc090383f9e2bdcd564a72f3a6433e164
+commit: de7248741811f1ae91db17554bae59bc1e7ee2b3
 build_tags: ""
 go: go version go1.13.4 linux/amd64
 ```
@@ -129,7 +127,7 @@ peers=`jq '.peers | join(",")' < chain.json`
 # Confirm value, should be something like "077c58e4b207d02bbbb1b68d6e7e1df08ce18a8a@178.62.245.23:26656,..."
 echo $peers
 # Replace the persistent_peers value
-sed -i -e "s/^persistent_peers.*/persistent_peers = $peers/" ~/.ag-chain-cosmos/config/config.toml
+sed -i -e "s/^persistent_peers.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
 ```
 
 # Syncing Your Node
@@ -142,15 +140,15 @@ eval bootstrapAddress=`jq .bootstrapAddress < chain.json`
 # Confirm value, should be something like cosmos1k20fp48na0cg4dfcz436ede0ejfy7xqh9euxpe
 echo $bootstrapAddress
 
-sudo tee /etc/systemd/system/ag-chain-cosmos.service > /dev/null <<EOF
+sudo tee <<EOF >/dev/null /etc/systemd/system/ag-chain-cosmos.service
 [Unit]
 Description=Agoric Cosmos daemon
 After=network-online.target
 
 [Service]
-User=<your_user>
-Environment=BOOT_ADDRESS=$bootAddress
-ExecStart=/home/<your_user>/go/bin/ag-chain-cosmos start
+User=$USER
+Environment=BOOT_ADDRESS=$bootstrapAddress
+ExecStart=$HOME/go/bin/ag-chain-cosmos start
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=4096
@@ -158,6 +156,9 @@ LimitNOFILE=4096
 [Install]
 WantedBy=multi-user.target
 EOF
+
+# Check the contents of the file, especially User, Environment and ExecStart lines
+cat /etc/systemd/system/ag-chain-cosmos.service
 ```
 
 To start syncing:
@@ -174,7 +175,14 @@ To check on the status of syncing:
 ag-cosmos-helper status --output json | jq .sync_info
 ```
 
-This will give output like:
+If this command fails with:
+```
+ERROR: Status: Post http://localhost:26657: dial tcp [::1]:26657: connect: connection refused
+```
+
+then you should run `sudo journalctl -u ag-chain-cosmos` and diagnose the failure.
+
+Otherwise, this will give output like:
 
 ```json
 {
@@ -247,7 +255,7 @@ ag-cosmos-helper status --output json | jq '.validator_info'
 
 After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer:
 
-[explorer-testnet.agoric.com](https://explorer-testnet.agoric.com/).
+* [explorer-testnet.agoric.com](https://explorer-testnet.agoric.com/).
 
 For technical questions and troubleshooting: `agoric.testnet.validators` on [Keybase](https://keybase.io).
 
