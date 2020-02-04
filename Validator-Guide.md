@@ -255,10 +255,10 @@ For technical questions and troubleshooting: `agoric.testnet.validators` on [Key
 
 CAVEAT: The testnets are prerelease software, intended to be used for testing the Agoric chain, not for production.
 
-| active | software version (Git tag) | genesis | network config |
+| launch | software version (Git branch) | genesis | network config |
 | --- | --- | --- | --- |
 | current [[Testnet]] | `testnet-1.16.8` | [genesis.json](https://testnet.agoric.com/genesis.json) | [network-config](https://testnet.agoric.com/network-config) |
-| 2020-02-05T18:00:00Z | `cosmic-swingset-0.11.3` | [genesis.json](https://testnet.agoric.com/testnet-1.16.9/genesis.json) | [chain.json](https://testnet.agoric.com/testnet-1.16.9/chain.json) |
+| 2020-02-05T18:00:00Z | `testnet-1.16.9` | *see above after launch* | *see above* |
 
 ---
 *Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
