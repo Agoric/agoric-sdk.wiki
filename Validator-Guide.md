@@ -60,7 +60,10 @@ sudo apt install nodejs=12.* yarn build-essential jq -y
 Agoric's Cosmos integration is built using Go and requires Go version 1.13+. In this example, we will be installing Go on the above Ubuntu 18.04 with Node.js installed:
 
 ```sh
-# Install go
+# First remove any existing old Go installation
+sudo rm -rf /usr/local/go
+
+# Install correct Go version
 curl https://dl.google.com/go/go1.13.4.linux-amd64.tar.gz | sudo tar -C/usr/local -zxvf -
 
 # Update environment variables to include go
