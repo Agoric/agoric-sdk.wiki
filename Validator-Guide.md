@@ -119,7 +119,7 @@ go: go version go1.13.4 linux/amd64
 
 # Configuring Your Node
 
-Next, we need to download the correct genesis file and sync our node with the Agoric testnet. To download the genesis file:
+Next, we need to download the up-to-date genesis file and sync our node with the Agoric testnet:
 
 ```sh
 # First, get the network config for the current network.
@@ -133,7 +133,7 @@ echo $chainName
 # By default, this is `$HOME/.ag-chain-cosmos/data`.
 ag-chain-cosmos init --chain-id $chainName <your_moniker>
 # Download the genesis file
-curl https://testnet.agoric.com/$chainName/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
+curl https://testnet.agoric.com/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
 ```
 
 Next, we want to adjust the validator configuration to add the peers from the network config:
