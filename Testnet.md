@@ -12,6 +12,7 @@ The following releases have been made to the testnet:
 
 * [testnet-1.16.9](/Agoric/agoric-sdk/tree/testnet-1.16.9) (2020-02-05T18:05:51Z):
   - Zoe 0.2.0
+  - staking token is now `uagstake`, that is millionths of `agstake`
 
 * [testnet-1.16.8](/Agoric/agoric-sdk/tree/testnet-1.16.8) (2020-01-16T18:40:10Z):
   - cosmos-sdk v0.37.5
