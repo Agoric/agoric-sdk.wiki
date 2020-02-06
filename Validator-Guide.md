@@ -1,6 +1,6 @@
 # Introduction
 
-Before beginning, you should announce your intent to [join the testnet](https://testnet.agoric.com/).  Also, join the `agoric.testnet.validators` team on [Keybase](https://keybase.io) where you can contact the Agoric team and discuss issues relevant to validators.
+Before beginning, you should announce your intent to [join the testnet](https://testnet.agoric.com/).  Also, join the `agoric.support#validators` channel on [Keybase](https://keybase.io) where you can contact the Agoric team and discuss issues relevant to validators.
 
 ## Caveats
 
@@ -226,7 +226,7 @@ ag-cosmos-helper keys list
 
 Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.
 
-You will need to tell this public key to an Agoric admin on [Keybase](https://keybase.io) `agoric.testnet.validators` to receive `uagstake` (formerly `stake`) tokens.  Once that is complete, you can view the tokens in your account:
+You will need to tell this public key to an Agoric admin on [Keybase](https://keybase.io) `agoric.support#validators` to request `uagstake` (formerly `stake`) tokens, and to be added to `agoric.testnet.validators`.  Once that is complete, you can view the tokens in your account:
 
 ```sh
 # View the tokens ("coins") currently deposited in your account.
@@ -272,7 +272,7 @@ ag-cosmos-helper status --output json | jq '.validator_info'
 
 After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer (in the [Network Status section](#Network-Status)).
 
-For technical questions and troubleshooting: `agoric.testnet.validators` on [Keybase](https://keybase.io).
+For technical questions and troubleshooting: `agoric.support#validators` on [Keybase](https://keybase.io).
 
 ---
 *Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
