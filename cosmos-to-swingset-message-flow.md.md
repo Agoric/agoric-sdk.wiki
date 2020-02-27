@@ -15,7 +15,7 @@
 * [`toSwingSet0`](https://github.com/Agoric/agoric-sdk/blob/cosmic-swingset-v0.11.4/packages/cosmic-swingset/lib/ag-chain-cosmos#L132) starts swingset, if necessary, then calls `deliverInbound()`
   * that's for messages in transactions
   * `BeginBlock` follows a similar pathway and langes on `deliverStartBlock()`
-* [`deliverInbound()`] dispatches into [`lib/launch-chain` line 113](https://github.com/Agoric/agoric-sdk/blob/cosmic-swingset-v0.11.4/packages/cosmic-swingset/lib/launch-chain.js#L113)
+* `deliverInbound()` dispatches into [`lib/launch-chain` line 113](https://github.com/Agoric/agoric-sdk/blob/cosmic-swingset-v0.11.4/packages/cosmic-swingset/lib/launch-chain.js#L113)
 * that calls a method on the Mailbox device (`md.deliverInbound`) which might add a delivery to the kernel run-queue
 * if so:
   * it calls [`turnCrank()`](https://github.com/Agoric/agoric-sdk/blob/cosmic-swingset-v0.11.4/packages/cosmic-swingset/lib/launch-chain.js#L85), which uses `controller.run()` to cycle the kernel run-queue to completion
