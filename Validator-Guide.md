@@ -165,7 +165,7 @@ After=network-online.target
 [Service]
 User=$USER
 Environment=BOOT_ADDRESS=$bootstrapAddress
-ExecStart=$HOME/go/bin/ag-chain-cosmos start
+ExecStart=$HOME/go/bin/ag-chain-cosmos start --pruning=nothing
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=4096
