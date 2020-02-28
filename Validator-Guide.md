@@ -86,7 +86,7 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-03-02, Git branch `testnet-1.17.0` is the correct branch for the current testnet.  For future networks, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-27, Git branch `testnet-1.16.9` is the correct branch for the current testnet.  The examples below show how to get prepared for the next testnet, `testnet-1.17.0`, due to be deployed on 2020-03-02.  For network timelines, please check the [Network Status section](#Network-Status).
 
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
