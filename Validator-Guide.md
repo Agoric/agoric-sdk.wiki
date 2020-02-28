@@ -18,7 +18,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag |
 | --- | --- | --- |
-| 2020-02-28T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) |
+| 2020-03-02T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) |
 | 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) |
 | 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) |
 
@@ -86,7 +86,7 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-28, Git branch `testnet-1.17.0` is the correct branch for the current testnet.  For future networks, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-03-02, Git branch `testnet-1.17.0` is the correct branch for the current testnet.  For future networks, please check the [Network Status section](#Network-Status).
 
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
