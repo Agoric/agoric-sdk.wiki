@@ -18,8 +18,9 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag |
 | --- | --- | --- |
-| 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) |
+| 2020-02-27T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) |
 | 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) |
+| 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) |
 
 # Installing an Agoric Validator
 
@@ -85,12 +86,12 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-05, Git branch `testnet-1.16.9` is the correct branch for the current testnet.  For future networks, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-28, Git branch `testnet-1.17.0` is the correct branch for the current testnet.  For future networks, please check the [Network Status section](#Network-Status).
 
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
 cd agoric-sdk
-git checkout testnet-1.16.9
+git checkout testnet-1.17.0
 
 # Install and build Agoric Javascript packages
 yarn install
@@ -110,8 +111,8 @@ ag-chain-cosmos version --long
 name: '@agoric/cosmic-swingset'
 server_name: ag-chain-cosmos
 client_name: ag-cosmos-helper
-version: 0.11.4
-commit: f387287c861b5b77137071b8ee2fff3208ec159f
+version: 0.12.0
+commit: 272c169f4ab2c4226583861d0d291ec50f32cace
 build_tags: ""
 go: go version go1.13.4 linux/amd64
 
@@ -126,7 +127,7 @@ Next, we need to download the up-to-date genesis file and sync our node with the
 curl https://testnet.agoric.com/network-config > chain.json
 # Set chain name to the correct value
 eval chainName=`jq .chainName < chain.json`
-# Confirm value: should be something like testnet-1.16.9
+# Confirm value: should be something like testnet-1.17.0
 echo $chainName
 # Then initialize ag-chain-cosmos. Replace <your_moniker> with the public name of your node
 # NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
@@ -245,7 +246,7 @@ An example of creating a validator with 50 agstake self-delegation and 10% commi
 ```sh
 # Set the chainName value again
 eval chainName=`curl https://testnet.agoric.com/network-config | jq .chainName`
-# Confirm value: should be something like testnet-1.16.9
+# Confirm value: should be something like testnet-1.17.0
 echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx staking create-validator \
@@ -275,6 +276,6 @@ After you have completed this guide, your validator should be up and ready to re
 For technical questions and troubleshooting: `agoric.support#validators` on [Keybase](https://keybase.io).
 
 ---
-*Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
+*Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
 
 This work, ["Agoric Validator Guide"](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide), is a derivative of ["Validating Kava Mainnet"](https://medium.com/kava-labs/validating-kava-mainnet-72fa1b6ea579) by [Kevin Davis](https://medium.com/@kevin_35106), used under [CC BY](http://creativecommons.org/licenses/by/4.0/). "Agoric Validator Guide" is licensed under [CC BY](http://creativecommons.org/licenses/by/4.0/) by [Agoric](https://agoric.com/).  It was extensively modified to make relevant to the Agoric Cosmos Chain.
