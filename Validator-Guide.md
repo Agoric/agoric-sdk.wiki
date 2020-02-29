@@ -114,9 +114,10 @@ client_name: ag-cosmos-helper
 version: 0.12.0
 commit: bea74bcb45ffb91ec233cac4a3cb13e749509463
 build_tags: ""
-go: go version go1.13.4 linux/amd64
-
+go: go version go1.13.4 linux/amd64]
 ```
+
+If the software version does not match, then please check your `$PATH` to ensure the correct `ag-chain-cosmos` is running.
 
 # Configuring Your Node
 
