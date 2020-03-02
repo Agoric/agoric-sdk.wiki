@@ -146,7 +146,7 @@ peers=`jq '.peers | join(",")' < chain.json`
 # Confirm value, should be something like "077c58e4b207d02bbbb1b68d6e7e1df08ce18a8a@178.62.245.23:26656,..."
 echo $peers
 # Replace the persistent_peers value
-sed -i -e "s/^persistent_peers.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
+sed -i -e "s/^persistent_peers ?=.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
 ```
 
 # Syncing Your Node
