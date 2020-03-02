@@ -233,7 +233,7 @@ You will need to tell this public key to an Agoric admin on [Keybase](https://ke
 ```sh
 # View the tokens ("coins") currently deposited in your account.
 # The "uagstake" tokens are millionths of Agoric staking tokens
-ag-cosmos-helper query account `ag-cosmos-helper keys show -a <your-key-name>` --output json | jq .value.coins
+ag-cosmos-helper query bank balances `ag-cosmos-helper keys show -a <your-key-name>`
 ```
 
 After you verify that you have at least 1 agstake (*1000000uagstake*), you can see the options when creating a validator:
