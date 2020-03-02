@@ -10,7 +10,7 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 
 The following releases have been made to the testnet:
 
-* [testnet-1.17.0](/Agoric/agoric-sdk/tree/testnet-1.17.0) (2020-03-02T19:01:54):
+* [testnet-1.17.0](/Agoric/agoric-sdk/tree/testnet-1.17.0) (2020-03-02T19:01:54Z):
   - Zoe 0.2.1
   - Cosmos SDK upgraded to ibc-alpha
   - pixel demo is removed (to be later rewritten as a dApp)
