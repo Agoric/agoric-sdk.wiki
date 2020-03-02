@@ -252,6 +252,7 @@ echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx staking create-validator \
   --amount=50000000uagstake \
+  --broadcast-mode=block \
   --pubkey=$(ag-chain-cosmos tendermint show-validator) \
   --moniker="choose moniker" \
   --website="optional website for your validator"
