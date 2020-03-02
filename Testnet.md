@@ -15,6 +15,21 @@ The following releases have been made to the testnet:
   - Cosmos SDK upgraded to ibc-alpha
   - pixel demo is removed (to be later rewritten as a dApp)
   - preliminary metering implementation for Zoe and spawner contracts
+  - keyring format has changed - run `SOLO_NAME=... docker/ag-setup-solo --destroy` if you are getting the following error:
+```
+ failed exec: Error: Command failed: ag-cosmos-helper tx swingset deliver --keyring-backend=test cosmos<YOUR-OLD-KEY-ADDRESS> @/tmp/ag-solo-cosmos-deliver.<SOME-SUFFIX> --gas=auto --gas-adjustment=1.05 --from=ag-solo -ojson --broadcast-mode=block --yes --chain-id=testnet-1.17.0 --output=json --node=tcp://<SOME-IP-ADDRESS>:26657 --home=/usr/src/agoric-sdk/packages/cosmic-swingset/solo/<SOLO_NAME>/ag-cosmos-helper-statedir
+
+    at ChildProcess.exithandler (child_process.js:295:12)
+    at ChildProcess.emit (events.js:209:13)
+    at ChildProcess.EventEmitter.emit (domain.js:476:20)
+    at maybeClose (internal/child_process.js:1021:16)
+    at Process.ChildProcess._handle.onexit (internal/child_process.js:283:5) {
+  killed: false,
+  code: 1,
+  signal: null,
+  cmd: 'ag-cosmos-helper tx swingset deliver --keyring-backend=test cosmos<YOUR-OLD-KEY-ADDRESS> @/tmp/ag-solo-cosmos-deliver.<SOME-SUFFIX> --gas=auto --gas-adjustment=1.05 --from=ag-solo -ojson --broadcast-mode=block --yes --chain-id=testnet-1.17.0 --output=json --node=tcp://<SOME-IP-ADDRESS>:26657 --home=/usr/src/agoric-sdk/packages/cosmic-swingset/solo/<SOLO_NAME>/ag-cosmos-helper-statedir'
+}
+```
 
 * [testnet-1.16.9](/Agoric/agoric-sdk/tree/testnet-1.16.9) (2020-02-05T18:05:51Z):
   - Zoe 0.2.0
