@@ -12,7 +12,7 @@ Note also that this is a minimal guide and does not cover more advanced topics l
 
 You can browse the current testnet at an Agoric block explorer:
 
-* [explorer-testnet.agoric.com](https://explorer-testnet.agoric.com/).
+* [explorer.testnet.agoric.com](https://explorer.testnet.agoric.com/).
 
 From `testnet.agoric.com`, you can find the current [`chain.json`](https://testnet.agoric.com/current/chain.json) and [`genesis.json`](https://testnet.agoric.com/current/genesis.json).
 
