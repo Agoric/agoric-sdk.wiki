@@ -1,6 +1,6 @@
 # Agoric Cosmos Testnet
 
-You can visit a live-updating [Testnet Block Explorer](https://explorer-testnet.agoric.com/).
+You can visit a live-updating [Testnet Block Explorer](https://explorer.testnet.agoric.com/).
 
 To get started as a user or validator, you need to [fill out a provisioning request for the testnet](https://testnet.agoric.com/).  Potential validators should take a look at the [[Validator Guide]].
 
@@ -9,6 +9,11 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 ## Release history
 
 The following releases have been made to the testnet:
+
+* [testnet-2.0.1](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) (2020-04-03T18:09:25Z):
+  - Enforce semantic versioning for testnet releases
+  - Zoe 0.3.0
+  - Beginnings of dynamic IBC support (Cosmos SDK upgraded to latest ibc-alpha with opaque IBC packets)
 
 * [testnet-1.17.0](/Agoric/agoric-sdk/tree/testnet-1.17.0) (2020-03-02T19:01:54Z):
   - Zoe 0.2.1
@@ -30,6 +35,8 @@ The following releases have been made to the testnet:
   cmd: 'ag-cosmos-helper tx swingset deliver --keyring-backend=test cosmos<YOUR-OLD-KEY-ADDRESS> @/tmp/ag-solo-cosmos-deliver.<SOME-SUFFIX> --gas=auto --gas-adjustment=1.05 --from=ag-solo -ojson --broadcast-mode=block --yes --chain-id=testnet-1.17.0 --output=json --node=tcp://<SOME-IP-ADDRESS>:26657 --home=/usr/src/agoric-sdk/packages/cosmic-swingset/solo/<SOLO_NAME>/ag-cosmos-helper-statedir'
 }
 ```
+  - killed by planned upgrade
+    * height=486,599
 
 * [testnet-1.16.9](/Agoric/agoric-sdk/tree/testnet-1.16.9) (2020-02-05T18:05:51Z):
   - Zoe 0.2.0
