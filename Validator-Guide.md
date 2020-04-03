@@ -113,7 +113,7 @@ name: '@agoric/cosmic-swingset'
 server_name: ag-chain-cosmos
 client_name: ag-cosmos-helper
 version: 0.14.1
-commit: <something>
+commit: 7d0e1312aa36f5cfba5b927676a1b0a154bb97a2
 build_tags: ""
 go: go version go1.13.4 linux/amd64]
 ```
