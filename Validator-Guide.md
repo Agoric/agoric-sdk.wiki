@@ -18,6 +18,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag |
 | --- | --- | --- |
+| 2020-04-30T18:00:00Z | `@agoric/cosmic-swingset@0.16.0-alpha.0` | [`@agoric/sdk@2.2.0-alpha.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0-alpha.0)
 | 2020-04-03T18:00:00Z | `@agoric/cosmic-swingset@0.14.1` | [`@agoric/sdk@2.0.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1)
 | 2020-03-02T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) |
 | 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) |
@@ -159,7 +160,7 @@ To sync our node, we will use `systemd`, which manages the Agoric Cosmos daemon 
 ```sh
 # Set bootstrap address
 eval bootstrapAddress=`jq .bootstrapAddress < chain.json`
-# Confirm value, should be something like cosmos1k20fp48na0cg4dfcz436ede0ejfy7xqh9euxpe
+# Confirm value, should be something like agoric1k20fp48na0cg4dfcz436ede0ejfy7xqh9euxpe
 echo $bootstrapAddress
 
 sudo tee <<EOF >/dev/null /etc/systemd/system/ag-chain-cosmos.service
