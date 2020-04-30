@@ -10,10 +10,15 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 
 The following releases have been made to the testnet:
 
+* [testnet-2.2.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) (2020-04-30T19:05:50Z:
+  - Zoe 0.5.0
+
 * [testnet-2.0.1](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) (2020-04-03T18:09:25Z):
   - Enforce semantic versioning for testnet releases
   - Zoe 0.4.0
   - Beginnings of dynamic IBC support (Cosmos SDK upgraded to latest ibc-alpha with opaque IBC packets)
+  - killed by planned upgrade
+    * height=411,760
 
 * [testnet-1.17.0](/Agoric/agoric-sdk/tree/testnet-1.17.0) (2020-03-02T19:01:54Z):
   - Zoe 0.2.1
