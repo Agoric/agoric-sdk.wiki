@@ -88,12 +88,12 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-27, Git branch `testnet-1.17.0` is the correct branch for the current testnet.  The examples below show how to get prepared for the next testnet, `@agoric/sdk@2.0.1`, due to be deployed on 2020-04-03.  For network timelines, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-27, Git branch `@agoric/sdk@2.0.1` is the correct branch for the current testnet.  The examples below show how to get prepared for the next testnet, `@agoric/sdk@2.2.0-alpha.0`, due to be deployed on 2020-04-30.  For network timelines, please check the [Network Status section](#Network-Status).
 
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
 cd agoric-sdk
-git checkout @agoric/sdk@2.0.1
+git checkout @agoric/sdk@2.2.0-alpha.0
 
 # Install and build Agoric Javascript packages
 yarn install
@@ -113,7 +113,7 @@ ag-chain-cosmos version --long
 name: '@agoric/cosmic-swingset'
 server_name: ag-chain-cosmos
 client_name: ag-cosmos-helper
-version: 0.14.1
+version: 0.15.0
 commit: 7d0e1312aa36f5cfba5b927676a1b0a154bb97a2
 build_tags: ""
 go: go version go1.13.4 linux/amd64]
