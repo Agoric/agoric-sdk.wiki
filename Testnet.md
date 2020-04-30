@@ -10,7 +10,7 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 
 The following releases have been made to the testnet:
 
-* [testnet-2.2.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) (2020-04-30T19:05:50Z:
+* [testnet-2.2.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) (2020-04-30T19:05:50Z):
   - Zoe 0.5.0
 
 * [testnet-2.0.1](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) (2020-04-03T18:09:25Z):
