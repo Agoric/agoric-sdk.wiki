@@ -158,6 +158,8 @@ sed -i -e 's/^\(timeout_broadcast_tx_commit *=\).*/\1 "20s"/' $HOME/.ag-chain-co
 
 To sync our node, we will use `systemd`, which manages the Agoric Cosmos daemon and automatically restarts it in case of failure. To use `systemd`, we will create a service file. Be sure to replace `<your_user>` with the user on your server:
 
+NOTE: Also set the BOOT_ADDRESS environment variable properly, or your node will not start.
+
 ```sh
 # Set bootstrap address
 eval bootstrapAddress=`jq .bootstrapAddress < chain.json`
