@@ -16,13 +16,14 @@ You can browse the current testnet at an Agoric block explorer:
 
 From `testnet.agoric.com`, you can find the current [`chain.json`](https://testnet.agoric.com/current/chain.json) and [`genesis.json`](https://testnet.agoric.com/current/genesis.json).
 
-| launch | software version | Git branch/tag |
-| --- | --- | --- |
-| 2020-04-30T18:00:00Z | `@agoric/cosmic-swingset@0.16.0-alpha.0` | [`@agoric/sdk@2.2.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0)
-| 2020-04-03T18:00:00Z | `@agoric/cosmic-swingset@0.14.1` | [`@agoric/sdk@2.0.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1)
-| 2020-03-02T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) |
-| 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) |
-| 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) |
+| launch | software version | Git branch/tag | Git commit hash |
+| --- | --- | --- | --- |
+| 2020-05-04T03:00:00Z | `@agoric/cosmic-swingset@0.16.0` | [`@agoric/sdk@2.3.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) | 534d1a65d79f9dd176cc670f374c9de2cd081a7e
+| 2020-04-30T18:00:00Z | `@agoric/cosmic-swingset@0.16.0-alpha.0` | [`@agoric/sdk@2.2.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) | ec705b4ee32effa5c25a23a211dc8a5f84c5497c
+| 2020-04-03T18:00:00Z | `@agoric/cosmic-swingset@0.14.1` | [`@agoric/sdk@2.0.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) | 7d0e1312aa36f5cfba5b927676a1b0a154bb97a2
+| 2020-03-02T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) | df5edec195bc85c8c333f0240f7b3a13d29b74e8
+| 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) | 025636f08dd18bbb16a88d8b4afd2a1d19e13b0f
+| 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) | cf627258476bbee4a297082048f6f5784e2e04fc
 
 # Installing an Agoric Validator
 
@@ -38,7 +39,7 @@ The monthly storage requirements for a node are as follows. These are estimated 
 
 ## Install Node.js
 
-The Agoric platform currently uses Node.js (version 11 or higher) to evaluate Javascript smart contracts.  See [Node.js download instructions](https://nodejs.org/en/download/) for details.  In this example, we will be installing Node.js on a fresh install of Ubuntu 18.04:
+The Agoric platform currently uses Node.js (version 12.16.1 or higher) to evaluate Javascript smart contracts.  See [Node.js download instructions](https://nodejs.org/en/download/) for details.  In this example, we will be installing Node.js on a fresh install of Ubuntu 18.04:
 
 ```sh
 # Download the nodesource PPA for Node.js
@@ -88,12 +89,12 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`. Note that, as of this writing on 2020-02-27, Git branch `@agoric/sdk@2.0.1` is the correct branch for the current testnet.  The examples below show how to get prepared for the next testnet, `@agoric/sdk@2.2.0`, due to be deployed on 2020-04-30.  For network timelines, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`.  For network timelines and the correct branch to use, please check the [Network Status section](#Network-Status).
 
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
 cd agoric-sdk
-git checkout @agoric/sdk@2.2.0
+git checkout <GIT-BRANCH>
 
 # Install and build Agoric Javascript packages
 yarn install
@@ -113,8 +114,8 @@ ag-chain-cosmos version --long
 name: '@agoric/cosmic-swingset'
 server_name: ag-chain-cosmos
 client_name: ag-cosmos-helper
-version: 0.15.0
-commit: 7d0e1312aa36f5cfba5b927676a1b0a154bb97a2
+version: <SOFTWARE-VERSION>
+commit: <GIT-COMMIT>
 build_tags: ""
 go: go version go1.13.4 linux/amd64]
 ```
@@ -130,7 +131,7 @@ Next, we need to download the up-to-date genesis file and sync our node with the
 curl https://testnet.agoric.com/network-config > chain.json
 # Set chain name to the correct value
 eval chainName=`jq .chainName < chain.json`
-# Confirm value: should be something like testnet-1.17.0
+# Confirm value: should be something like testnet-X.Y.Z
 echo $chainName
 # Then initialize ag-chain-cosmos. Replace <your_moniker> with the public name of your node
 # NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
