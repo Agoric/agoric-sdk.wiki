@@ -10,8 +10,15 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 
 The following releases have been made to the testnet:
 
+* [testnet-2.3.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) (2020-05-04T03:04:16Z):
+  - Zoe 0.6.0
+  - Integrated dynamic IBC
+
 * [testnet-2.2.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) (2020-04-30T19:05:50Z):
   - Zoe 0.5.0
+  - killed by planned upgrade
+    * height=51,423
+    * Some validators were seeing issues: https://github.com/Agoric/agoric-sdk/issues/1044
 
 * [testnet-2.0.1](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) (2020-04-03T18:09:25Z):
   - Enforce semantic versioning for testnet releases
