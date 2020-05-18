@@ -131,7 +131,7 @@ Next, we need to download the up-to-date genesis file and sync our node with the
 # First, get the network config for the current network.
 curl https://testnet.agoric.com/network-config > chain.json
 # Set chain name to the correct value
-eval chainName=`jq .chainName < chain.json`
+chainName=`jq -r .chainName < chain.json`
 # Confirm value: should be something like testnet-X.Y.Z
 echo $chainName
 # Then initialize ag-chain-cosmos. Replace <your_moniker> with the public name of your node
@@ -163,7 +163,7 @@ NOTE: Also set the BOOT_ADDRESS environment variable properly, or your node will
 
 ```sh
 # Set bootstrap address
-eval bootstrapAddress=`jq .bootstrapAddress < chain.json`
+bootstrapAddress=`jq -r .bootstrapAddress < chain.json`
 # Confirm value, should be something like agoric1k20fp48na0cg4dfcz436ede0ejfy7xqh9euxpe
 echo $bootstrapAddress
 
@@ -278,7 +278,7 @@ ag-cosmos-helper tx staking create-validator \
 To check on the status of your validator:
 
 ```sh
-ag-cosmos-helper status --output json | jq '.validator_info'
+ag-cosmos-helper status --output json | jq .validator_info
 ```
 
 After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer (in the [Network Status section](#Network-Status)).
