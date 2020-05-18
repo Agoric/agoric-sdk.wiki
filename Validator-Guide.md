@@ -18,6 +18,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag | Git commit hash |
 | --- | --- | --- | --- |
+| 2020-05-19T18:00:00Z | `@agoric/cosmic-swingset@0.18.0` | [`@agoric/sdk@2.5.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) | 4cbbf2146ff4b47eaffd1bdf22f3fde8f184cc38
 | 2020-05-04T03:00:00Z | `@agoric/cosmic-swingset@0.16.0` | [`@agoric/sdk@2.3.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) | 534d1a65d79f9dd176cc670f374c9de2cd081a7e
 | 2020-04-30T18:00:00Z | `@agoric/cosmic-swingset@0.16.0-alpha.0` | [`@agoric/sdk@2.2.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) | ec705b4ee32effa5c25a23a211dc8a5f84c5497c
 | 2020-04-03T18:00:00Z | `@agoric/cosmic-swingset@0.14.1` | [`@agoric/sdk@2.0.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) | 7d0e1312aa36f5cfba5b927676a1b0a154bb97a2
