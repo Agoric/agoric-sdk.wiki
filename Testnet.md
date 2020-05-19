@@ -10,7 +10,7 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 
 The following releases have been made to the testnet:
 
-* [testnet-2.5.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) (2020-05-19T18:31:52Z):
+* [testnet-2.5.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) (2020-05-19T18:40:19Z):
   - End of [hackathon-2020-04](/Agoric/agoric-sdk/tree/hackathon-2020-04) branch
 
 * [testnet-2.3.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) (2020-05-04T03:04:16Z):
