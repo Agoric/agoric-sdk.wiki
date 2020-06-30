@@ -18,6 +18,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag | Git commit hash |
 | --- | --- | --- | --- |
+| 2020-07-01T18:00:00Z | `@agoric/cosmic-swingset@0.19.0` | [`@agoric/sdk@2.6.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.6.0) | 1c70fa3855c7b067a8ea12b61f46a5e5526d627d
 | 2020-05-19T18:00:00Z | `@agoric/cosmic-swingset@0.18.0` | [`@agoric/sdk@2.5.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) | 4cbbf2146ff4b47eaffd1bdf22f3fde8f184cc38
 | 2020-05-04T03:00:00Z | `@agoric/cosmic-swingset@0.16.0` | [`@agoric/sdk@2.3.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) | 534d1a65d79f9dd176cc670f374c9de2cd081a7e
 | 2020-04-30T18:00:00Z | `@agoric/cosmic-swingset@0.16.0-alpha.0` | [`@agoric/sdk@2.2.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) | ec705b4ee32effa5c25a23a211dc8a5f84c5497c
@@ -51,7 +52,7 @@ curl https://deb.nodesource.com/setup_12.x | sudo bash
 curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 
-# Update ubuntu
+# Update Ubuntu
 sudo apt update
 sudo apt upgrade -y
 
@@ -151,8 +152,8 @@ peers=`jq '.peers | join(",")' < chain.json`
 echo $peers
 # Replace the persistent_peers value
 sed -i -e "s/^persistent_peers *=.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
-# Replace the timeout_broadcast_tx_commit value with 20s (default was 10s)
-sed -i -e 's/^\(timeout_broadcast_tx_commit *=\).*/\1 "20s"/' $HOME/.ag-chain-cosmos/config/config.toml
+# Replace the timeout_commit value with 2s (default was 5s)
+sed -i -e 's/^\(timeout_commit *=\).*/\1 "2s"/' $HOME/.ag-chain-cosmos/config/config.toml
 ```
 
 # Syncing Your Node
