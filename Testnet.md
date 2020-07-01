@@ -10,8 +10,14 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 
 The following releases have been made to the testnet:
 
+* [testnet-2.6.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.6.0) (2020-07-01T18:02:50Z):
+  - Integrated Zoe 0.7.0, and many more updates
+  - block cadence changed from 5s to 2s
+
 * [testnet-2.5.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) (2020-05-19T18:40:19Z):
   - End of [hackathon-2020-04](/Agoric/agoric-sdk/tree/hackathon-2020-04) branch
+  - killed by planned upgrade
+    * height=652,660
 
 * [testnet-2.3.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) (2020-05-04T03:04:16Z):
   - Zoe 0.6.0
