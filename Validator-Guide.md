@@ -189,6 +189,12 @@ EOF
 cat /etc/systemd/system/ag-chain-cosmos.service
 ```
 
+If you decide to run from the console, you will need to do the following to set `BOOT_ADDRESS` correctly:
+
+```sh
+BOOT_ADDRESS=$bootstrapAddress ag-chain-cosmos start --pruning=nothing
+```
+
 To start syncing:
 
 ```sh
