@@ -37,7 +37,7 @@ You should select an all-purpose server with at least 4 GB of RAM, good connecti
 
 The monthly storage requirements for a node are as follows. These are estimated values based on experience but should serve as a good guide:
 
-* A full testnet node grows at the rate of ~5GB/month.
+* With the current block cadence of 2 seconds/block, a full testnet node grows at the rate of ~30GB/month (approximately 1GB/day).
 
 ## Install Node.js
 
