@@ -41,7 +41,7 @@ The monthly storage requirements for a node are as follows. These are estimated 
 
 ## Install Node.js
 
-The Agoric platform currently uses Node.js (version 12.16.1 or higher) to evaluate Javascript smart contracts.  See [Node.js download instructions](https://nodejs.org/en/download/) for details.  In this example, we will be installing Node.js on a fresh install of Ubuntu 18.04:
+The Agoric platform currently uses Node.js (version 12.14.1 or higher) to evaluate Javascript smart contracts.  See [Node.js download instructions](https://nodejs.org/en/download/) for details.  In this example, we will be installing Node.js on a fresh install of Ubuntu 20.04:
 
 ```sh
 # Download the nodesource PPA for Node.js
@@ -63,7 +63,7 @@ sudo apt install nodejs=12.* yarn build-essential jq -y
 
 ## Install Go
 
-Agoric's Cosmos integration is built using Go and requires Go version 1.13+. In this example, we will be installing Go on the above Ubuntu 18.04 with Node.js installed:
+Agoric's Cosmos integration is built using Go and requires Go version 1.13+. In this example, we will be installing Go on the above Ubuntu 20.04 with Node.js installed:
 
 ```sh
 # First remove any existing old Go installation
