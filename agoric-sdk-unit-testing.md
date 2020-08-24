@@ -73,10 +73,10 @@ A rough mapping from `tape` to AVA is:
 | t.notEqual/isNot/not      | not                     |
 | t.deepEqual/deepEquals    | deepEqual               |
 | t.notDeepEqual            | notDeepEqual            |
-| t.throws(fn, str/regexp)  | throws(fn, { message: }) |
+| t.throws(fn, str/regexp)  | throws(fn, { message:/etc }) |
 | t.match                   | regex                   |
 | t.doesNotMatch            | notRegex                |
-| t.rejects(p,exp,msg)      | throwsAsync(fn/p,EXP)   |
+| t.rejects(p,exp,msg)      | throwsAsync(fn/p, { message:/etc })   |
 
 Some notable differences:
 
