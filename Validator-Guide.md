@@ -178,7 +178,7 @@ After=network-online.target
 [Service]
 User=$USER
 Environment=BOOT_ADDRESS=$bootstrapAddress
-ExecStart=$HOME/go/bin/ag-chain-cosmos start --pruning=nothing
+ExecStart=$HOME/go/bin/ag-chain-cosmos start
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=4096
@@ -194,7 +194,7 @@ cat /etc/systemd/system/ag-chain-cosmos.service
 If you decide to run from the console, you will need to do the following to set `BOOT_ADDRESS` correctly:
 
 ```sh
-BOOT_ADDRESS=$bootstrapAddress ag-chain-cosmos start --pruning=nothing
+BOOT_ADDRESS=$bootstrapAddress ag-chain-cosmos start
 ```
 
 To start syncing:
