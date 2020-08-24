@@ -52,7 +52,7 @@ Any exceptions raised during the test function will flunk the test, so the recom
 
 Whenever possible, use `await fnThatReturnsAPromise()`, or something like `t.is(await fn(), value)`. This ensures that a rejected promise (which probably indicates a failure) will actually flunk the test.
 
-If the promise is expected to reject, use `await t.throwsAsync(p, { expected: /message/ })`.
+If the promise is expected to reject, use `await t.throwsAsync(p, { message: /message/ })`.
 
 "No Promise Left Behind": assume errors in the code under test might cause any Promise to be rejected, and make sure all such rejections will be caught by the test.
 
