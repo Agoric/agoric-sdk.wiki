@@ -38,8 +38,8 @@ You should select an all-purpose server with at least 4 GB of RAM, good connecti
 The monthly storage requirements for a node are as follows. These are estimated values based on experience but should serve as a good guide:
 
 * With the current block cadence of 2 seconds/block:
-   * a full testnet node with the default pruning (syncable) grows at the rate of ~5GB/month (approximately 170MB/day)
-   * an archiving testnet node with `--pruning=nothing` grows at the rate of ~30GB/month (approximately 1GB/day),
+   * a full testnet node (with the required `--pruning=nothing`) grows at the rate of ~30GB/month (approximately 1GB/day),
+<!-- * a full testnet node with the default pruning (syncable) grows at the rate of ~5GB/month (approximately 170MB/day) -->
 
 ## Install Node.js
 
@@ -178,7 +178,7 @@ After=network-online.target
 [Service]
 User=$USER
 Environment=BOOT_ADDRESS=$bootstrapAddress
-ExecStart=$HOME/go/bin/ag-chain-cosmos start
+ExecStart=$HOME/go/bin/ag-chain-cosmos start --pruning=nothing
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=4096
@@ -194,7 +194,7 @@ cat /etc/systemd/system/ag-chain-cosmos.service
 If you decide to run from the console, you will need to do the following to set `BOOT_ADDRESS` correctly:
 
 ```sh
-BOOT_ADDRESS=$bootstrapAddress ag-chain-cosmos start
+BOOT_ADDRESS=$bootstrapAddress ag-chain-cosmos start --pruning=nothing
 ```
 
 To start syncing:
