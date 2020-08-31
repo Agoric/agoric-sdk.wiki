@@ -144,6 +144,10 @@ You can add `t.log(msg)` calls in your test program and their output will be emi
 
 Unlike tape/tap, AVA test files cannot be run standalone (`node -r esm test/test-foo.js` will fail), but in practice the previous two options are probably sufficient.
 
+### WebStorm
+
+The description in [this avajs issue](https://github.com/avajs/ava/issues/2317) worked for me under WebStorm. The main thing is to move the javascript test to `Application Parameters` and put `~/agoric-sdk/node_modules/.bin/ava` in the `javascrpt file` box.
+
 ## ESM Modules
 
 Most of our `package.json` `ava:` stanzas include a `require: ["esm"]` clause, which causes AVA to add a `-r esm` when invoking the test. This is our current technique for enabling ESM module support. When we switch to Node's native ESM support, we'll remove these entries.
