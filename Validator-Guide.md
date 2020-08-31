@@ -18,6 +18,8 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag | Git commit hash |
 | --- | --- | --- | --- |
+| 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) 
+b4955e7973bffab2b63eab1837d2e6dd2abfdd3e
 | 2020-07-01T18:00:00Z | `@agoric/cosmic-swingset@0.19.0` | [`@agoric/sdk@2.6.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.6.0) | 1c70fa3855c7b067a8ea12b61f46a5e5526d627d
 | 2020-05-19T18:00:00Z | `@agoric/cosmic-swingset@0.18.0` | [`@agoric/sdk@2.5.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) | 4cbbf2146ff4b47eaffd1bdf22f3fde8f184cc38
 | 2020-05-04T03:00:00Z | `@agoric/cosmic-swingset@0.16.0` | [`@agoric/sdk@2.3.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) | 534d1a65d79f9dd176cc670f374c9de2cd081a7e
@@ -38,8 +40,9 @@ You should select an all-purpose server with at least 4 GB of RAM, good connecti
 The monthly storage requirements for a node are as follows. These are estimated values based on experience but should serve as a good guide:
 
 * With the current block cadence of 2 seconds/block:
-   * a full testnet node (with the required `--pruning=nothing`) grows at the rate of ~30GB/month (approximately 1GB/day),
+   * a full testnet node (with the forced `pruning=nothing`) grows at the rate of ~30GB/month (approximately 1GB/day),
 <!-- * a full testnet node with the default pruning (syncable) grows at the rate of ~5GB/month (approximately 170MB/day) -->
+* After the upgrade to Stargate, we will be able to use default pruning, which will reduce this storage requirement.
 
 ## Install Node.js
 
@@ -162,14 +165,7 @@ sed -i -e 's/^\(timeout_commit *=\).*/\1 "2s"/' $HOME/.ag-chain-cosmos/config/co
 
 To sync our node, we will use `systemd`, which manages the Agoric Cosmos daemon and automatically restarts it in case of failure. To use `systemd`, we will create a service file. Be sure to replace `<your_user>` with the user on your server:
 
-NOTE: Also set the BOOT_ADDRESS environment variable properly, or your node will not start.
-
 ```sh
-# Set bootstrap address
-bootstrapAddress=`jq -r .bootstrapAddress < chain.json`
-# Confirm value, should be something like agoric1k20fp48na0cg4dfcz436ede0ejfy7xqh9euxpe
-echo $bootstrapAddress
-
 sudo tee <<EOF >/dev/null /etc/systemd/system/ag-chain-cosmos.service
 [Unit]
 Description=Agoric Cosmos daemon
@@ -177,8 +173,7 @@ After=network-online.target
 
 [Service]
 User=$USER
-Environment=BOOT_ADDRESS=$bootstrapAddress
-ExecStart=$HOME/go/bin/ag-chain-cosmos start --pruning=nothing
+ExecStart=$HOME/go/bin/ag-chain-cosmos start
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=4096
@@ -191,10 +186,10 @@ EOF
 cat /etc/systemd/system/ag-chain-cosmos.service
 ```
 
-If you decide to run from the console, you will need to do the following to set `BOOT_ADDRESS` correctly:
+If you decide to run from the console, you can just do the following:
 
 ```sh
-BOOT_ADDRESS=$bootstrapAddress ag-chain-cosmos start --pruning=nothing
+ag-chain-cosmos start
 ```
 
 To start syncing:
@@ -245,7 +240,7 @@ ag-cosmos-helper keys list
 
 Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.
 
-You will need to tell this public key to an Agoric admin on [Keybase](https://keybase.io) `agoric.support#validators` to request `uagstake` (formerly `stake`) tokens, and to be added to `agoric.testnet.validators`.  Once that is complete, you can view the tokens in your account:
+You will need to tell this public key to an Agoric admin on [Keybase](https://keybase.io) `agoric.support#validators` to request `uagstake` (formerly `stake`) tokens.  Once that is complete, you can view the tokens in your account:
 
 ```sh
 # View the tokens ("coins") currently deposited in your account.
