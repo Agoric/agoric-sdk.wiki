@@ -254,7 +254,28 @@ When the `uagstake` tokens have been sent, you can view the tokens in your accou
 ag-cosmos-helper query bank balances --trust-node `ag-cosmos-helper keys show -a <your-key-name>`
 ```
 
-After you verify that you have at least 1 agstake (*1000000uagstake*), you can see the options when creating a validator:
+Verify that you have at least 1 agstake (*1000000uagstake*).
+
+## Catch Up
+
+Your node must have caught up with the rest of the chain before you can create the validator.  Here is a shell script loop that will wait for that to happen:
+
+```sh
+while sleep 5; do
+  sync_info=`ag-cosmos-helper status --output json | jq .sync_info`
+  echo "$sync_info"
+  if test `echo "$sync_info" | jq -r .catching_up` == false; then
+    echo "Caught up"
+    break
+  fi
+done
+```
+
+The above loop will poll your node every 5 seconds, displaying the `sync_info`.  When you have caught up, it will display a message and stop the loop.
+
+## Submit the create-validator transaction
+
+You can see the options for creating a validator:
 
 ```sh
 ag-cosmos-helper tx staking create-validator -h
@@ -290,6 +311,8 @@ To check on the status of your validator:
 ```sh
 ag-cosmos-helper status --output json | jq .validator_info
 ```
+
+# Next steps
 
 After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer (in the [Network Status section](#Network-Status)).
 
