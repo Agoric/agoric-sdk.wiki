@@ -293,7 +293,7 @@ ag-cosmos-helper tx staking create-validator \
   --amount=50000000uagstake \
   --broadcast-mode=block \
   --pubkey=$(ag-chain-cosmos tendermint show-validator) \
-  --moniker="choose moniker" \
+  --moniker=<your-node-name> \
   --website="optional website for your validator"
   --details="optional details for your validator"
   --commission-rate="0.10" \
