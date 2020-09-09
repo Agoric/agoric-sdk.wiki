@@ -294,8 +294,8 @@ ag-cosmos-helper tx staking create-validator \
   --broadcast-mode=block \
   --pubkey=$(ag-chain-cosmos tendermint show-validator) \
   --moniker=<your-node-name> \
-  --website="optional website for your validator"
-  --details="optional details for your validator"
+  --website=<your-node-website> \
+  --details=<your-node-details> \
   --commission-rate="0.10" \
   --commission-max-rate="0.20" \
   --commission-max-change-rate="0.01" \
