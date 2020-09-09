@@ -285,7 +285,7 @@ An example of creating a validator with 50 agstake self-delegation and 10% commi
 
 ```sh
 # Set the chainName value again
-eval chainName=`curl https://testnet.agoric.com/network-config | jq .chainName`
+chainName=`curl https://testnet.agoric.com/network-config | jq -r .chainName`
 # Confirm value: should be something like testnet-1.17.0
 echo $chainName
 # Replace <key_name> with the key you created previously
