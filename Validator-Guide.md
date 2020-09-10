@@ -240,9 +240,9 @@ ag-cosmos-helper keys list
 
 Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.
 
-To request tokens, go to the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) and send the following chat message with your generated Agoric address:
-
 (NOTE: The current testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.)
+
+To request tokens, go to the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) and send the following chat message with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
 
 ```
 !faucet provision agoric1...
