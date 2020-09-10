@@ -1,6 +1,6 @@
 # Introduction
 
-Before beginning, you should announce your intent to [join the testnet](https://testnet.agoric.com/).  Also, join the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) where you can contact the Agoric team and discuss issues relevant to validators.
+Before beginning, you should announce your intent to [join the testnet](https://testnet.agoric.com/).  Also, join the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) where you can contact the Agoric team and discuss issues relevant to validators.  NOTE: The current testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.
 
 ## Caveats
 
@@ -241,6 +241,8 @@ ag-cosmos-helper keys list
 Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.
 
 To request tokens, go to the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) and send the following chat message with your generated Agoric address:
+
+(NOTE: The current testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.)
 
 ```
 !faucet provision agoric1...
