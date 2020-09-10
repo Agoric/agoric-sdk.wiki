@@ -260,7 +260,7 @@ ag-cosmos-helper query bank balances --trust-node `ag-cosmos-helper keys show -a
 
 Verify that you have at least 1 agstake (*1000000uagstake*).
 
-## Catch Up
+## Catching up
 
 Your node must have caught up with the rest of the chain before you can create the validator.  Here is a shell script loop that will wait for that to happen:
 
@@ -275,7 +275,7 @@ while sleep 5; do
 done
 ```
 
-The above loop will poll your node every 5 seconds, displaying the `sync_info`.  When you have caught up, it will display a message and stop the loop.
+The above loop will poll your node every 5 seconds, displaying the `sync_info`.  When you have caught up, it will display a `Caught up` message and stop the loop.
 
 ## Submit the create-validator transaction
 
