@@ -1,20 +1,22 @@
 # Introduction
 
-Before beginning, you should announce your intent to [join the testnet](https://testnet.agoric.com/).  Also, join the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) where you can contact the Agoric team and discuss issues relevant to validators.  NOTE: The current testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.
+Before beginning, you should announce your intent to [join the Agoric Testnet](https://testnet.agoric.com/).  Also, join the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) where you can contact the Agoric team and discuss issues relevant to validators.
 
 ## Caveats
 
 The Agoric Testnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" before doing any transactions outside of research and testing.
 
+The current Testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.
+
 Note also that this is a minimal guide and does not cover more advanced topics like [sentry node architecture](https://github.com/bitfishlabs/cosmos-validator-design) and [double-signing protection](https://github.com/tendermint/kms). It is strongly recommended that any parties considering validating do additional research.
 
 ## Network Status
 
-You can browse the current testnet at an Agoric block explorer:
+You can browse the current Testnet at an Agoric block explorer:
 
 * [explorer.testnet.agoric.com](https://explorer.testnet.agoric.com/).
 
-From `testnet.agoric.com`, you can find the current [`chain.json`](https://testnet.agoric.com/current/chain.json) and [`genesis.json`](https://testnet.agoric.com/current/genesis.json).
+From `testnet.agoric.com`, you can find the current [`chain.json`](https://testnet.agoric.com/network-config) and [`genesis.json`](https://testnet.agoric.com/genesis.json).
 
 | launch | software version | Git branch/tag | Git commit hash |
 | --- | --- | --- | --- |
@@ -40,8 +42,8 @@ You should select an all-purpose server with at least 4 GB of RAM, good connecti
 The monthly storage requirements for a node are as follows. These are estimated values based on experience but should serve as a good guide:
 
 * With the current block cadence of 2 seconds/block:
-   * a full testnet node (with the forced `pruning=nothing`) grows at the rate of ~30GB/month (approximately 1GB/day),
-<!-- * a full testnet node with the default pruning (syncable) grows at the rate of ~5GB/month (approximately 170MB/day) -->
+   * a full Testnet node (with the enforced `pruning=nothing`) grows at the rate of ~30GB/month (approximately 1GB/day),
+<!-- * a full Testnet node with the default pruning (syncable) grows at the rate of ~5GB/month (approximately 170MB/day) -->
 * After the upgrade to Stargate, we will be able to use default pruning, which will reduce this storage requirement.
 
 ## Install Node.js
@@ -131,7 +133,7 @@ If the software version does not match, then please check your `$PATH` to ensure
 
 # Configuring Your Node
 
-Next, we need to download the up-to-date genesis file and sync our node with the Agoric testnet:
+Next, we need to download the up-to-date genesis file and sync our node with the Agoric Testnet:
 
 ```sh
 # First, get the network config for the current network.
@@ -240,7 +242,7 @@ ag-cosmos-helper keys list
 
 Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.
 
-(NOTE: The current testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.)
+(Remember, the current Testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.)
 
 To request tokens, go to the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) and send the following chat message with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
 
