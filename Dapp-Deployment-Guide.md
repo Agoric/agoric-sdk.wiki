@@ -2,7 +2,7 @@
 
 You must have tested your Dapp (dapp-encouragement in this guide) locally to ensure it will work as you expect.
 
-Experience deploying web-based services using a reverse proxy is necessary (we use Nginx in these instructions).
+You will need experience deploying web-based services using a TLS/WebSocket reverse proxy (we use Nginx in these instructions).
 
 # Deployment steps
 
