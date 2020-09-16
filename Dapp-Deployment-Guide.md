@@ -1,9 +1,18 @@
+# Prerequisites
+
+You must have tested your Dapp (dapp-encouragement in this guide) locally to ensure it will work as you expect.
+
+Experience deploying web-based services using a reverse proxy is necessary (we use Nginx in these instructions).
+
 # Deployment steps
 
-1. Set up a Linux server as described in the [Validator Guide](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide).  This won't be an actual validator, but it has many of the same system dependencies.
+1. Set up a Linux server as described in the [Validator Guide](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide).  This won't be an actual validator, but it has many of the same system dependencies.  Ensure you follow the steps to check out and build the Agoric SDK within the user account in the following step.
 2. Create the user account for this Dapp:
 ```sh
-adduser dappapi
+sudo adduser dappapi
+# Now check out and configure the Agoric SDK.
+sudo su dappapi
+git clone ...
 ```
 3. Copy and set up your Dapp's project directory to the user account, such as:
 ```sh
@@ -120,4 +129,4 @@ ln -s /home/dappapi/dapp.nginx /etc/nginx/sites-enabled/
 # Restart NGINX.
 systemctl restart nginx
 ```
-10. Test your Dapp: navigate to your public URL (such as `https://mydapp.example.net/`) and see what you get!
+10. Test your Dapp: navigate to your public URL and see what you get!
