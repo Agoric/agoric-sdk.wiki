@@ -20,8 +20,8 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag | Git commit hash |
 | --- | --- | --- | --- |
-| 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) 
-b4955e7973bffab2b63eab1837d2e6dd2abfdd3e
+| 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a03901539beb8e8f4aca7b20e01bfbf6ab3
+| 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7973bffab2b63eab1837d2e6dd2abfdd3e
 | 2020-07-01T18:00:00Z | `@agoric/cosmic-swingset@0.19.0` | [`@agoric/sdk@2.6.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.6.0) | 1c70fa3855c7b067a8ea12b61f46a5e5526d627d
 | 2020-05-19T18:00:00Z | `@agoric/cosmic-swingset@0.18.0` | [`@agoric/sdk@2.5.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) | 4cbbf2146ff4b47eaffd1bdf22f3fde8f184cc38
 | 2020-05-04T03:00:00Z | `@agoric/cosmic-swingset@0.16.0` | [`@agoric/sdk@2.3.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) | 534d1a65d79f9dd176cc670f374c9de2cd081a7e
