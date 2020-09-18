@@ -111,8 +111,10 @@ server {
             root /home/dappapi/dapp/ui/dist;
         }
         
-        location / {
-            proxy_pass http://127.0.0.1:5000;
+        location /api {
+            # Use the following if you enabled a separate web server plugin:
+            # proxy_pass http://127.0.0.1:5000;
+            proxy_pass http://127.0.0.1:8000;
             proxy_http_version 1.1;
             proxy_ssl_server_name on;
             proxy_set_header Upgrade $http_upgrade; #for websockets
