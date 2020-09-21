@@ -10,6 +10,13 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 
 The following releases have been made to the testnet:
 
+* [testnet-2.8.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) (2020-09-21T18:00:32Z):
+  - Alpha Adriatic release
+
+* [testnet-2.7.2](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2):
+  - killed by planned upgrade
+    * height=573,375
+
 * [testnet-2.6.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.6.0) (2020-07-01T18:02:50Z):
   - Integrated Zoe 0.7.0, and many more updates
   - block cadence changed from 5s to 2s
