@@ -1,6 +1,6 @@
 # Limited Risk from Bad Issuers
 
-Zoe's guarantees of offer safety are only meaningful when the issuers of the assets in question are well behaved. The participants in a zoe decide for themselves what issuers they believe to be well behaved. If the moolah issuer behaves arbitrarily badly, the notion of offer safety for moolah assets is meaningless anyway. The participants who have chosen moolah have chosen badly, and Zoe provides no meaningful protection of their moolah from their bad choice.
+Zoe's guarantees of offer safety are only meaningful when the issuers of the assets in question are well behaved. The participants in a Zoe decide for themselves what issuers they believe to be well behaved. If the moolah issuer behaves arbitrarily badly, the notion of offer safety for moolah assets is meaningless anyway. The participants who have chosen moolah have chosen badly, and Zoe provides no meaningful protection of their moolah from their bad choice.
 
 However, Zoe itself does not rely on any of these issuers being well behaved. Zoe will still enforce offer safety for all offers involving only well behaved issuers. Despite [#1271](https://github.com/Agoric/agoric-sdk/issues/1271) I believe that it is already the case that Zoe enforces payout liveness for offers involving only well behaved issuers. This should be true (and I believe it is true) even if bad issuers are involved in the contract as a whole. An offer that does not directly mention a bad issuer will still have offer safety.
 
