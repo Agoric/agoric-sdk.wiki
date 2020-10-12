@@ -34,6 +34,8 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 # Installing an Agoric Validator
 
+First see the latest [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).
+
 ## Prerequisites
 
 You should select an all-purpose server with at least 4 GB of RAM, good connectivity, and a solid-state drive with at sufficient disk space. Storage requirements are discussed further in the section below. In addition, you’ll need to open port **26656** to connect to the Agoric peer-to-peer network. As the usage of the blockchain grows, the server requirements may increase as well, so you should have a plan for updating your server as well.
