@@ -18,18 +18,19 @@ You can browse the current Testnet at an Agoric block explorer:
 
 From `testnet.agoric.com`, you can find the current [`chain.json`](https://testnet.agoric.com/network-config) and [`genesis.json`](https://testnet.agoric.com/genesis.json).
 
-| launch | software version | Git branch/tag | Git commit hash |
-| --- | --- | --- | --- |
-| 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a03901539beb8e8f4aca7b20e01bfbf6ab3
-| 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7973bffab2b63eab1837d2e6dd2abfdd3e
-| 2020-07-01T18:00:00Z | `@agoric/cosmic-swingset@0.19.0` | [`@agoric/sdk@2.6.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.6.0) | 1c70fa3855c7b067a8ea12b61f46a5e5526d627d
-| 2020-05-19T18:00:00Z | `@agoric/cosmic-swingset@0.18.0` | [`@agoric/sdk@2.5.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) | 4cbbf2146ff4b47eaffd1bdf22f3fde8f184cc38
-| 2020-05-04T03:00:00Z | `@agoric/cosmic-swingset@0.16.0` | [`@agoric/sdk@2.3.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) | 534d1a65d79f9dd176cc670f374c9de2cd081a7e
-| 2020-04-30T18:00:00Z | `@agoric/cosmic-swingset@0.16.0-alpha.0` | [`@agoric/sdk@2.2.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) | ec705b4ee32effa5c25a23a211dc8a5f84c5497c
-| 2020-04-03T18:00:00Z | `@agoric/cosmic-swingset@0.14.1` | [`@agoric/sdk@2.0.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) | 7d0e1312aa36f5cfba5b927676a1b0a154bb97a2
-| 2020-03-02T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) | df5edec195bc85c8c333f0240f7b3a13d29b74e8
-| 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) | 025636f08dd18bbb16a88d8b4afd2a1d19e13b0f
-| 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) | cf627258476bbee4a297082048f6f5784e2e04fc
+| launch | software version | Git branch/tag | Git commit hash | Chain ID |
+| --- | --- | --- | --- | --- |
+| 2020-10-14T18:00:00Z | `@agoric/cosmic-swingset@0.22.0` | [`@agoric/sdk@2.9.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) | f7e1505b777deb04e64740c04f10fdaab9de55b0 | testnet-3
+| 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a03901539beb8e8f4aca7b20e01bfbf6ab3 | testnet-2.8.0
+| 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7973bffab2b63eab1837d2e6dd2abfdd3e | testnet-2.7.2
+| 2020-07-01T18:00:00Z | `@agoric/cosmic-swingset@0.19.0` | [`@agoric/sdk@2.6.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.6.0) | 1c70fa3855c7b067a8ea12b61f46a5e5526d627d | testnet-2.6.0
+| 2020-05-19T18:00:00Z | `@agoric/cosmic-swingset@0.18.0` | [`@agoric/sdk@2.5.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) | 4cbbf2146ff4b47eaffd1bdf22f3fde8f184cc38 | testnet-2.5.0
+| 2020-05-04T03:00:00Z | `@agoric/cosmic-swingset@0.16.0` | [`@agoric/sdk@2.3.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) | 534d1a65d79f9dd176cc670f374c9de2cd081a7e | testnet-2.3.0
+| 2020-04-30T18:00:00Z | `@agoric/cosmic-swingset@0.16.0-alpha.0` | [`@agoric/sdk@2.2.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) | ec705b4ee32effa5c25a23a211dc8a5f84c5497c | testnet-2.2.0
+| 2020-04-03T18:00:00Z | `@agoric/cosmic-swingset@0.14.1` | [`@agoric/sdk@2.0.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) | 7d0e1312aa36f5cfba5b927676a1b0a154bb97a2 | testnet-2.0.1
+| 2020-03-02T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) | df5edec195bc85c8c333f0240f7b3a13d29b74e8 | testnet-1.17.0
+| 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) | 025636f08dd18bbb16a88d8b4afd2a1d19e13b0f | testnet-1.16.9
+| 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) | cf627258476bbee4a297082048f6f5784e2e04fc | testnet-1.16.8
 
 # Installing an Agoric Validator
 
