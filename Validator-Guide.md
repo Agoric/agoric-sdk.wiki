@@ -34,7 +34,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 # Installing an Agoric Validator
 
-First see the latest [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).
+**NOTE: First see the latest [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).** Any breaking changes for this release will be described there.
 
 ## Prerequisites
 
@@ -243,7 +243,7 @@ ag-cosmos-helper keys add <your-key-name>
 ag-cosmos-helper keys list
 ```
 
-**NOTE: Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.**
+**NOTE: Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.  Also, recovering pre-`testnet-3` keys from their mnemonic has changed.  Please refer to the [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).**
 
 (Remember, the current Testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.)
 
