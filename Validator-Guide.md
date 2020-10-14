@@ -208,7 +208,7 @@ sudo systemctl start ag-chain-cosmos
 To check on the status of syncing:
 
 ```sh
-ag-cosmos-helper status --output json | jq .sync_info
+ag-cosmos-helper status | jq .sync_info
 ```
 
 If this command fails with:
@@ -258,7 +258,7 @@ When the `uagstake` tokens have been sent, you can view the tokens in your accou
 ```sh
 # View the tokens ("coins") currently deposited in your account.
 # The "uagstake" tokens are millionths of Agoric staking tokens
-ag-cosmos-helper query bank balances --trust-node `ag-cosmos-helper keys show -a <your-key-name>`
+ag-cosmos-helper query bank balances `ag-cosmos-helper keys show -a <your-key-name>`
 ```
 
 Verify that you have at least 1 agstake (*1000000uagstake*).
@@ -269,7 +269,7 @@ Your node must have caught up with the rest of the chain before you can create t
 
 ```sh
 while sleep 5; do
-  sync_info=`ag-cosmos-helper status --output json | jq .sync_info`
+  sync_info=`ag-cosmos-helper status | jq .sync_info`
   echo "$sync_info"
   if test `echo "$sync_info" | jq -r .catching_up` == false; then
     echo "Caught up"
@@ -316,7 +316,7 @@ ag-cosmos-helper tx staking create-validator \
 To check on the status of your validator:
 
 ```sh
-ag-cosmos-helper status --output json | jq .validator_info
+ag-cosmos-helper status | jq .validator_info
 ```
 
 # Next steps
