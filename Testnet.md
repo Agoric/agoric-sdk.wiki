@@ -10,8 +10,13 @@ Be sure to upgrade your clients if they have detected that the testnet has been 
 
 The following releases have been made to the testnet:
 
+* [testnet-3](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) (2020-10-14T17:41:41Z):
+  - "Stargate"-based testnet (based on Cosmos SDK v0.40.0-rc0)
+
 * [testnet-2.8.0](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) (2020-09-21T18:00:32Z):
   - Alpha Adriatic release
+  - killed by planned upgrade
+    * height=708,047
 
 * [testnet-2.7.2](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2):
   - killed by planned upgrade
