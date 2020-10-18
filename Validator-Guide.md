@@ -1,12 +1,10 @@
 # Introduction
 
-Before beginning, you should announce your intent to [join the Agoric Testnet](https://testnet.agoric.com/).  Also, join the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) where you can contact the Agoric team and discuss issues relevant to validators.
+Before beginning, you should announce your intent to [join the Agoric Testnet](https://testnet.agoric.com/).  Also, join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7) where you can contact the Agoric team and discuss issues relevant to validators.
 
 ## Caveats
 
 The Agoric Testnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" before doing any transactions outside of research and testing.
-
-The current Testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.
 
 Note also that this is a minimal guide and does not cover more advanced topics like [sentry node architecture](https://github.com/bitfishlabs/cosmos-validator-design) and [double-signing protection](https://github.com/tendermint/kms). It is strongly recommended that any parties considering validating do additional research.
 
@@ -247,13 +245,13 @@ ag-cosmos-helper keys list
 
 (Remember, the current Testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.)
 
-To request tokens, go to the `#validators` channel on the [Keybase agoric.support team](https://keybase.io/team/agoric.support) and send the following chat message with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
+To request tokens, go to the [Agoric Discord server #faucet](https://discord.gg/9nKvca) channel and send the following chat message with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
 
 ```
-!faucet provision agoric1...
+!faucet delegate agoric1...
 ```
 
-When the `uagstake` tokens have been sent, you can view the tokens in your account:
+When you get the thumbs-up, the `uagstake` tokens have been sent, and you can view the tokens in your account:
 
 ```sh
 # View the tokens ("coins") currently deposited in your account.
