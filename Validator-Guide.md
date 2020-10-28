@@ -1,6 +1,6 @@
 # Introduction
 
-Before beginning, you should announce your intent to [join the Agoric Testnet](https://testnet.agoric.com/).  Also, join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7) where you can contact the Agoric team and discuss issues relevant to validators.
+Before beginning, you should join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7) where you can contact the Agoric team and discuss issues relevant to validators.
 
 ## Caveats
 
