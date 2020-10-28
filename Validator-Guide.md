@@ -1,6 +1,6 @@
 # Introduction
 
-Before beginning, you should have a look at the [Testnet documentation](https://agoric.com/testnet).  Also, join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7) where you can contact the Agoric team and discuss issues relevant to validators.
+Before beginning, you should have a look at the [Agoric Testnet introduction](https://agoric.com/testnet), especially the [FAQs](https://agoric.com/faqs/).  Also, join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7) where you can contact the Agoric team and discuss issues relevant to validators.
 
 ## Caveats
 
