@@ -43,9 +43,8 @@ You should select an all-purpose server with at least 4 GB of RAM, good connecti
 The monthly storage requirements for a node are as follows. These are estimated values based on experience but should serve as a good guide:
 
 * With the current block cadence of 2 seconds/block:
-   * a full Testnet node (with the enforced `pruning=nothing`) grows at the rate of ~30GB/month (approximately 1GB/day),
-<!-- * a full Testnet node with the default pruning (syncable) grows at the rate of ~5GB/month (approximately 170MB/day) -->
-* After the upgrade to Stargate, we will be able to use default pruning, which will reduce this storage requirement.
+   * a full Testnet node (with the default `pruning=syncable`) grows at the rate of ~15GB/month (approximately 500MB/day)
+   * an archiving Testnet node (with `pruning=nothing`) grows at the rate of ~30GB/month (approximately 1GB/day),
 
 ## Install Node.js
 
