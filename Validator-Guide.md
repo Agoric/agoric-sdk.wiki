@@ -323,6 +323,8 @@ After you have completed this guide, your validator should be up and ready to re
 
 # Frequently Asked Questions
 
+## Where can I get support?
+
 For technical questions and troubleshooting: join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7).
 
 ## Why don't transactions show on the block explorer?
