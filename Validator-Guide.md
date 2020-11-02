@@ -21,14 +21,6 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 | 2020-10-14T18:00:00Z | `@agoric/cosmic-swingset@0.22.0` | [`@agoric/sdk@2.9.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) | f7e1505b777deb04e64740c04f10fdaab9de55b0 | testnet-3
 | 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a03901539beb8e8f4aca7b20e01bfbf6ab3 | testnet-2.8.0
 | 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7973bffab2b63eab1837d2e6dd2abfdd3e | testnet-2.7.2
-| 2020-07-01T18:00:00Z | `@agoric/cosmic-swingset@0.19.0` | [`@agoric/sdk@2.6.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.6.0) | 1c70fa3855c7b067a8ea12b61f46a5e5526d627d | testnet-2.6.0
-| 2020-05-19T18:00:00Z | `@agoric/cosmic-swingset@0.18.0` | [`@agoric/sdk@2.5.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.5.0) | 4cbbf2146ff4b47eaffd1bdf22f3fde8f184cc38 | testnet-2.5.0
-| 2020-05-04T03:00:00Z | `@agoric/cosmic-swingset@0.16.0` | [`@agoric/sdk@2.3.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.3.0) | 534d1a65d79f9dd176cc670f374c9de2cd081a7e | testnet-2.3.0
-| 2020-04-30T18:00:00Z | `@agoric/cosmic-swingset@0.16.0-alpha.0` | [`@agoric/sdk@2.2.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.2.0) | ec705b4ee32effa5c25a23a211dc8a5f84c5497c | testnet-2.2.0
-| 2020-04-03T18:00:00Z | `@agoric/cosmic-swingset@0.14.1` | [`@agoric/sdk@2.0.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.0.1) | 7d0e1312aa36f5cfba5b927676a1b0a154bb97a2 | testnet-2.0.1
-| 2020-03-02T18:00:00Z | `@agoric/cosmic-swingset@0.12.0` | [`testnet-1.17.0`](/Agoric/agoric-sdk/tree/testnet-1.17.0) | df5edec195bc85c8c333f0240f7b3a13d29b74e8 | testnet-1.17.0
-| 2020-02-05T18:00:00Z | `@agoric/cosmic-swingset@0.11.4` | [`testnet-1.16.9`](/Agoric/agoric-sdk/tree/testnet-1.16.9) | 025636f08dd18bbb16a88d8b4afd2a1d19e13b0f | testnet-1.16.9
-| 2020-01-16T18:40:10Z | `@agoric/cosmic-swingset@0.11.2` | [`testnet-1.16.8`](/Agoric/agoric-sdk/tree/testnet-1.16.8) | cf627258476bbee4a297082048f6f5784e2e04fc | testnet-1.16.8
 
 # Installing an Agoric Validator
 
@@ -103,6 +95,7 @@ We’ll install the Agoric SDK using `git clone`.  For network timelines and the
 ```sh
 git clone https://github.com/Agoric/agoric-sdk
 cd agoric-sdk
+
 git checkout <GIT-BRANCH>
 
 # Install and build Agoric Javascript packages
@@ -231,6 +224,14 @@ The main thing to watch is that the block height is increasing. Once you are cau
 
 # Creating a Validator
 
+If you are upgrading, [skip creating a new key](#check-your-balance).
+
+## If you don't have a key
+
+**NOTE: Only use this section if you have never created a validator before.  Otherwise, keep your existing key and ask for help if you have no balance.**
+
+Are you **really** sure you don't have a key?  You should try [recovering it from your mnemonic](#how-do-i-recover-a-key).
+
 First, create a wallet, which will give you a private key / public key pair for your node.
 
 ```sh
@@ -248,7 +249,9 @@ To request tokens, go to the [Agoric Discord server #faucet](https://discord.gg/
 !faucet delegate agoric1...
 ```
 
-When you get the thumbs-up, the `uagstake` tokens have been sent, and you can view the tokens in your account:
+If you see a 🤔 please be patient: it means your request is awaiting manual approval.  When you get the ✅ the `uagstake` tokens have been sent, and you can view the tokens in your account.
+
+## Check your balance
 
 ```sh
 # View the tokens ("coins") currently deposited in your account.
@@ -354,7 +357,22 @@ Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has
 
 ## How do I upgrade my validator to a new testnet?
 
-Follow the [Guide above](#introduction), but note the parts that are marked "If upgrading" or "If not upgrading".
+For now, every new testnet starts over with a fresh set of validators.  You will not be penalized for joining the testnet later than genesis.  Thus, after the new testnet starts, you can stop your existing validator, then follow the [Guide above](#introduction).  Please work through it carefully, as instructions may have changed.
+
+## How do I recover a key?
+
+You will need your 24-word mnemonic, then run:
+
+```sh
+ag-cosmos-helper keys add <your-new-key-name> --recover
+```
+
+If you are trying to recover a key that was generated before `testnet-3`, you will need to use:
+
+```sh
+ag-cosmos-helper keys add <your-new-key-name> --recover --coin-type=118
+```
+
 
 ---
 *Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
