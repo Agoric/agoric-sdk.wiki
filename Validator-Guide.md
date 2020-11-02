@@ -242,8 +242,6 @@ ag-cosmos-helper keys list
 
 **NOTE: Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.  Also, recovering pre-`testnet-3` keys from their mnemonic has changed.  Please refer to the [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).**
 
-(Remember, the current Testnet is not completely anonymous: we require you to provide some Keybase verifiers (like Github, Twitter, DNS, etc.) before we will send you staking tokens to create your validator.)
-
 To request tokens, go to the [Agoric Discord server #faucet](https://discord.gg/9nKvca) channel and send the following chat message with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
 
 ```
@@ -320,7 +318,43 @@ ag-cosmos-helper status | jq .validator_info
 
 After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer (in the [Network Status section](#Network-Status)).
 
-For technical questions and troubleshooting: [`agoric.support#validators` Keybase](https://keybase.io/team/agoric.support).
+# Frequently Asked Questions
+
+For technical questions and troubleshooting: join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7).
+
+## Why don't transactions show on the block explorer?
+
+This is a [known issue]() with Big Dipper under Stargate.  We hope it will be fixed soon.
+
+## How do I unjail my validator?
+
+First, ensure your validator is [caught up](#catching-up).
+
+Run:
+
+```sh
+# Set the chainName value again
+chainName=`curl https://testnet.agoric.com/network-config | jq -r .chainName`
+# Confirm value: should be something like testnet-1.17.0
+echo $chainName
+# Replace <key_name> with the key you created previously
+ag-cosmos-helper tx slashing unjail \
+  --broadcast-mode=block \
+  --from=<your-key-name> \
+  --chain-id=$chainName \
+  --gas=auto \
+  --gas-adjustment=1.4
+```
+
+## How do I move my validator to another machine?
+
+To preserve your validator's identity, you must copy the contents of the `$HOME/.ag-chain-cosmos/config` directory to the new machine.  Be sure that your `ag-chain-cosmos` is not running on the old machine.  If it is, you will be slashed for double-signing.
+
+Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
+
+## How do I upgrade my validator to a new testnet?
+
+Follow the [Guide above](#introduction), but note the parts that are marked "If upgrading" or "If not upgrading".
 
 ---
 *Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
