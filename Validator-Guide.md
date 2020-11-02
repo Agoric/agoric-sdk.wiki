@@ -329,7 +329,7 @@ For technical questions and troubleshooting: join the `Validators#general` chann
 
 ## Why don't transactions show on the block explorer?
 
-This is a [known issue]() with Big Dipper under Stargate.  We hope it will be fixed soon.
+This is a [known issue](https://github.com/forbole/big-dipper/issues/407) with https://explorer.testnet.agoric.com  We hope it will be fixed soon.
 
 ## How do I unjail my validator?
 
