@@ -92,10 +92,10 @@ kp188: fulfilled to @ko123
 // zoeMoolaPurse.withdraw-bob-br1/rp -- held by @kp187
 kp189: fulfilled to @ko124
 
-// zoeMoolaPurse.withdraw-alice-br1/rp -- held by @kp192
+// zoeMoolaPurse.withdraw-alice-br1/rp -- held by @kp172
 kp190: fulfilled to @ko125
 
-// zoeSimoleanPurse.withdraw-alice-br1/rp -- held by @kp192
+// zoeSimoleanPurse.withdraw-alice-br1/rp -- held by @kp172
 kp191: fulfilled to @ko126
 ```
 An additional 29 promises where introduced and resolved, but _were_ retired, leaving no footprint.
