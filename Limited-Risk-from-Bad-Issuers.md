@@ -15,3 +15,5 @@ To one Zoe, another Zoe is simply an untrusted issuer of alleged invites; no dif
 What if Fred does not assume he's understood either the swap contract or the covered call contract, but still makes all the other assumptions? Offer safety and payout liveness bound his risk. He doesn't know what he's actually getting in exchange for M. But if he then exercises the alleged option, trying to buy X in exchange for Y, he knows he won't lose his Y unless he gets X. Of course, if he doesn't get X, he wasted M. After offer safety and payout liveness, this is Fred's residual risk in the meaning of the contracts.
 
 Long term, one of the reasons we desperately need formalism is to ensure that we've fully enumerated all of Fred's reliance assumptions. The secure UI challenge is to help Fred avoid actions that unknowingly exceed his actual reliance assumptions, even though these are mostly tacit.
+
+See discussion at https://github.com/Agoric/agoric-sdk/pull/2016#discussion_r537892876 for a subtle form of this issue.
