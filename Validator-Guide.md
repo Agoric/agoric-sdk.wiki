@@ -18,6 +18,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
+| 2020-12-11T18:00:00Z | `@agoric/cosmos@0.23.0` | [`@agoric/sdk@2.11.0`](/Agoric/agoric-sdk/tree/@agoric/sdk/@2.11.0) | f9fab94b70ed22d7fcccb261af11ed8dd6348614 | agorictest-4 |
 | 2020-10-14T18:00:00Z | `@agoric/cosmic-swingset@0.22.0` | [`@agoric/sdk@2.9.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) | f7e1505b777deb04e64740c04f10fdaab9de55b0 | testnet-3
 | 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a03901539beb8e8f4aca7b20e01bfbf6ab3 | testnet-2.8.0
 | 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7973bffab2b63eab1837d2e6dd2abfdd3e | testnet-2.7.2
@@ -25,6 +26,8 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 # Installing an Agoric Validator
 
 **NOTE: First see the latest [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).** Any breaking changes for this release will be described there.
+
+**Also, note that the `timeout_commit` parameter has been changed back to 5s.** The value in some Testnets was 2s, which was too low for globally-dispersed validators.
 
 ## Prerequisites
 
@@ -34,9 +37,9 @@ You should select an all-purpose server with at least 4 GB of RAM, good connecti
 
 The monthly storage requirements for a node are as follows. These are estimated values based on experience but should serve as a good guide:
 
-* With the current block cadence of 2 seconds/block:
-   * a full Testnet node (with the default `pruning=syncable`) grows at the rate of ~15GB/month (approximately 500MB/day)
-   * an archiving Testnet node (with `pruning=nothing`) grows at the rate of ~30GB/month (approximately 1GB/day),
+* With the current block cadence of 5 seconds/block:
+   * a full Testnet node (with the default `pruning=syncable`) grows at the rate of ~6GB/month (approximately 200MB/day)
+   * an archiving Testnet node (with `pruning=nothing`) grows at the rate of ~12GB/month (approximately 400MB/day),
 
 ## Install Node.js
 
@@ -113,9 +116,8 @@ To verify that Agoric Cosmos support has been built, check especially the `versi
 ```sh
 ag-chain-cosmos version --long
 
-name: '@agoric/cosmic-swingset'
-server_name: ag-chain-cosmos
-client_name: ag-cosmos-helper
+name: '@agoric/cosmos'
+server_name: ag-cosmos-server
 version: <SOFTWARE-VERSION>
 commit: <GIT-COMMIT>
 build_tags: ""
@@ -152,8 +154,8 @@ peers=`jq '.peers | join(",")' < chain.json`
 echo $peers
 # Replace the persistent_peers value
 sed -i -e "s/^persistent_peers *=.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
-# Replace the timeout_commit value with 2s (default was 5s)
-sed -i -e 's/^\(timeout_commit *=\).*/\1 "2s"/' $HOME/.ag-chain-cosmos/config/config.toml
+# Replace the timeout_commit value with 5s (previous was 2s)
+sed -i -e 's/^\(timeout_commit *=\).*/\1 "5s"/' $HOME/.ag-chain-cosmos/config/config.toml
 ```
 
 # Syncing Your Node
