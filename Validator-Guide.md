@@ -128,19 +128,30 @@ If the software version does not match, then please check your `$PATH` to ensure
 
 # Configuring Your Node
 
-Next, we need to download the up-to-date genesis file and sync our node with the Agoric Testnet:
+Initialize `ag-chain-cosmos`. Replace `<your_moniker>` with the public name of your node.
+
+```sh
+# NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
+# By default, this is `$HOME/.ag-chain-cosmos`.
+ag-chain-cosmos init --chain-id $chainName <your_moniker>
+```
+
+Next, we need to get the current testnet network parameters:
 
 ```sh
 # First, get the network config for the current network.
 curl https://testnet.agoric.com/network-config > chain.json
 # Set chain name to the correct value
 chainName=`jq -r .chainName < chain.json`
-# Confirm value: should be something like testnet-X.Y.Z
+# Confirm value: should be something like agorictest-N.
 echo $chainName
-# Then initialize ag-chain-cosmos. Replace <your_moniker> with the public name of your node
-# NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
-# By default, this is `$HOME/.ag-chain-cosmos/data`.
-ag-chain-cosmos init --chain-id $chainName <your_moniker>
+```
+
+**NOTE: If the `$chainName` is out of date (i.e. it is for the previous Testnet), then it means you need to wait until the new Testnet has been bootstrapped before you can continue.**  Please refer to [Network Status](#Network-Status) for when the Testnet corresponding to your software release is scheduled to be live.  Repeat the above step to check if it is ready yet.
+
+When the Agoric Testnet is ready, download the corresponding genesis file:
+
+```sh
 # Download the genesis file
 curl https://testnet.agoric.com/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
 ```
