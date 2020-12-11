@@ -128,16 +128,6 @@ If the software version does not match, then please check your `$PATH` to ensure
 
 # Configuring Your Node
 
-## Initialize `ag-chain-cosmos`
-
-Replace `<your_moniker>` with the public name of your node.
-
-```sh
-# NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
-# By default, this is `$HOME/.ag-chain-cosmos`.
-ag-chain-cosmos init --chain-id $chainName <your_moniker>
-```
-
 ## Check the Network Parameters
 
 To check the current testnet network parameters:
@@ -155,9 +145,13 @@ echo $chainName
 
 ## Apply Network Parameters
 
-When the Agoric Testnet is ready in the previous step, download the corresponding genesis file:
+When the Agoric Testnet is ready in the previous step, you can initialize your validator and download the corresponding genesis file:
 
 ```sh
+# Replace <your_moniker> with the public name of your node.
+# NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
+# By default, this is `$HOME/.ag-chain-cosmos`.
+ag-chain-cosmos init --chain-id $chainName <your_moniker>
 # Download the genesis file
 curl https://testnet.agoric.com/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
 ```
