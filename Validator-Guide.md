@@ -128,7 +128,9 @@ If the software version does not match, then please check your `$PATH` to ensure
 
 # Configuring Your Node
 
-Initialize `ag-chain-cosmos`. Replace `<your_moniker>` with the public name of your node.
+## Initialize `ag-chain-cosmos`
+
+Replace `<your_moniker>` with the public name of your node.
 
 ```sh
 # NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
@@ -136,7 +138,9 @@ Initialize `ag-chain-cosmos`. Replace `<your_moniker>` with the public name of y
 ag-chain-cosmos init --chain-id $chainName <your_moniker>
 ```
 
-Next, we need to get the current testnet network parameters:
+## Check the Network Parameters
+
+To check the current testnet network parameters:
 
 ```sh
 # First, get the network config for the current network.
@@ -149,7 +153,9 @@ echo $chainName
 
 **NOTE: If the `$chainName` is out of date (i.e. it is for the previous Testnet), then it means you need to wait until the new Testnet has been bootstrapped before you can continue.**  Please refer to [Network Status](#Network-Status) for when the Testnet corresponding to your software release is scheduled to be live.  Repeat the above step to check if it is ready yet.
 
-When the Agoric Testnet is ready, download the corresponding genesis file:
+## Apply Network Parameters
+
+When the Agoric Testnet is ready in the previous step, download the corresponding genesis file:
 
 ```sh
 # Download the genesis file
