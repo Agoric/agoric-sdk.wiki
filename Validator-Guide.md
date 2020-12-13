@@ -18,7 +18,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | Git branch/tag | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| 2020-12-11T18:00:00Z | `@agoric/cosmos@0.23.0` | [`@agoric/sdk@2.11.0`](/Agoric/agoric-sdk/tree/@agoric/sdk/@2.11.0) | f9fab94b70ed22d7fcccb261af11ed8dd6348614 | agorictest-4 |
+| 2020-12-11T18:00:00Z | `@agoric/cosmos@0.23.0` | [`@agoric/sdk@2.11.1`](/Agoric/agoric-sdk/tree/@agoric/sdk/@2.11.1) | 940a9ebf83eb33cbfd74167ea22c4815f8ad394b | agorictest-4 |
 | 2020-10-14T18:00:00Z | `@agoric/cosmic-swingset@0.22.0` | [`@agoric/sdk@2.9.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) | f7e1505b777deb04e64740c04f10fdaab9de55b0 | testnet-3
 | 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a03901539beb8e8f4aca7b20e01bfbf6ab3 | testnet-2.8.0
 | 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7973bffab2b63eab1837d2e6dd2abfdd3e | testnet-2.7.2
@@ -116,7 +116,7 @@ To verify that Agoric Cosmos support has been built, check especially the `versi
 ```sh
 ag-chain-cosmos version --long
 
-name: '@agoric/cosmos'
+name: agoriccosmos
 server_name: ag-cosmos-server
 version: <SOFTWARE-VERSION>
 commit: <GIT-COMMIT>
