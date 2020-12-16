@@ -291,6 +291,17 @@ done
 
 The above loop will poll your node every 5 seconds, displaying the `sync_info`.  When you have caught up, it will display a `Caught up` message and stop the loop.
 
+## Get the validator public key
+
+**NOTE: The following command will give incorrect values** if you don't run it under the same machine and user that is currently running your validator:
+
+```sh
+# Get the public key from the current node.
+ag-chain-cosmos tendermint show-validator
+```
+
+This will display something like `agoricvalcons1pt609...`. Paste this key somewhere you can access it in the below step.
+
 ## Submit the create-validator transaction
 
 You can see the options for creating a validator:
@@ -299,18 +310,18 @@ You can see the options for creating a validator:
 ag-cosmos-helper tx staking create-validator -h
 ```
 
-An example of creating a validator with 50 agstake self-delegation and 10% commission:
+An example of creating a validator with 50 agstake self-delegation and 10% commission.  You need the correct `--pubkey=` flag as described in the previous section, or you will **lose your staking tokens**:
 
 ```sh
 # Set the chainName value again
 chainName=`curl https://testnet.agoric.com/network-config | jq -r .chainName`
-# Confirm value: should be something like testnet-1.17.0
+# Confirm value: should be something like agorictest-4
 echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx staking create-validator \
   --amount=50000000uagstake \
   --broadcast-mode=block \
-  --pubkey=$(ag-chain-cosmos tendermint show-validator) \
+  --pubkey=<your-agoricvalconspub1-address> \
   --moniker=<your-node-name> \
   --website=<your-node-website> \
   --details=<your-node-details> \
