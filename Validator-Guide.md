@@ -300,7 +300,7 @@ The above loop will poll your node every 5 seconds, displaying the `sync_info`. 
 ag-chain-cosmos tendermint show-validator
 ```
 
-This will display something like `agoricvalcons1pt609...`. Paste this key somewhere you can access it in the below step.
+This will display something like `agoricvalconspub1...`. Paste this key somewhere you can access it in the below step.
 
 ## Submit the create-validator transaction
 
