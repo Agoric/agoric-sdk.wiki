@@ -377,13 +377,13 @@ ag-cosmos-helper tx slashing unjail \
 
 ## How do I move my validator to another machine?
 
-To preserve your validator's identity, you must copy the contents of the `$HOME/.ag-chain-cosmos/config` directory to the new machine.  Be sure that your `ag-chain-cosmos` is not running on the old machine.  If it is, you will be slashed for double-signing.
+To preserve your validator's identity, you must copy the `$HOME/.ag-chain-cosmos` directory to the new machine.  Be sure that your `ag-chain-cosmos` is not running on the old machine.  If it is, you will be slashed for double-signing.
 
 Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
 
 ## How do I upgrade my validator to a new testnet?
 
-For now, every new testnet starts over with a fresh set of validators.  You will not be penalized for joining the testnet later than genesis.  Thus, after the new testnet starts, you can stop your existing validator, then follow the [Guide above](#introduction).  Please work through it carefully, as instructions may have changed.
+For now, every new testnet starts over with a fresh set of validators.  You will **not** be penalized for joining the testnet later than genesis.  Thus, after the new testnet starts, you can stop your existing validator, then follow the [Guide above](#introduction).  Please work through it carefully, as instructions may have changed.
 
 ## How do I recover a key?
 
