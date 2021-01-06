@@ -1,6 +1,8 @@
 # Introduction
 
-Before beginning, you should have a look at the [Agoric Testnet introduction](https://agoric.com/testnet), especially the [FAQs](https://agoric.com/faqs/).  Also, join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7) where you can contact the Agoric team and discuss issues relevant to validators.
+**Do note that if you are interested in developing dapps for the Agoric chain, you probably don't want to be a validator.**  Instead, refer to the official [Agoric Documentation](https://agoric.com/documentation/) to learn about how to use Agoric's JS programming environment.
+
+If you are sure you want to be a validator, you should have a look at the [Agoric Testnet introduction](https://agoric.com/testnet), especially the [FAQs](https://agoric.com/faqs/).  Also, join the `Validators#general` channel on the [Agoric Discord server](https://discord.gg/4q3pZZ7) where you can contact the Agoric team and discuss issues relevant to validators.
 
 ## Caveats
 
