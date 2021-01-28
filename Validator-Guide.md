@@ -123,7 +123,7 @@ server_name: ag-cosmos-server
 version: <SOFTWARE-VERSION>
 commit: <GIT-COMMIT>
 build_tags: ""
-go: go version go1.14.8 linux/amd64]
+go: go version go1.15.7 linux/amd64]
 ```
 
 If the software version does not match, then please check your `$PATH` to ensure the correct `ag-chain-cosmos` is running.
