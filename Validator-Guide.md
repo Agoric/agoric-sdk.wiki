@@ -67,14 +67,14 @@ sudo apt install nodejs=12.* yarn build-essential jq -y
 
 ## Install Go
 
-Agoric's Cosmos integration is built using Go and requires Go version 1.14+. In this example, we will be installing Go on the above Ubuntu 20.04 with Node.js installed:
+Agoric's Cosmos integration is built using Go and requires Go version 1.15+. In this example, we will be installing Go on the above Ubuntu 20.04 with Node.js installed:
 
 ```sh
 # First remove any existing old Go installation
 sudo rm -rf /usr/local/go
 
 # Install correct Go version
-curl https://dl.google.com/go/go1.14.8.linux-amd64.tar.gz | sudo tar -C/usr/local -zxvf -
+curl https://dl.google.com/go/go1.15.7.linux-amd64.tar.gz | sudo tar -C/usr/local -zxvf -
 
 # Update environment variables to include go
 cat <<'EOF' >>$HOME/.profile
@@ -90,7 +90,7 @@ To verify that Go is installed:
 
 ```sh
 go version
-# Should return go version go1.14.8 linux/amd64
+# Should return go version go1.15.7 linux/amd64
 ```
 
 ## Install Agoric SDK
