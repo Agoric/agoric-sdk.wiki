@@ -214,7 +214,7 @@ sudo systemctl start ag-chain-cosmos
 To check on the status of syncing:
 
 ```sh
-ag-cosmos-helper status | jq .sync_info
+ag-cosmos-helper status 2>&1 | jq .SyncInfo
 ```
 
 If this command fails with:
@@ -283,7 +283,7 @@ Your node must have caught up with the rest of the chain before you can create t
 
 ```sh
 while sleep 5; do
-  sync_info=`ag-cosmos-helper status | jq .sync_info`
+  sync_info=`ag-cosmos-helper status 2>&1 | jq .SyncInfo`
   echo "$sync_info"
   if test `echo "$sync_info" | jq -r .catching_up` == false; then
     echo "Caught up"
