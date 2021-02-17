@@ -240,18 +240,18 @@ The main thing to watch is that the block height is increasing. Once you are cau
 
 # Creating a Validator
 
-If you are upgrading, [skip creating a new key](#check-your-balance).
+If you are upgrading, [skip creating a new operator key](#check-your-balance).
 
-## If you don't have a key
+## If you don't have an operator key
 
-**NOTE: Only use this section if you have never created a validator before.  Otherwise, keep your existing key and ask for help if you have no balance.**
+**NOTE: Only use this section if you have never tapped the faucet before.  Otherwise, keep your existing key and ask for help if you have no balance.**
 
-Are you **really** sure you don't have a key?  You should try [recovering it from your mnemonic](#how-do-i-recover-a-key).
+Are you **really** sure you don't have an operator key?  You should try [recovering it from your mnemonic](#how-do-i-recover-a-key).
 
 First, create a wallet, which will give you a private key / public key pair for your node.
 
 ```sh
-# Replace <your-key-name> with a name for your key that you will remember
+# Replace <your-key-name> with a name for your operator key that you will remember
 ag-cosmos-helper keys add <your-key-name>
 # To see a list of wallets on your node
 ag-cosmos-helper keys list
@@ -270,7 +270,7 @@ If you see a 🤔 please be patient: it means your request is awaiting manual ap
 ## Check your balance
 
 ```sh
-# View the tokens ("coins") currently deposited in your account.
+# View the tokens ("coins") currently deposited in your operator account.
 # The "uagstake" tokens are millionths of Agoric staking tokens
 ag-cosmos-helper query bank balances `ag-cosmos-helper keys show -a <your-key-name>`
 ```
@@ -318,7 +318,7 @@ An example of creating a validator with 50 agstake self-delegation and 10% commi
 ```sh
 # Set the chainName value again
 chainName=`curl https://testnet.agoric.com/network-config | jq -r .chainName`
-# Confirm value: should be something like agorictest-4
+# Confirm value: should be something like agorictest-6
 echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx staking create-validator \
