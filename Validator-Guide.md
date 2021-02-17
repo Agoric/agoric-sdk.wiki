@@ -184,7 +184,7 @@ After=network-online.target
 
 [Service]
 User=$USER
-ExecStart=$HOME/go/bin/ag-chain-cosmos start
+ExecStart=$HOME/go/bin/ag-chain-cosmos start --log_level=warn
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=4096
@@ -200,7 +200,7 @@ cat /etc/systemd/system/ag-chain-cosmos.service
 If you decide to run from the console, you can just do the following:
 
 ```sh
-ag-chain-cosmos start
+ag-chain-cosmos start --log_level=warn
 ```
 
 To start syncing:
