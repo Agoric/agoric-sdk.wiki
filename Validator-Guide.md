@@ -341,7 +341,7 @@ ag-cosmos-helper tx staking create-validator \
 To check on the status of your validator:
 
 ```sh
-ag-cosmos-helper status | jq .validator_info
+ag-cosmos-helper status 2>&1 | jq .ValidatorInfo
 ```
 
 # Next steps
