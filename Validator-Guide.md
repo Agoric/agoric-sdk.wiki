@@ -150,13 +150,22 @@ echo $chainName
 
 When the Agoric Testnet is ready in the previous step, you can initialize your validator and download the corresponding genesis file:
 
+If you've never initialized your validator before, use:
+
 ```sh
 # Replace <your_moniker> with the public name of your node.
 # NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
 # By default, this is `$HOME/.ag-chain-cosmos`.
 ag-chain-cosmos init --chain-id $chainName <your_moniker>
+```
+
+Once you have an initialized validator, do:
+
+```sh
 # Download the genesis file
 curl https://testnet.agoric.com/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
+# Reset the state of your validator.
+ag-chain-cosmos unsafe-reset-all
 ```
 
 Next, we want to adjust the validator configuration to add the peers from the network config:
