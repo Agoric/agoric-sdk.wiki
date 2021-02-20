@@ -401,11 +401,13 @@ For now, every new testnet starts over with a fresh set of validators.  You will
 
 You will need your 24-word mnemonic, then run:
 
+### Generated on or after `testnet-3`
+
 ```sh
 ag-cosmos-helper keys add <your-new-key-name> --recover
 ```
 
-If you are trying to recover a key that was generated before `testnet-3`, you will need to use:
+### Generated before `testnet-3`
 
 ```sh
 ag-cosmos-helper keys add <your-new-key-name> --recover --coin-type=118
