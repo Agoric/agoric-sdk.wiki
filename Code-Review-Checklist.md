@@ -10,6 +10,6 @@ But some aspects of house style are not automated:
  - [ ] release notes; each package may use one of two styles:
    - CHANGELOG.md is auto-generated from [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
    - NEWS.md is manual
- - [ ] care with interleaving points (`await`)
+ - [ ] care with interleaving points: "The hazard is that, when both writing and reading a program, especially when reading other people's programs, an explicit `await` is not salient enough for people to understand that there's a turn boundary there, and that arbitrary turns interleave at that point, invalidating stateful assumptions." -- [erights Apr 2020](https://github.com/Agoric/Jessie/issues/45#issuecomment-615469084)
 
 See also: [code-style](https://github.com/Agoric/agoric-sdk/issues?q=label%3Acode-style+) issue label.
