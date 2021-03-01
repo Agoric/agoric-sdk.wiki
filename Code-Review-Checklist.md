@@ -1,8 +1,8 @@
 _WIP. An initial draft based on a new team member's emerging understanding._
 
 We delegate several checks to continuous integration tools:
-  - unit testing
-  - style, type annotation checking (lint)
+  - `test`: [[unit testing|agoric sdk unit testing]]
+  - `lint`: [style](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config), [type annotation checking](http://properjs.org/)
 
 But some aspects of house style are not automated:
 
