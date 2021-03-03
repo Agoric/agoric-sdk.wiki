@@ -13,3 +13,8 @@ But some aspects of house style are not automated:
  - [ ] care with interleaving points: "The hazard is that, when both writing and reading a program, especially when reading other people's programs, an explicit `await` is not salient enough for people to understand that there's a turn boundary there, and that arbitrary turns interleave at that point, invalidating stateful assumptions." -- [erights Apr 2020](https://github.com/Agoric/Jessie/issues/45#issuecomment-615469084)
 
 See also: [code-style](https://github.com/Agoric/agoric-sdk/issues?q=label%3Acode-style+) issue label.
+
+todo:
+ - [ ] get review by ... who was it? @erights and @warner?
+ - [ ] CONTRIBUTING.md : move to or cite from 
+ - [ ] github PR template : move / copy to or cite from 
