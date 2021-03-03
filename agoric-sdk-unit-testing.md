@@ -150,7 +150,7 @@ The description in [this avajs issue](https://github.com/avajs/ava/issues/2317) 
 
 ## ESM Modules
 
-Most of our `package.json` `ava:` stanzas include a `require: ["esm"]` clause, which causes AVA to add a `-r esm` when invoking the test. This is our current technique for enabling ESM module support. When we switch to Node's native ESM support, we'll remove these entries.
+Most of our `package.json` `ava:` stanzas include a `require: ["esm"]` clause, which causes AVA to add a `-r esm` when invoking the test. This is our current technique for enabling ESM module support. When we switch to Node's native ESM support ([#527](https://github.com/Agoric/agoric-sdk/issues/527)), we'll remove these entries.
 
 ## Watch mode
 
