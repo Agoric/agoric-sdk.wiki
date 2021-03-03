@@ -226,6 +226,12 @@ To check on the status of syncing:
 ag-cosmos-helper status 2>&1 | jq .SyncInfo
 ```
 
+If this fails with `parse error: ...`, then try:
+
+```sh
+ag-cosmos-helper status
+```
+
 If this command fails with:
 ```
 ERROR: Status: Post http://localhost:26657: dial tcp [::1]:26657: connect: connection refused
