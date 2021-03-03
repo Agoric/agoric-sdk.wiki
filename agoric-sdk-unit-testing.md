@@ -84,7 +84,7 @@ Some notable differences:
 * `t.like` matches a subset of object properties, which can reduce boilerplate in tests when you only care about certain fields
 * `t.end()` is generally an error, and unnecessary
 * our defensive practice of wrapping entire test functions in try/catch blocks, with a `t.fail` in the catch clause, is unnecessary
-* `t.plan()` is still occasionally useful, but only if your assertion is being run in a callback or `then`, and you can't find a way to rewrite it to do the assertion at the top level of the function instead
+* `t.plan()` is still occasionally useful, but only if your assertion is being run in a callback or `then`, and you can't find a way to rewrite it to do the assertion at the top level of the function instead. ref [ava docs on when to use plan](https://github.com/avajs/ava/blob/main/docs/recipes/when-to-use-plan.md)
 
 The `t.assert(condition)` method is special, and if it fails, AVA will edit the code and re-run the test to get more details. So you can do `t.assert(x === y, 'oops')`, and if it fails, you learn what both `x` and `y` were. This reduces the need to preemptively guess what details you'll need to diagnose the problem, using/abusing the message field like:
 
