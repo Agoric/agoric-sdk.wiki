@@ -183,7 +183,7 @@ sed -i -e 's/^\(timeout_commit *=\).*/\1 "5s"/' $HOME/.ag-chain-cosmos/config/co
 
 # Syncing Your Node
 
-To sync our node, we will use `systemd`, which manages the Agoric Cosmos daemon and automatically restarts it in case of failure. To use `systemd`, we will create a service file. Be sure to replace `<your_user>` with the user on your server:
+To sync our node, we will use `systemd`, which manages the Agoric Cosmos daemon and automatically restarts it in case of failure. To use `systemd`, we will create a service file:
 
 ```sh
 sudo tee <<EOF >/dev/null /etc/systemd/system/ag-chain-cosmos.service
