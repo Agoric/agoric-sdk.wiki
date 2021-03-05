@@ -16,6 +16,6 @@ But some aspects of house style are not automated:
 See also: [code-style](https://github.com/Agoric/agoric-sdk/issues?q=label%3Acode-style+) issue label.
 
 todo:
- - [ ] get review by ... who was it? @erights and @warner?
+ - [ ] get review by @erights and @warner (per 11 Feb discussion)
  - [ ] CONTRIBUTING.md : move to or cite from 
- - [ ] github PR template : move / copy to or cite from 
+ - [ ] [github PR template](https://docs.github.com/en/github/building-a-strong-community/creating-a-pull-request-template-for-your-repository) : move / copy to or cite from 
