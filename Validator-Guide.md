@@ -217,6 +217,7 @@ To start syncing:
 ```sh
 # Start the node
 sudo systemctl enable ag-chain-cosmos
+sudo systemctl daemon-reload
 sudo systemctl start ag-chain-cosmos
 ```
 
