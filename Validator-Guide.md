@@ -4,7 +4,7 @@ _The Agoric Testnet is still under active development, and should not be used fo
 
 For a walkthru:
 
- - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) youtube streamed 9am PT
+ - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) youtube streamed March 10, 2021
    - See also [Agoric Events](https://agoric.com/events)
 
 ## Join Discord Chat for Technical Discussion
