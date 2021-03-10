@@ -1,4 +1,8 @@
-# Introduction
+## Incentivized Testnet Details: Community Call #6 Wed 10 Mar 2021
+
+9am PT. See [Agoric Events](https://agoric.com/events).
+
+## Preface
 
 **Do note that if you are interested in developing dapps for the Agoric chain, you probably don't want to be a validator.**  Instead, refer to the official [Agoric Documentation](https://agoric.com/documentation/) to learn about how to use Agoric's JS programming environment.
 
