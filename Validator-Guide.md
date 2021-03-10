@@ -1,18 +1,16 @@
+_The Agoric Testnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" ([schedule](https://agoric.com/faqs/)) before doing any transactions outside of research and testing._
+
 ## Incentivized Testnet Details: Community Call #6 Wed 10 Mar 2021
 
 9am PT. See [Agoric Events](https://agoric.com/events).
 
-## Preface
+## Join Discord Chat for Technical Discussion
+
+For technical discussion, join the [Agoric Discord server](https://agoric.com/discord), especially `#validators`.
+
+## Developing dApps?
 
 **Do note that if you are interested in developing dapps for the Agoric chain, you probably don't want to be a validator.**  Instead, refer to the official [Agoric Documentation](https://agoric.com/documentation/) to learn about how to use Agoric's JS programming environment.
-
-If you are sure you want to be a validator, you should have a look at the [Agoric Testnet introduction](https://agoric.com/testnet), especially the [FAQs](https://agoric.com/faqs/).  Also, join the `#validators` channel on the [Agoric Discord server](https://agoric.com/discord) where you can contact the Agoric team and discuss issues relevant to validators.
-
-## Caveats
-
-The Agoric Testnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" before doing any transactions outside of research and testing.
-
-Note also that this is a minimal guide and does not cover more advanced topics like [sentry node architecture](https://github.com/bitfishlabs/cosmos-validator-design) and [double-signing protection](https://github.com/tendermint/kms). It is strongly recommended that any parties considering validating do additional research.
 
 ## Network Status
 
@@ -436,6 +434,9 @@ Only use this method if you are certain you need to recover a key you generated 
 ag-cosmos-helper keys add <your-new-key-name> --recover --coin-type=118
 ```
 
+## Caveats
+
+Note that this is a minimal guide and does not cover more advanced topics like [sentry node architecture](https://github.com/bitfishlabs/cosmos-validator-design) and [double-signing protection](https://github.com/tendermint/kms). It is strongly recommended that any parties considering validating do additional research.
 
 ---
 *Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
