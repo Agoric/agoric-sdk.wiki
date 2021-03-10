@@ -23,7 +23,7 @@ You can browse the current Testnet at an Agoric block explorer:
 
 From `testnet.agoric.com`, you can find the current [`chain.json`](https://testnet.agoric.com/network-config) and [`genesis.json`](https://testnet.agoric.com/genesis.json).
 
-| launch | software version | Git branch/tag | Git commit hash | Chain ID |
+| launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
 | 2021-02-17T18:00:00Z | `@agoric/cosmos@0.24.0` | [`@agoric/sdk@2.12.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.12.1) | 3169872b4b290e74cc64487d711f6a5139855490 | agorictest-6 |
 | 2020-12-11T18:00:00Z | `@agoric/cosmos@0.23.0` | [`@agoric/sdk@2.11.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.11.1) | 940a9ebf83eb33cbfd74167ea22c4815f8ad394b | agorictest-4 |
@@ -101,13 +101,11 @@ go version
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`.  For network timelines and the correct branch to use, please check the [Network Status section](#Network-Status).
+We’ll install the Agoric SDK using `git clone`.  For network timelines and the correct `<GIT-BRANCH>` to use, please check the [Network Status section](#Network-Status).
 
 ```sh
-git clone https://github.com/Agoric/agoric-sdk
+git clone https://github.com/Agoric/agoric-sdk -b <GIT-BRANCH>
 cd agoric-sdk
-
-git checkout <GIT-BRANCH>
 
 # Install and build Agoric Javascript packages
 yarn install
