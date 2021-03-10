@@ -374,6 +374,14 @@ After you have completed this guide, your validator should be up and ready to re
 
 For technical questions and troubleshooting: join the `#validators` channel on the [Agoric Discord server](https://agoric.com/discord).
 
+### When is mainnet? When are tokens going on sale?
+
+See [Agoric FAQs](https://agoric.com/faqs/).
+
+### What does Power Change: 49 -> 0 mean?
+
+Your validator was jailed.
+
 ### How do I unjail my validator?
 
 First, ensure your validator is [caught up](#catching-up).
