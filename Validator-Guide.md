@@ -2,7 +2,7 @@ _The Agoric Testnet is still under active development, and should not be used fo
 
 ## Incentivized Testnet: apply at [validate.agoric.com](https://validate.agoric.com/)
 
-For a walkthru:
+For a walkthrough:
 
  - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) streamed March 10, 2021
    - See also [Agoric Events](https://agoric.com/events)
@@ -13,7 +13,7 @@ For technical discussion, join the [Agoric Discord server](https://agoric.com/di
 
 ## Developing dApps?
 
-**Do note that if you are interested in developing dapps for the Agoric chain, you probably don't want to be a validator.**  Instead, refer to the official [Agoric Documentation](https://agoric.com/documentation/) to learn about how to use Agoric's JS programming environment.
+**Do note that if you are only interested in developing dapps for the Agoric chain, you probably don't want to be a validator.**  Instead, refer to the official [Agoric Documentation](https://agoric.com/documentation/) to learn about how to use Agoric's JS programming environment.
 
 ## Network Status
 
