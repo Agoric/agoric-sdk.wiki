@@ -368,13 +368,13 @@ ag-cosmos-helper status 2>&1 | jq .ValidatorInfo
 
 After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer (in the [Network Status section](#Network-Status)).
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## Where can I get support?
+### Where can I get support?
 
 For technical questions and troubleshooting: join the `#validators` channel on the [Agoric Discord server](https://agoric.com/discord).
 
-## How do I unjail my validator?
+### How do I unjail my validator?
 
 First, ensure your validator is [caught up](#catching-up).
 
@@ -394,7 +394,7 @@ ag-cosmos-helper tx slashing unjail \
   --gas-adjustment=1.4
 ```
 
-## How do I move my validator to another machine?
+### How do I move my validator to another machine?
 
 To preserve your validator's identity, you must copy the `$HOME/.ag-chain-cosmos` directory to the new machine.  Be sure that your `ag-chain-cosmos` is not running on the old machine.  If it is, you will be slashed for double-signing.
 
@@ -404,11 +404,11 @@ Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has
 
 For now, every new testnet starts over with a fresh set of validators.  You will **not** be penalized for joining the testnet later than genesis.  Thus, after the new testnet starts, you can stop your existing validator, then follow the [Guide above](#introduction).  Please work through it carefully, as instructions may have changed.
 
-## How do I recover a key?
+### How do I recover a key?
 
 You will need your 24-word mnemonic, then run:
 
-### Most keys
+#### Most keys
 
 You should try the following:
 
@@ -420,7 +420,7 @@ If `ag-cosmos-helper keys list` doesn't show your correct address, and you have 
 
 Otherwise, you're done!
 
-### Generated before `testnet-3`
+#### Generated before `testnet-3`
 
 Only use this method if you are certain you need to recover a key you generated before `testnet-3`.
 
