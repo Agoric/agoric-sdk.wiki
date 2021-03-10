@@ -2,7 +2,8 @@ _The Agoric Testnet is still under active development, and should not be used fo
 
 ## Incentivized Testnet Details: Community Call #6 Wed 10 Mar 2021
 
-9am PT. See [Agoric Events](https://agoric.com/events).
+ - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) youtube stream 9am PT
+   - See also [Agoric Events](https://agoric.com/events)
 
 ## Join Discord Chat for Technical Discussion
 
