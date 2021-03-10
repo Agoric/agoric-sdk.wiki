@@ -1,8 +1,10 @@
 _The Agoric Testnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" ([schedule](https://agoric.com/faqs/)) before doing any transactions outside of research and testing._
 
-## Incentivized Testnet Details: Community Call #6 Wed 10 Mar 2021
+## Incentivized Testnet: apply at [validate.agoric.com](https://validate.agoric.com/)
 
- - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) youtube stream 9am PT
+For a walkthru:
+
+ - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) youtube streamed 9am PT
    - See also [Agoric Events](https://agoric.com/events)
 
 ## Join Discord Chat for Technical Discussion
