@@ -13,7 +13,7 @@ For technical discussion, join the [Agoric Discord server](https://agoric.com/di
 
 ## Developing dApps?
 
-**Do note that if you are only interested in developing dapps for the Agoric chain, you probably don't want to be a validator.**  Instead, refer to the official [Agoric Documentation](https://agoric.com/documentation/) to learn about how to use Agoric's JS programming environment.
+**Note that developing dapps for the Agoric chain does not require you to be a validator.**  If you're primarily looking to develop, please head [here](https://agoric.com/documentation/getting-started/alpha.html) instead.  If not, read on!
 
 ## Network Status
 
