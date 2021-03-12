@@ -171,6 +171,8 @@ curl https://testnet.agoric.com/genesis.json > $HOME/.ag-chain-cosmos/config/gen
 ag-chain-cosmos unsafe-reset-all
 ```
 
+### Adjust configuration
+
 Next, we want to adjust the validator configuration to add the peers from the network config:
 
 ```
