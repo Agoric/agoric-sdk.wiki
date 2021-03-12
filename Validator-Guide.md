@@ -282,6 +282,8 @@ ag-cosmos-helper keys list
 
 **NOTE: the current `agorictest-6` devnet has been overwhelmed by validators joining, so the faucet has been temporarily disabled.**  Please note that participation in the devnet is *unrelated* as to whether you will be part of the incentivized testnet.  Go to https://validate.agoric.com for more information.
 
+You are welcome to skip the tokens and `create-validator` steps, and practice running your full node (non-validator) on the current devnet.
+
 ---
 
 ## Tap the Faucet
