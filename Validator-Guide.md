@@ -278,6 +278,14 @@ ag-cosmos-helper keys list
 
 **NOTE: Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.  Also, recovering pre-`testnet-3` keys from their mnemonic has changed.  Please refer to the [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).**
 
+## Incentivized Testnet
+
+**NOTE: the current `agorictest-6` devnet has been overwhelmed by validators joining, so the faucet has been temporarily disabled.**  Please note that participation in the devnet is *unrelated* as to whether you will be part of the incentivized testnet.  Go to https://validate.agoric.com for more information.
+
+---
+
+## Tap the Faucet
+
 To request tokens, go to the [Agoric Discord server #faucet](https://discord.gg/9nKvca) channel and send the following chat message with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
 
 ```
