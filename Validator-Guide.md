@@ -175,13 +175,13 @@ Next, we want to adjust the validator configuration to add the peers from the ne
 
 ```
 # Set peers variable to the correct value
-peers=`jq '.peers | join(",")' < chain.json`
-# Confirm value, should be something like "077c58e4b207d02bbbb1b68d6e7e1df08ce18a8a@178.62.245.23:26656,..."
+peers=$(jq '.peers | join(",")' < chain.json)
+# Confirm values, each should be something like "077c58e4b207d02bbbb1b68d6e7e1df08ce18a8a@178.62.245.23:26656,..."
 echo $peers
-# Replace the persistent_peers value
-sed -i -e "s/^persistent_peers *=.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
-# Replace the timeout_commit value with 5s (previous was 2s)
-sed -i -e 's/^\(timeout_commit *=\).*/\1 "5s"/' $HOME/.ag-chain-cosmos/config/config.toml
+# Set seeds variable to the correct value.
+seeds='"db4a8b06dd591badd073916642e1b4b6635ae7c3@68.183.5.83:26656,b160f20061172f4bb4f4b95703257e75e089a987@139.59.61.155:26656"'
+# Replace the seeds and persistent_peers values
+sed -i.bak -e "s/^seeds *=.*/seeds = $seeds/; s/^persistent_peers *=.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
 ```
 
 # Syncing Your Node
