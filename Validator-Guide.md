@@ -1,4 +1,4 @@
-_The Agoric Testnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" ([schedule](https://agoric.com/faqs/)) before doing any transactions outside of research and testing._
+_The Agoric Devnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" ([schedule](https://agoric.com/faqs/)) before doing any transactions outside of research and testing._
 
 ## Incentivized Testnet: apply at [validate.agoric.com](https://validate.agoric.com/)
 
@@ -17,11 +17,11 @@ For technical discussion, join the [Agoric Discord server](https://agoric.com/di
 
 ## Network Status
 
-You can browse the current Testnet at an Agoric block explorer:
+You can browse the current Devnet at an Agoric block explorer:
 
-* [explorer.testnet.agoric.com](https://explorer.testnet.agoric.com/).
+* [devnet.explorer.agoric.net](https://devnet.explorer.agoric.net/).
 
-From `testnet.agoric.com`, you can find the current [`chain.json`](https://testnet.agoric.com/network-config) and [`genesis.json`](https://testnet.agoric.com/genesis.json).
+From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet.agoric.net/network-config) and [`genesis.json`](https://devnet.agoric.net/genesis.json).
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ From `testnet.agoric.com`, you can find the current [`chain.json`](https://testn
 
 **NOTE: First see the latest [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).** Any breaking changes for this release will be described there.
 
-**Also, note that the `timeout_commit` parameter has been changed back to 5s.** The value in some Testnets was 2s, which was too low for globally-dispersed validators.
+**Also, note that the `timeout_commit` parameter has been changed back to 5s.** The value in some Devnets was 2s, which was too low for globally-dispersed validators.
 
 ## Prerequisites
 
@@ -46,8 +46,8 @@ You should select an all-purpose server with at least 4 GB of RAM, good connecti
 The monthly storage requirements for a node are as follows. These are estimated values based on experience but should serve as a good guide:
 
 * With the current block cadence of 5 seconds/block:
-   * a full Testnet node (with the default `pruning=syncable`) grows at the rate of ~6GB/month (approximately 200MB/day)
-   * an archiving Testnet node (with `pruning=nothing`) grows at the rate of ~12GB/month (approximately 400MB/day),
+   * a full Devnet node (with the default `pruning=syncable`) grows at the rate of ~6GB/month (approximately 200MB/day)
+   * an archiving Devnet node (with `pruning=nothing`) grows at the rate of ~12GB/month (approximately 400MB/day),
 
 ## Install Node.js
 
@@ -136,22 +136,22 @@ If the software version does not match, then please check your `$PATH` to ensure
 
 ## Check the Network Parameters
 
-To check the current testnet network parameters:
+To check the current devnet network parameters:
 
 ```sh
 # First, get the network config for the current network.
-curl https://testnet.agoric.com/network-config > chain.json
+curl https://devnet.agoric.net/network-config > chain.json
 # Set chain name to the correct value
 chainName=`jq -r .chainName < chain.json`
 # Confirm value: should be something like agorictest-N.
 echo $chainName
 ```
 
-**NOTE: If the `$chainName` is out of date (i.e. it is for the previous Testnet), then it means you need to wait until the new Testnet has been bootstrapped before you can continue.**  Please refer to [Network Status](#Network-Status) for when the Testnet corresponding to your software release is scheduled to be live.  Repeat the above step to check if it is ready yet.
+**NOTE: If the `$chainName` is out of date (i.e. it is for the previous Devnet), then it means you need to wait until the new Devnet has been bootstrapped before you can continue.**  Please refer to [Network Status](#Network-Status) for when the Devnet corresponding to your software release is scheduled to be live.  Repeat the above step to check if it is ready yet.
 
 ## Apply Network Parameters
 
-When the Agoric Testnet is ready in the previous step, you can initialize your validator and download the corresponding genesis file:
+When the Agoric Devnet is ready in the previous step, you can initialize your validator and download the corresponding genesis file:
 
 If you've never initialized your validator before, use:
 
@@ -166,7 +166,7 @@ Once you have an initialized validator, do:
 
 ```sh
 # Download the genesis file
-curl https://testnet.agoric.com/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
+curl https://devnet.agoric.net/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
 # Reset the state of your validator.
 ag-chain-cosmos unsafe-reset-all
 ```
@@ -282,11 +282,7 @@ ag-cosmos-helper keys list
 
 ## Incentivized Testnet
 
-**NOTE: the current `agorictest-6` devnet has been overwhelmed by validators joining, so the faucet has been temporarily disabled.**  Please note that participation in the devnet is *unrelated* as to whether you will be part of the incentivized testnet.  Go to https://validate.agoric.com for more information.
-
-You are welcome to skip the tokens and `create-validator` steps, and practice running your full node (non-validator) on the current devnet.
-
----
+Please note that participation in the Devnet is *unrelated* as to whether you will be part of the incentivized testnet.  Go to https://validate.agoric.com for more information.
 
 ## Tap the Faucet
 
@@ -348,7 +344,7 @@ An example of creating a validator with 50 agstake self-delegation and 10% commi
 
 ```sh
 # Set the chainName value again
-chainName=`curl https://testnet.agoric.com/network-config | jq -r .chainName`
+chainName=`curl https://devnet.agoric.net/network-config | jq -r .chainName`
 # Confirm value: should be something like agorictest-6
 echo $chainName
 # Replace <key_name> with the key you created previously
@@ -401,8 +397,8 @@ Run:
 
 ```sh
 # Set the chainName value again
-chainName=`curl https://testnet.agoric.com/network-config | jq -r .chainName`
-# Confirm value: should be something like testnet-1.17.0
+chainName=`curl https://devnet.agoric.net/network-config | jq -r .chainName`
+# Confirm value: should be something like agorictest-6
 echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx slashing unjail \
@@ -419,9 +415,9 @@ To preserve your validator's identity, you must copy the `$HOME/.ag-chain-cosmos
 
 Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
 
-## How do I upgrade my validator to a new testnet?
+## How do I upgrade my validator to a new network?
 
-For now, every new testnet starts over with a fresh set of validators.  You will **not** be penalized for joining the testnet later than genesis.  Thus, after the new testnet starts, you can stop your existing validator, then follow the [Guide above](#introduction).  Please work through it carefully, as instructions may have changed.
+For now, every new devnet starts over with a fresh set of validators.  You will **not** be penalized for joining the devnet later than genesis.  Thus, after the new devnet starts, you can stop your existing validator, then follow the [Guide above](#introduction).  Please work through it carefully, as instructions may have changed.
 
 ### How do I recover a key?
 
