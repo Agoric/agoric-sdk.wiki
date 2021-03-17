@@ -2,6 +2,8 @@ _The Agoric Devnet is still under active development, and should not be used for
 
 ## Incentivized Testnet: apply at [validate.agoric.com](https://validate.agoric.com/)
 
+**Joining the current Devnet is **not** a prerequisite for the Incentivized Testnet.**
+
 For a walkthrough:
 
  - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) streamed March 10, 2021
