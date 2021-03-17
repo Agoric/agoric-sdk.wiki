@@ -1,21 +1,8 @@
 _The Agoric Devnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" ([schedule](https://agoric.com/faqs/)) before doing any transactions outside of research and testing._
 
-## Incentivized Testnet: apply at [validate.agoric.com](https://validate.agoric.com/)
-
-**Joining the current Devnet is _not_ a prerequisite for the Incentivized Testnet.**
-
-For a walkthrough:
-
- - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) streamed March 10, 2021
-   - See also [Agoric Events](https://agoric.com/events)
-
 ## Join Discord Chat for Technical Discussion
 
 For technical discussion, join the [Agoric Discord server](https://agoric.com/discord), especially `#validators`.
-
-## Developing dApps?
-
-**Note that developing dapps for the Agoric chain does not require you to be a validator.**  If you're primarily looking to develop, please head [here](https://agoric.com/documentation/getting-started/alpha.html) instead.  If not, read on!
 
 ## Network Status
 
@@ -449,6 +436,19 @@ ag-cosmos-helper keys add <your-new-key-name> --recover --coin-type=118
 ## Caveats
 
 Note that this is a minimal guide and does not cover more advanced topics like [sentry node architecture](https://github.com/bitfishlabs/cosmos-validator-design) and [double-signing protection](https://github.com/tendermint/kms). It is strongly recommended that any parties considering validating do additional research.
+
+
+## Incentivized Testnet: apply at [validate.agoric.com](https://validate.agoric.com/)
+
+**Joining the current Devnet is _not_ a prerequisite for the Incentivized Testnet.**
+
+For a walkthrough:
+
+ - [Agoric Community Call #6](https://www.youtube.com/watch?v=OyCgbWaNTGk) streamed March 10, 2021
+   - See also [Agoric Events](https://agoric.com/events)
+## Developing dApps?
+
+**Note that developing dapps for the Agoric chain does not require you to be a validator.**  If you're primarily looking to develop, please head [here](https://agoric.com/documentation/getting-started/alpha.html) instead.  If not, read on!
 
 ---
 *Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
