@@ -174,6 +174,8 @@ seeds=$(jq '.seeds | join(",")' < chain.json)
 # Confirm values, each should be something like "077c58e4b207d02bbbb1b68d6e7e1df08ce18a8a@178.62.245.23:26656,..."
 echo $peers
 echo $seeds
+# Fix an error with `--log_level` failing.
+sed -i.bak 's/^log_level/# log_level/' $HOME/.ag-chain-cosmos/config/config.toml
 # Replace the seeds and persistent_peers values
 sed -i.bak -e "s/^seeds *=.*/seeds = $seeds/; s/^persistent_peers *=.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
 ```
