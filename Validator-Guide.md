@@ -226,13 +226,15 @@ To check on the status of syncing:
 ag-cosmos-helper status 2>&1 | jq .SyncInfo
 ```
 
-If this fails with `parse error: ...`, then try:
+If this command fails with `parse error: ...`, then try just:
 
 ```sh
 ag-cosmos-helper status
 ```
 
-If this command fails with:
+## `ag-cosmos-helper status` Errors
+
+If `ag-cosmos-helper status` fails with:
 ```
 Error: failed to parse log level (main:info,state:info,statesync:info,*:error): Unknown Level String: 'main:info,state:info,statesync:info,*:error', defaulting to NoLevel
 ```
@@ -242,14 +244,16 @@ then run:
 sed -i.bak 's/^log_level/# log_level/' $HOME/.ag-cosmos-helper/config/config.toml
 ```
 
-If this command fails with:
+If `ag-cosmos-helper status` fails with:
 ```
 ERROR: Status: Post http://localhost:26657: dial tcp [::1]:26657: connect: connection refused
 ```
 
 then you should run `sudo journalctl -u ag-chain-cosmos` and diagnose the failure.
 
-Otherwise, this will give output like:
+## Status output
+
+If the status command succeeds, this will give output like:
 
 ```json
 {
