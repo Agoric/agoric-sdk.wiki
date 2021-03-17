@@ -25,8 +25,8 @@ From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| **not yet** | `@agoric/cosmos@0.24.2` | **not yet** [`@agoric/sdk@2.14.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.14.0) | 5ad5f483f05ba20d903b4423bfb4fa0d2ce75fd7 | agoricdev-1 |
-| **2021-02-17T18:00:00Z** | `@agoric/cosmos@0.24.0` | [`@agoric/sdk@2.12.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.12.1) | 3169872b4b290e74cc64487d711f6a5139855490 | agorictest-6 |
+| 2021-03-17T18:00:00Z | `@agoric/cosmos@0.24.2` | **not yet** [`@agoric/sdk@2.14.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.14.0) | 5ad5f483f05ba20d903b4423bfb4fa0d2ce75fd7 | agoricdev-1 |
+| **>>CURRENT<<** <!-- 2021-02-17T18:00:00Z --> | `@agoric/cosmos@0.24.0` | >>[`@agoric/sdk@2.12.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.12.1)<< | 3169872b4b290e74cc64487d711f6a5139855490 | agorictest-6 |
 | 2020-12-11T18:00:00Z | `@agoric/cosmos@0.23.0` | [`@agoric/sdk@2.11.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.11.1) | 940a9ebf83eb33cbfd74167ea22c4815f8ad394b | agorictest-4 |
 | 2020-10-14T18:00:00Z | `@agoric/cosmic-swingset@0.22.0` | [`@agoric/sdk@2.9.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) | f7e1505b777deb04e64740c04f10fdaab9de55b0 | testnet-3
 | 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a03901539beb8e8f4aca7b20e01bfbf6ab3 | testnet-2.8.0
