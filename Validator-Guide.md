@@ -356,7 +356,7 @@ echo $chainName
 ag-cosmos-helper tx staking create-validator \
   --amount=50000000uagstake \
   --broadcast-mode=block \
-  --pubkey=<your-agoricvalconspub1-address> \
+  --pubkey=<your-agoricvalconspub1-key> \
   --moniker=<your-node-name> \
   --website=<your-node-website> \
   --details=<your-node-details> \
