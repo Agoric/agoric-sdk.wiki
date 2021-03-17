@@ -147,7 +147,7 @@ To check the current devnet network parameters:
 curl https://devnet.agoric.net/network-config > chain.json
 # Set chain name to the correct value
 chainName=`jq -r .chainName < chain.json`
-# Confirm value: should be something like agorictest-N.
+# Confirm value: should be something like agoricdev-N.
 echo $chainName
 ```
 
@@ -348,7 +348,7 @@ An example of creating a validator with 50 agstake self-delegation and 10% commi
 ```sh
 # Set the chainName value again
 chainName=`curl https://devnet.agoric.net/network-config | jq -r .chainName`
-# Confirm value: should be something like agorictest-6
+# Confirm value: should be something like agoricdev-N
 echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx staking create-validator \
@@ -401,7 +401,7 @@ Run:
 ```sh
 # Set the chainName value again
 chainName=`curl https://devnet.agoric.net/network-config | jq -r .chainName`
-# Confirm value: should be something like agorictest-6
+# Confirm value: should be something like agoricdev-N
 echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx slashing unjail \
