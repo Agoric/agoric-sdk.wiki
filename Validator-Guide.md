@@ -266,11 +266,9 @@ The main thing to watch is that the block height is increasing. Once you are cau
 
 # Creating a Validator
 
-If you are upgrading, [skip creating a new operator key](#check-your-balance).
+If you are upgrading, [skip creating a new operator key](#tap-the-faucet).
 
 ## If you don't have an operator key
-
-**NOTE: Only use this section if you have never tapped the faucet before.  Otherwise, keep your existing key and ask for help if you have no balance.**
 
 Are you **really** sure you don't have an operator key?  You should try [recovering it from your mnemonic](#how-do-i-recover-a-key).
 
