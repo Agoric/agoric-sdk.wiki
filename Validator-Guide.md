@@ -175,7 +175,7 @@ ag-chain-cosmos unsafe-reset-all
 
 ### Adjust configuration
 
-Next, we want to adjust the validator configuration to add the peers from the network config:
+Next, we want to adjust the validator configuration to add the peers and seeds from the network config:
 
 ```
 # Set peers variable to the correct value
