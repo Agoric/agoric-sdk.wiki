@@ -1,5 +1,3 @@
-# Setting up an Agoric Dapp Client with docker-compose
-
 ## Quick Start (Overview)
 
  1. Start the `ag-solo` service: `docker-compose up -d`
