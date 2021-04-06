@@ -25,7 +25,7 @@ Docker Compose is included as part of those desktop installs._
 ### Start `ag-solo` in the background and watch the logs
 
 Get
-[docker-compose.yml](https://raw.githubusercontent.com/Agoric/agoric-sdk/2697-docker-client/docker/docker-compose.yml), make sure it's in the current directory of your terminal, and enter the following commands:
+[docker-compose.yml](https://beta.agoric.net/docker-compose.yml), make sure it's in the current directory of your terminal, and enter the following commands:
 
 ```sh
 docker-compose pull    # get the current image
