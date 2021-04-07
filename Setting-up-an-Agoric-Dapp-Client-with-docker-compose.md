@@ -20,7 +20,7 @@ Choose your platform:
  - Other: [Alternative install options](https://docs.docker.com/compose/install/#alternative-install-options)
 
 _Note: On desktop systems like Docker Desktop for Mac and Windows,
-Docker Compose is included as part of those desktop installs._
+Docker Compose is included as part of those desktop installs. You will need to open the application to install docker-compose._
 
 ### Start `ag-solo` in the background and watch the logs
 
