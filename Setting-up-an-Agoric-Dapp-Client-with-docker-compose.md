@@ -80,7 +80,7 @@ At this point, you can stop the `docker-compose logs` process
 Request an unguessable URL using `agoric open`:
 
 ```sh
-docker-compose exec ag-solo npx agoric open --repl
+docker-compose exec ag-solo agoric open --repl
 ```
 
 You should see:
