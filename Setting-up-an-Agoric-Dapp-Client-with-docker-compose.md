@@ -4,7 +4,7 @@
  2. Watch the logs for registration details: `docker-compose logs -f --tail=50`
  3. Issue an unguessable URL to the wallet: `docker-compose exec ag-solo agoric open --repl`
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/e5LQx0EqR0o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+See also: [How To: Connect Your Wallet video](https://www.youtube.com/watch?v=e5LQx0EqR0o).
 
 ## Detailed Instructions
 
