@@ -11,7 +11,7 @@ See the main [Agoric Incentivized Testnet](https://validate.agoric.com/) for an 
 This guide is essentially the same as the [[Validator Guide for Devnet]]; essential differences are:
 
 1. Use `https://testnet.agoric.net/...` instead of `https://devnet.agoric.net/...`
-2. Use GIT_BRANCH=`@agoric/sdk@2.15.1`
+2. Use GIT_BRANCH=`@agoric/sdk@2.15.1` **for phase 1**. Branch for phase 2 is TBD.
 3. Use the `#testnet-faucet` channel.
 
 ## Join Discord Chat for Technical Discussion
@@ -28,7 +28,8 @@ From `testnet.agoric.net`, you can find the current [`chain.json`](https://devne
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| **2021-03-24** | TODO | >>[`@agoric/sdk@2.15.1`](https://github.com/Agoric/agoric-sdk/tree/@agoric/sdk@2.15.1/)<< | ed0ffad | agorictest-7 |
+| 2021-04-14 | TBD | TBD
+| **2021-03-24** | TODO | >>[`@agoric/sdk@2.15.1`](https://github.com/Agoric/agoric-sdk/tree/@agoric/sdk@2.15.1/)<< | ed0ffad | agorictest-7 
 
 # Installing an Agoric Validator
 
