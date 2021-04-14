@@ -10,6 +10,9 @@ You can browse the current Devnet at an Agoric block explorer:
 
 * [devnet.explorer.agoric.net](https://devnet.explorer.agoric.net/).
 
+_Participants in the [incentivized testnet](https://validate.agoric.com) should see the [[Validator Guide for Incentivized Testnet]]._
+
+
 From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet.agoric.net/network-config) and [`genesis.json`](https://devnet.agoric.net/genesis.json).
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
@@ -285,10 +288,6 @@ ag-cosmos-helper keys list
 ```
 
 **NOTE: Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.  Also, recovering pre-`testnet-3` keys from their mnemonic has changed.  Please refer to the [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).**
-
-## Incentivized Testnet
-
-Please note that participation in the Devnet is *unrelated* as to whether you will be part of the incentivized testnet.  Go to https://validate.agoric.com for more information.
 
 ## Tap the Faucet
 
