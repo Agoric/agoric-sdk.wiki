@@ -2,16 +2,14 @@ _The Agoric networks are still under active development, and should not be used 
 
 ## Agoric Incentivized Testnet
 
-See the main [Agoric Incentivized Testnet](https://validate.agoric.com/) for an overview.
-
-
+See the main [Agoric Incentivized Testnet site](https://validate.agoric.com/) for an overview.
 
 ### Differences from Devnet
 
-This guide is essentially the same as the [[Validator Guide for Devnet]]; essential differences are:
+This guide is essentially the same as the [[Validator Guide for Devnet]]; important differences are:
 
 1. Use `https://testnet.agoric.net/...` instead of `https://devnet.agoric.net/...`
-2. Use GIT_BRANCH=`@agoric/sdk@2.15.1` **for phase 1**. Branch for phase 2 is TBD.
+2. Use `GIT_BRANCH=agorictest-8` **for phase 2**.
 3. Use the `#testnet-faucet` channel.
 
 ## Join Discord Chat for Technical Discussion
@@ -24,12 +22,12 @@ You can browse the current I.T.N. at an Agoric block explorer:
 
 * [testnet.explorer.agoric.net](https://testnet.explorer.agoric.net/).
 
-From `testnet.agoric.net`, you can find the current [`chain.json`](https://devnet.agoric.net/network-config) and [`genesis.json`](https://devnet.agoric.net/genesis.json).
+From `testnet.agoric.net`, you can find the current [`chain.json`](https://testnet.agoric.net/network-config) and [`genesis.json`](https://testnet.agoric.net/genesis.json).  If these links don't work (they give 503 errors), it is likely that the testnet infrastructure is in the process of being upgraded to the next release.
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| 2021-04-14 | TBD | TBD
-| **2021-03-24** | TODO | >>[`@agoric/sdk@2.15.1`](https://github.com/Agoric/agoric-sdk/tree/@agoric/sdk@2.15.1/)<< | ed0ffad | agorictest-7 
+| **2021-04-14** | `v0.25.1` | >>[`agorictest-8`](https://github.com/Agoric/agoric-sdk/tree/agorictest-8/)<< | 55807af8 | agorictest-8
+| 2021-03-24 | `v0.24.3` | [`@agoric/sdk@2.15.1`](https://github.com/Agoric/agoric-sdk/tree/@agoric/sdk@2.15.1/) | ed0ffad | agorictest-7 
 
 # Installing an Agoric Validator
 
