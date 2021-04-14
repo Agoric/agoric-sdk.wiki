@@ -8,7 +8,7 @@ See the main [Agoric Incentivized Testnet](https://validate.agoric.com/) for an 
 
 ### Differences from Devnet
 
-This guide is essentially the same as the [devnet validator guide](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide); essential differences are:
+This guide is essentially the same as the [[Validator Guide for Devnet]]; essential differences are:
 
 1. Use `https://testnet.agoric.net/...` instead of `https://devnet.agoric.net/...`
 2. Use GIT_BRANCH=`@agoric/sdk@2.15.1`
