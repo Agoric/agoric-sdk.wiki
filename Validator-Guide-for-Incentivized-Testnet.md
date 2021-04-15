@@ -420,10 +420,6 @@ To preserve your validator's identity, you must copy the `$HOME/.ag-chain-cosmos
 
 Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
 
-## How do I upgrade my validator to a new network?
-
-_stay tuned_
-
 ### How do I recover a key?
 
 You will need your 24-word mnemonic, then run:
