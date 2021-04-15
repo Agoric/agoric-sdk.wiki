@@ -4,17 +4,23 @@ _The Agoric networks are still under active development, and should not be used 
 
 See the main [Agoric Incentivized Testnet site](https://validate.agoric.com/) for an overview.
 
-### Differences from Devnet
-
-This guide is essentially the same as the [[Validator Guide for Devnet]]; important differences are:
-
-1. Use `https://testnet.agoric.net/...` instead of `https://devnet.agoric.net/...`
-2. Use `GIT_BRANCH=agorictest-8` **for phase 2**.
-3. Use the `#testnet-faucet` channel.
 
 ## Join Discord Chat for Technical Discussion
 
 For technical discussion, join the [Agoric Discord server](https://agoric.com/discord).
+
+## Phase 1 to Phase 2 in Brief
+
+1. Stop validator node (Ctrl +c or service stop)
+2. Backup old data dir (/home/user/.ag-chain-cosmos) 
+3. Do "unsafe-reset-all"
+4. Build new version of the software
+5. Replace old genesis with new one
+6. Adjust peers seed if needed
+7. Start server and wait
+
+ack: [stake.fish 15:27UTC Apr 15](https://discord.com/channels/585576150827532298/819073555446759444/832275932814245960)
+
 
 ## Network Status
 
@@ -30,6 +36,14 @@ From `testnet.agoric.net`, you can find the current [`chain.json`](https://testn
 | 2021-03-24 | `v0.24.3` | [`@agoric/sdk@2.15.1`](https://github.com/Agoric/agoric-sdk/tree/@agoric/sdk@2.15.1/) | ed0ffad | agorictest-7 
 
 # Installing an Agoric Validator
+
+### Differences from Devnet
+
+This guide is essentially the same as the [[Validator Guide for Devnet]]; important differences are:
+
+1. Use `https://testnet.agoric.net/...` instead of `https://devnet.agoric.net/...`
+2. Use `GIT_BRANCH=agorictest-8` **for phase 2**.
+3. Use the `#testnet-faucet` channel.
 
 ## Prerequisites
 
