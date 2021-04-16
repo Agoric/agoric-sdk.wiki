@@ -32,7 +32,8 @@ From `testnet.agoric.net`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| **2021-04-14** | `v0.25.1` | >>[`agorictest-8`](https://github.com/Agoric/agoric-sdk/tree/agorictest-8/)<< | 55807af8 | agorictest-8
+| **2021-04-15** | `v0.25.2` | >>[`agorictest-9`](https://github.com/Agoric/agoric-sdk/tree/agorictest-8/)<< | 65c6d743 | agorictest-9
+| 2021-04-14 | `v0.25.1` | >>[`agorictest-8`](https://github.com/Agoric/agoric-sdk/tree/agorictest-8/)<< | 55807af8 | agorictest-8
 | 2021-03-24 | `v0.24.3` | [`@agoric/sdk@2.15.1`](https://github.com/Agoric/agoric-sdk/tree/@agoric/sdk@2.15.1/) | ed0ffad | agorictest-7 
 
 # Installing an Agoric Validator
@@ -42,7 +43,7 @@ From `testnet.agoric.net`, you can find the current [`chain.json`](https://testn
 This guide is essentially the same as the [[Validator Guide for Devnet]]; important differences are:
 
 1. Use `https://testnet.agoric.net/...` instead of `https://devnet.agoric.net/...`
-2. Use `GIT_BRANCH=agorictest-8` **for phase 2**.
+2. Use `GIT_BRANCH=agorictest-9` **for phase 2** (the second attempt after the failed start).
 3. Use the `#testnet-faucet` channel.
 
 ## Prerequisites
