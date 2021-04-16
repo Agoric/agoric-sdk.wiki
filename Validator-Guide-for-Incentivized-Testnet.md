@@ -9,7 +9,7 @@ See the main [Agoric Incentivized Testnet site](https://validate.agoric.com/) fo
 
 For technical discussion, join the [Agoric Discord server](https://agoric.com/discord).
 
-## Phase 1 to Phase 2 in Brief
+## Network/Software Upgrade Instructions in Brief
 
 1. Stop validator node (Ctrl +c or service stop)
 2. Backup old data dir (/home/user/.ag-chain-cosmos) 
