@@ -10,7 +10,7 @@ Your validator was jailed.
 
 ### How do I unjail my validator?
 
-First, ensure your validator is [caught up](#catching-up).
+First, ensure your validator is [caught up](Validator-Guide-for-Devnet#catching-up).
 
 Run:
 
