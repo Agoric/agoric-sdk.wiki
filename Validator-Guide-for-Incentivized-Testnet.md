@@ -12,15 +12,11 @@ For technical discussion, join the [Agoric Discord server](https://agoric.com/di
 ## Network/Software Upgrade Instructions in Brief
 
 1. Stop validator node (Ctrl +c or service stop)
-2. Backup old data dir (/home/user/.ag-chain-cosmos) 
-3. Do "unsafe-reset-all"
+2. Copy old config dir for safety (`/home/user/.ag-chain-cosmos/config`)
+3. Do `unsafe-reset-all` (This will **not** change your validator id / keys)
 4. Build new version of the software
-5. Replace old genesis with new one
-6. Adjust peers seed if needed
-7. Start server and wait
-
-ack: [stake.fish 15:27UTC Apr 15](https://discord.com/channels/585576150827532298/819073555446759444/832275932814245960)
-
+5. Replace old genesis with new one in your config dir
+6. Start server and wait
 
 ## Network Status
 
@@ -120,7 +116,7 @@ server_name: ag-cosmos-server
 version: <SOFTWARE-VERSION>
 commit: <GIT-COMMIT>
 build_tags: ""
-go: go version go1.15.7 linux/amd64]
+go: go version go1.15.7 linux/amd64
 ```
 
 If the software version does not match, then please check your `$PATH` to ensure the correct `ag-chain-cosmos` is running.
@@ -269,9 +265,11 @@ If the status command succeeds, this will give output like:
 
 The main thing to watch is that the block height is increasing. Once you are caught up with the chain, `catching_up` will become false. At that point, you can start using your node to create a validator.
 
-# Creating a Validator
+## Creating a Validator
 
-If you are upgrading, [skip creating a new operator key](#tap-the-faucet).
+**For a chain restart, skip to 
+
+**If you are upgrading, [skip creating a new operator key](#tap-the-faucet).**
 
 ## If you don't have an operator key
 
@@ -288,7 +286,7 @@ ag-cosmos-helper keys list
 
 **NOTE: Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.  Also, recovering pre-`testnet-3` keys from their mnemonic has changed.  Please refer to the [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).**
 
-## Tap the Faucet
+### Tap the Faucet
 
 To request tokens, go to the [Agoric Discord server](https://agoric.com/discord) `#testnet-faucet` channel and send the following chat message with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
 
@@ -381,67 +379,7 @@ After you have completed this guide, your validator should be up and ready to re
 
 ## Frequently Asked Questions
 
-### Where can I get support?
-
-For technical questions and troubleshooting: join the `#validators` channel on the [Agoric Discord server](https://agoric.com/discord).
-
-### When is mainnet? When are tokens going on sale?
-
-See [Agoric FAQs](https://agoric.com/faqs/).
-
-### What does Power Change: 49 -> 0 mean?
-
-Your validator was jailed.
-
-### How do I unjail my validator?
-
-First, ensure your validator is [caught up](#catching-up).
-
-Run:
-
-```sh
-# Set the chainName value again
-chainName=`curl https://testnet.agoric.net/network-config | jq -r .chainName`
-# Confirm value: should be something like agoricdev-N
-echo $chainName
-# Replace <key_name> with the key you created previously
-ag-cosmos-helper tx slashing unjail \
-  --broadcast-mode=block \
-  --from=<your-key-name> \
-  --chain-id=$chainName \
-  --gas=auto \
-  --gas-adjustment=1.4
-```
-
-### How do I move my validator to another machine?
-
-To preserve your validator's identity, you must copy the `$HOME/.ag-chain-cosmos` directory to the new machine.  Be sure that your `ag-chain-cosmos` is not running on the old machine.  If it is, you will be slashed for double-signing.
-
-Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
-
-### How do I recover a key?
-
-You will need your 24-word mnemonic, then run:
-
-#### Most keys
-
-You should try the following:
-
-```sh
-ag-cosmos-helper keys add <your-new-key-name> --recover
-```
-
-If `ag-cosmos-helper keys list` doesn't show your correct address, and you have been a validator since before `testnet-3`, go on to the next step.
-
-Otherwise, you're done!
-
-#### Generated before `testnet-3`
-
-Only use this method if you are certain you need to recover a key you generated before `testnet-3`.
-
-```sh
-ag-cosmos-helper keys add <your-new-key-name> --recover --coin-type=118
-```
+See [[Validator Guide]]
 
 ## Caveats
 
