@@ -38,25 +38,9 @@ From `testnet.agoric.net`, you can find the current [`chain.json`](https://testn
 
 # Installing an Agoric Validator
 
-### Differences from Devnet
+## Hardware
 
-This guide is essentially the same as the [[Validator Guide for Devnet]]; important differences are:
-
-1. Use `https://testnet.agoric.net/...` instead of `https://devnet.agoric.net/...`
-2. Use `GIT_BRANCH=agorictest-9` **for phase 2** (the second attempt after the failed start).
-3. Use the `#testnet-faucet` channel.
-
-## Prerequisites
-
-You should select an all-purpose server with at least 4 GB of RAM, good connectivity, and a solid-state drive with at sufficient disk space. Storage requirements are discussed further in the section below. In addition, you’ll need to open port **26656** to connect to the Agoric peer-to-peer network. As the usage of the blockchain grows, the server requirements may increase as well, so you should have a plan for updating your server as well.
-
-### Storage
-
-The monthly storage requirements for a node are as follows. These are estimated values based on experience but should serve as a good guide:
-
-* With the current block cadence of 5 seconds/block:
-   * a full Devnet node (with the default `pruning=syncable`) grows at the rate of ~6GB/month (approximately 200MB/day)
-   * an archiving Devnet node (with `pruning=nothing`) grows at the rate of ~12GB/month (approximately 400MB/day),
+see [[Validator Hardware Requirements]]
 
 ## Install Node.js
 
