@@ -16,7 +16,26 @@ For technical discussion, join the [Agoric Discord server](https://agoric.com/di
 3. Do `unsafe-reset-all` (This will **not** change your validator id / keys)
 4. Build new version of the software
 5. Replace old genesis with new one in your config dir
-6. Start server and wait
+6. Start server and monitor chain startup.
+
+To see status of votes on the current proposed block:
+```sh
+curl http://localhost:26657/consensus_state | jq '.result.round_state.height_vote_set[0].prevotes_bit_array'
+```
+
+The goal is to get >66% for each block to commit.
+
+```
+"BA{138:xxxxx_x_xxxxxx_xxxxxxxx__x___xxxxxx_x_x_x__xxxxx_x_xxx_xxxx_xxxx_x_xx__xx__x_xxxx__x__xxx_x_x_x_x_xxxxx_x_xxx___xxx_xxx_xx_xxx_x_xxx_x_xxx} 4488/6684 = 0.67"
+```
+
+0% is normal after a new block has begun.
+
+```
+"BA{138:__________________________________________________________________________________________________________________________________________} 0/6684 = 0.00"
+```
+
+In between, we are waiting for more validators to join and vote.
 
 ## Network Status
 
