@@ -298,17 +298,17 @@ To request tokens, go to the [Agoric Discord server #faucet](https://discord.gg/
 !faucet delegate agoric1...
 ```
 
-If you see a 🤔 please be patient: it means your request is awaiting manual approval.  When you get the ✅ the `uagstake` tokens have been sent, and you can view the tokens in your account.
+If you see a 🤔 please be patient: it means your request is awaiting manual approval.  When you get the ✅ the `ubld` tokens have been sent, and you can view the tokens in your account.
 
 ## Check your balance
 
 ```sh
 # View the tokens ("coins") currently deposited in your operator account.
-# The "uagstake" tokens are millionths of Agoric staking tokens
+# The "ubld" tokens are millionths of Agoric staking tokens
 ag-cosmos-helper query bank balances `ag-cosmos-helper keys show -a <your-key-name>`
 ```
 
-Verify that you have at least 1 agstake (*1000000uagstake*).
+Verify that you have at least 1 BLD (*1000000ubld*).
 
 ## Catching up
 
@@ -346,7 +346,7 @@ You can see the options for creating a validator:
 ag-cosmos-helper tx staking create-validator -h
 ```
 
-An example of creating a validator with 50 agstake self-delegation and 10% commission.  You need the correct `--pubkey=` flag as described in the previous section, or you will **lose your staking tokens**:
+An example of creating a validator with 50 BLD self-delegation and 10% commission.  You need the correct `--pubkey=` flag as described in the previous section, or you will **lose your staking tokens**:
 
 ```sh
 # Set the chainName value again
@@ -355,7 +355,7 @@ chainName=`curl https://devnet.agoric.net/network-config | jq -r .chainName`
 echo $chainName
 # Replace <key_name> with the key you created previously
 ag-cosmos-helper tx staking create-validator \
-  --amount=50000000uagstake \
+  --amount=50000000ubld \
   --broadcast-mode=block \
   --pubkey=<your-agoricvalconspub1-key> \
   --moniker=<your-node-name> \
