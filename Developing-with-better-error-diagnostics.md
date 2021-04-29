@@ -9,4 +9,4 @@ Even knowing the dangers, I added that to my `~/.bashrc` file. Once you've done 
 If you use `agoric --start -v` instead of `agoric --start` you'll get more diagnostic information scrolling by in the shell you started that in. The `-v` is the "verbose" flag. Most of this will not be interesting, which is why it's not on by default. But when you see a received error elsewhere, somewhere in all that noise you'll find the corresponding sent error.
 
 See also
-https://github.com/Agoric/agoric-sdk/blob/master/packages/install-ses/install-ses.js#L8-L48
+https://github.com/Agoric/agoric-sdk/blob/master/packages/install-ses/install-ses.js#L8-L40
