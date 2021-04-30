@@ -30,7 +30,7 @@ ag-chain-cosmos gentx $myKey 50000000ubld --output-document=gentx.json \
   --min-self-delegation="1"
 ```
 
-The result should look something like this [sample gentx file](https://gist.github.com/michaelfig/c1976099f28899d0077f2e47dfed04c1).
+The result should look something like this [sample gentx file](https://gist.github.com/michaelfig/c1976099f28899d0077f2e47dfed04c1). _For reference: [gaia gentx docs](https://github.com/cosmos/gaia/blob/main/docs/validators/validator-setup.md#participate-in-genesis-as-a-validator)._
 
 Submit the contents via the portal.
 
