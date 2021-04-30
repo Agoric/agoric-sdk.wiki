@@ -30,6 +30,10 @@ ag-chain-cosmos gentx $myKey 50000000ubld --output-document=gentx.json \
   --min-self-delegation="1"
 ```
 
+The result should look something like this [sample gentx file](https://gist.github.com/michaelfig/c1976099f28899d0077f2e47dfed04c1).
+
+Submit the contents via the portal.
+
 ## Network/Software Upgrade Instructions in Brief
 
 1. Stop validator node (Ctrl +c or service stop)
