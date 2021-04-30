@@ -9,6 +9,27 @@ See the main [Agoric Incentivized Testnet site](https://validate.agoric.com/) fo
 
 For technical discussion, join the [Agoric Discord server](https://agoric.com/discord).
 
+## Creating a gentx
+
+**Note Well**: `ag-chain-cosmos` and `ag-cosmos-helper` use different directories. Keys are managed with `ag-cosmos-helper`, usually, so we need to tell `ag-chain-cosmos` where to find those keys with the `--keyring-dir` argument:
+
+```shell
+myKey=KKKK
+myMoniker=MMMMM
+chainName=agorictest-11
+
+ag-chain-cosmos gentx $myKey 50000000ubld --output-document=gentx.json \
+  --chain-id=$chainName \
+  --keyring-dir=$HOME/.ag-cosmos-helper \
+  --moniker=$myMoniker \
+  --website=<your-node-website> \
+  --details=<your-node-details> \
+  --commission-rate="0.10" \
+  --commission-max-rate="0.20" \
+  --commission-max-change-rate="0.01" \
+  --min-self-delegation="1"
+```
+
 ## Network/Software Upgrade Instructions in Brief
 
 1. Stop validator node (Ctrl +c or service stop)
