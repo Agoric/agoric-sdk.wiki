@@ -14,8 +14,8 @@ For technical discussion, join the [Agoric Discord server](https://agoric.com/di
 **Note Well**: `ag-chain-cosmos` and `ag-cosmos-helper` use different directories. Keys are managed with `ag-cosmos-helper`, usually, so we need to tell `ag-chain-cosmos` where to find those keys with the `--keyring-dir` argument:
 
 ```shell
-myKey=KKKK
-myMoniker=MMMMM
+myKey=<your key name (the one you specified with `keys add`) or address (agoric1...)>
+myMoniker=<the actual value you want to use as your validator's moniker>
 chainName=agorictest-11
 
 ag-chain-cosmos gentx $myKey 50000000ubld --output-document=gentx.json \
