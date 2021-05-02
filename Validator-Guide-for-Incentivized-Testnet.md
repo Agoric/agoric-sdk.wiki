@@ -11,14 +11,23 @@ For technical discussion, join the [Agoric Discord server](https://agoric.com/di
 
 ## Creating a gentx
 
-First, stop your node and copy the contents of `$HOME/.ag-chain-cosmos` to keep a backup of it.
-
 **Note Well**: `ag-chain-cosmos` and `ag-cosmos-helper` use different directories. Keys are managed with `ag-cosmos-helper`, usually, so we need to tell `ag-chain-cosmos` where to find those keys with the `--keyring-dir` argument:
+
+First, stop your node and copy the contents of `$HOME/.ag-chain-cosmos` to keep a backup of it.
 
 ```shell
 myKey=<your key name (the one you specified with `keys add`) or address (agoric1...)>
-myMoniker=<the actual value you want to use as your validator's moniker>
+myMoniker="<the actual value you want to use as your validator's moniker>"
 chainName=agorictest-11
+
+# Stop your node.
+systemctl stop ag-chain-cosmos
+
+# Keep a backup of your old validator directory.
+cp -a ~/.ag-chain-cosmos ~/backup-before-$chainName
+
+# Reset your genesis state.
+ag-chain-cosmos init --overwrite "$myMoniker"
 
 # This following command solves
 # Error: failed to validate account in genesis: account agoric1... does not have a balance in the genesis state
@@ -29,7 +38,7 @@ ag-chain-cosmos add-genesis-account $myKey 50000000ubld --keyring-dir=$HOME/.ag-
 ag-chain-cosmos gentx $myKey 50000000ubld --output-document=gentx.json \
   --chain-id=$chainName \
   --keyring-dir=$HOME/.ag-cosmos-helper \
-  --moniker=$myMoniker \
+  --moniker="$myMoniker" \
   --website=<your-node-website> \
   --details=<your-node-details> \
   --commission-rate="0.10" \
