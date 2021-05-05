@@ -15,7 +15,7 @@ For technical discussion, join the [Agoric Discord server](https://agoric.com/di
 2. Copy old config dir for safety (`/home/user/.ag-chain-cosmos/config`)
 3. Do `unsafe-reset-all` (This will **not** change your validator id / keys)
 4. Build new version of the software
-5. Replace old genesis with new one in your config dir
+5. **Once the genesis file is available** Replace old genesis with new one in your config dir
 6. Start server and monitor chain startup.
 
 To see status of votes on the current proposed block:
@@ -39,7 +39,7 @@ In between, we are waiting for more validators to join and vote.
 
 ## Network Status
 
-You can browse the current I.T.N. at an Agoric block explorer:
+**Once the chain starts** you can browse the current I.T.N. at an Agoric block explorer:
 
 * [testnet.explorer.agoric.net](https://testnet.explorer.agoric.net/).
 
