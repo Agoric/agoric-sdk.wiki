@@ -8,6 +8,16 @@ see:
 
 Your validator was jailed.
 
+### How can I verify my validator is properly created?
+
+You can run a [simple check script](https://gist.github.com/michaelfig/2319d0573c0f6bc257de6a97e3d46b3e) to ensure the node on the current machine has a public key that has a `gentx` or `tx create-validator` on the chain.
+
+If this script runs to completion but fails to find your key on-chain, then no amount of unjailing will help you.
+
+You should try to recover the `~/.ag-chain-cosmos/config/*_key.json` files that were present when you ran your `gentx` or `tx create-validator`, then you can restart (but don't reset), and unjail your node.
+
+If you can't, you'll have to make a new operator account, transfer tokens to it, and `tx create-validator` again.
+
 ### How do I unjail my validator?
 
 First, ensure your validator is [caught up](Validator-Guide-for-Devnet#catching-up).
