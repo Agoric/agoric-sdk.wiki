@@ -14,7 +14,7 @@ You can run a [simple check script](https://gist.github.com/michaelfig/2319d0573
 
 If this script runs to completion but fails to find your key on-chain, then no amount of unjailing will help you.
 
-You should try to recover the `~/.ag-chain-cosmos/config/*_key.json` files that were present when you ran your `gentx` or `tx create-validator`, then you can restart (but don't reset), and unjail your node.
+You should try to recover the `~/.ag-chain-cosmos/config/*_key.json` files that were present when you ran your `gentx` or `tx create-validator`, then you can rerun the script, and it should complete successfully.  After that, restart (but don't reset), and unjail your node.
 
 If you can't, you'll have to make a new operator account, transfer tokens to it, and `tx create-validator` again.
 
