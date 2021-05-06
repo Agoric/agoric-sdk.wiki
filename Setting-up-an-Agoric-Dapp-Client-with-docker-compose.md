@@ -1,3 +1,10 @@
+## Note for Incentivized Testnet participants:
+
+If you're on the incentivised testnet, be sure to:
+
+1. use the following [docker-compose.yml](https://testnet.agoric.net/docker-compose.yml)
+2. send your `!faucet client agoric1...` request to `#testnet-faucet` **not** `#faucet`
+
 ## Quick Start (Overview)
 
  1. Start the `ag-solo` service: `docker-compose up -d`
