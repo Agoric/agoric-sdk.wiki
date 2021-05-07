@@ -18,10 +18,11 @@ If you're on the incentivised testnet, be sure to:
   ```
 
 ## Quick Start (Overview)
-
- 1. Start the `ag-solo` service: `docker-compose up -d`
- 2. Watch the logs for registration details: `docker-compose logs -f --tail=50`
- 3. Issue an unguessable URL to the wallet: `docker-compose exec ag-solo agoric open --repl`
+ 0. [Install Docker](#install-docker-compose) Compose (if you haven't already)
+ 1. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
+ 2. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
+ 3. [Register your client via the Agoric discord faucet](#register-your-client-via-the-agoric-discord-faucet)
+ 4. [Issue an unguessable URL to the wallet](#open-the-agoric-wallet-using-an-unguessable-url): `docker-compose exec ag-solo agoric open --repl`
 
 See also: [How To: Connect Your Wallet video](https://www.youtube.com/watch?v=e5LQx0EqR0o).
 
@@ -43,14 +44,18 @@ Choose your platform:
 _Note: On desktop systems like Docker Desktop for Mac and Windows,
 Docker Compose is included as part of those desktop installs. You will need to open the application to install docker-compose._
 
-### Start `ag-solo` in the background and watch the logs
-
+### Start background `ag-solo`
 Get
 [docker-compose.yml (for beta)](https://beta.agoric.net/docker-compose.yml) or [docker-compose.yml (for testnet)](https://testnet.agoric.net/docker-compose.yml), make sure it's in the current directory of your terminal, and enter the following commands:
 
 ```sh
 docker-compose pull    # get the current image
 docker-compose up -d
+```
+
+### Watch the logs
+Enter this command to watch the logs:
+```sh
 docker-compose logs -f --tail=50
 ```
 
