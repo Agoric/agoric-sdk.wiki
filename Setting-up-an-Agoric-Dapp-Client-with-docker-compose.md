@@ -18,7 +18,7 @@ If you're on the incentivised testnet, be sure to:
   ```
 
 ## Quick Start (Overview)
- 0. [Install Docker](#install-docker-compose) Compose (if you haven't already)
+ 0. [Install Docker Compose](#install-docker-compose) (if you haven't already)
  1. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
  2. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
  3. [Register your client via the Agoric discord faucet](#register-your-client-via-the-agoric-discord-faucet)
