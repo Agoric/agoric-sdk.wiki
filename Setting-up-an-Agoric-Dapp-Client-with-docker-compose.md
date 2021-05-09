@@ -3,7 +3,7 @@
 Some of the following instructions are different if you're on the incentivised testnet.
 In particular, be sure to:
 
-1. When [starting your background `ag-solo`](#start-background-ag-solo), use the following [docker-compose.yml](https://testnet.agoric.net/docker-compose.yml)
+1. When [starting your background `ag-solo`](#start-background-ag-solo), use the following [docker-compose.yml](https://testnet.agoric.net/docker-compose.yml) (not the one for the beta)
 2. When [registering your client](#register-your-client-via-the-agoric-discord-faucet), send your `!faucet client agoric1...` request to `#testnet-faucet` **not** `#faucet`
 3. Use the following to run `ag-cosmos-helper` commands:
   ```sh
