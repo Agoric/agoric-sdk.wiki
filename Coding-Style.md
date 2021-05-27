@@ -17,6 +17,7 @@ The GitHub PR page offers an "Update branch" button when your branch is not up t
 If your PR contains multiple commits and is not up-to-date with trunk, please run `git rebase master` locally, which should collapse the history into just the commits you care about, removing all the spurious merges. Then force-push the result to your branch and let CI execute. Once CI is happy and your multi-commit branch is up-to-date, use the GitHub "merge commit" mode to land the PR.
 
 Example of a tidy commit history, with both single-commit and multi-commit PRs:
+![tidy history](https://gist.githubusercontent.com/warner/d41b4ec0fbbe443e528f6adba26e699c/raw/5447c0cd4af9579edbdf4ab1f099f1e478779d65/gc-history-good.png)
 
 Example of a tangled commit history, due to merge commits:
-
+![tangled history](https://gist.githubusercontent.com/warner/d41b4ec0fbbe443e528f6adba26e699c/raw/5447c0cd4af9579edbdf4ab1f099f1e478779d65/gc-history-bad.png)
