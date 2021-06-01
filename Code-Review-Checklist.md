@@ -1,4 +1,4 @@
-_WIP. An initial draft based on a new team member's emerging understanding._
+_WIP. See also [[Coding Style]]. An initial draft based on a new team member's emerging understanding._
 
 We delegate several checks to continuous integration tools:
   - `test`: [[unit testing|agoric sdk unit testing]]
