@@ -1,4 +1,4 @@
-(we'll collect our best-practices and guidelines here)
+(we'll collect our best-practices and guidelines here; note some related material in [[Code Review Checklist]])
 
 ## Git Commit "Headlines"
 
