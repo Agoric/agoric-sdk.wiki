@@ -19,7 +19,7 @@ In short, the subject line needs to be a keyword, followed by an optional exclam
 A CI job will check for adherence and complain if the format is not accepted. Some common errors are:
 
 * `fix(zoe,ertp): update calling convention` (the package name field is not a list, and cannot contain commas)
-* `fix(swingset)!: reload vats correctly` (an exclamation point, if any, must appear at the end of the keyword, before the package name)
+* `fix!(swingset): reload vats correctly` (an exclamation point, if any, must appear after the package name, immediately before the colon)
 
 
 ## Tidy Commit History
