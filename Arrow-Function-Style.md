@@ -6,6 +6,9 @@ harden(foo);
 
 const bar = async (a, b) => a + b;
 harden(bar);
+
+export const baz = (a, b) => a + b;
+harden(bar);
 ```
 
 ```js
