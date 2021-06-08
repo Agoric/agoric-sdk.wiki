@@ -6,3 +6,5 @@ Our best-practices and guidelines include:
 - [[Conventional Commits]]
 
 _Note some related material in [[Code Review Checklist]]_
+
+See also: issues labelled [code-style](https://github.com/Agoric/agoric-sdk/issues?q=label%3Acode-style+).
