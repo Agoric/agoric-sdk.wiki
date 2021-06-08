@@ -5,7 +5,7 @@ Our best-practices and guidelines include:
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
 - whitespace etc.: `yarn lint`
   - Our [eslint-config](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) is based on [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
-- static type checking with typescript and JSDoc: [properjs](http://properjs.org/)
+  - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]
 - Change Logs and Release Notes  
   Each package may use one of two styles:
    - `CHANGELOG.md` is auto-generated from [[Conventional commits]]
@@ -17,6 +17,8 @@ Our best-practices and guidelines include:
 See also: issues labelled [code-style](https://github.com/Agoric/agoric-sdk/issues?q=label%3Acode-style+).
 
 ## todo
+ - [ ] static type checking with typescript and JSDoc: [properjs](http://properjs.org/)
+  - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]
  - [ ] CONTRIBUTING.md : move to or cite from 
  - [ ] [github PR template](https://docs.github.com/en/github/building-a-strong-community/creating-a-pull-request-template-for-your-repository) : move / copy to or cite from 
  - [ ] care with interleaving points: "The hazard is that, when both writing and reading a program, especially when reading other people's programs, an explicit `await` is not salient enough for people to understand that there's a turn boundary there, and that arbitrary turns interleave at that point, invalidating stateful assumptions." -- [erights Apr 2020](https://github.com/Agoric/Jessie/issues/45#issuecomment-615469084)
