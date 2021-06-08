@@ -1,4 +1,4 @@
-JavaScript has several syntaxes for functions / methods. For consistency, conciseness, and security ([#524](https://github.com/Agoric/agoric-sdk/issues/524)), we prefer [arrow function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) syntax:
+JavaScript has several syntaxes for functions / methods. For consistency, conciseness, and security ([#524](https://github.com/Agoric/agoric-sdk/issues/524)), we use [arrow function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) syntax in our preferred dialect, [Jessie](https://github.com/endojs/Jessie):
 
 ```js
 const foo = (a, b) => a + b;
