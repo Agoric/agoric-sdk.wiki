@@ -1,9 +1,12 @@
 Welcome to the agoric-sdk wiki!
 
+Coding guidelines and best practices:
+ * [[Coding Style]]
+
 How to Deploy a new dApp:
  * [[Dapp Deployment Guide]]
 
-Discussion of how to set up testing in our repos:
+How to set up testing in our repos:
  * [[agoric sdk unit testing]]
  * [[Cross repo integration tests]]
 
