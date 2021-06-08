@@ -1,4 +1,4 @@
-_migrating from [[Coding Style]]_
+_part of [[Coding Style]]_
 
 The commit headline (or "subject line") is the first line of the git commit comments, separated from the "body" by a blank line.
 
@@ -18,3 +18,6 @@ A CI job will check for adherence and complain if the format is not accepted. So
 
 * `fix(zoe,ertp): update calling convention` (the package name field is not a list, and cannot contain commas)
 * `fix!(swingset): reload vats correctly` (an exclamation point, if any, must appear after the package name, immediately before the colon)
+
+----
+_category: [[Coding Style]]_
