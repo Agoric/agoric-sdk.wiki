@@ -21,3 +21,5 @@ const obj = {
 
 Look for `name = ` or `name: `.
 
+----
+_category: [[Coding Style]]_
