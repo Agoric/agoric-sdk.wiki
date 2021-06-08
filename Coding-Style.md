@@ -12,9 +12,6 @@ Our best-practices and guidelines include:
 - Version control with git
   - commit messages: [[Conventional Commits]]
   - [[Tidy Commit History]]
-We delegate several checks to continuous integration tools:
-
-_Note some related material in [[Code Review Checklist]]_
 
 See also: issues labelled [code-style](https://github.com/Agoric/agoric-sdk/issues?q=label%3Acode-style+).
 
