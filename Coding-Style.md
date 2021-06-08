@@ -6,7 +6,7 @@ The commit headline (or "subject line") is the first line of the git commit comm
 
 Try to keep this line below 80 characters, so it won't wrap when folks use `git log --oneline`, but that's not a hard limit.
 
-We use the "Conventional Commits" [format](https://www.conventionalcommits.org/en/v1.0.0/#summary) for the headline. Automated tools use this information to determine what version number to use when releasing each package, and to assemble release notes.
+We use the [Conventional Commits format](https://www.conventionalcommits.org/en/v1.0.0/#summary) for the headline. Automated tools use this information to determine what version number to use when releasing each package, and to assemble release notes.
 
 In short, the subject line needs to be a keyword, followed by an optional exclamation point, followed by an optional package name (in parentheses), followed by a colon and space, followed by anything else you want. Some examples:
 
