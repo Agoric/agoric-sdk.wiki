@@ -8,7 +8,7 @@ Try to keep this line below 80 characters, so it won't wrap when folks use `git 
 
 We use the [Conventional Commits format](https://www.conventionalcommits.org/en/v1.0.0/#summary) for the headline. Automated tools use this information to determine what version number to use when releasing each package, and to assemble release notes.
 
-In short, the subject line needs to be a keyword, followed by an optional exclamation point, followed by an optional package name (in parentheses), followed by a colon and space, followed by anything else you want. Some examples:
+In short, the subject line needs to be a keyword, followed by an optional package name (in parentheses), followed by an optional exclamation point, followed by a colon and space, followed by anything else you want. Some examples:
 
 * `chore(swingset): refactor GC code`
 * `fix(swingset)!: change buildRootObject API`. The `!` marks this as a breaking change, incurring a larger version-number bump. For the `@lerna/conventional-commits` tooling to recognize the breaking change, there must also be a `BREAKING CHANGE: Description of what breaks.` in the body of the commit message, which will get incorporated in the generated `CHANGELOG.md`.
