@@ -22,3 +22,5 @@ See also: issues labelled [code-style](https://github.com/Agoric/agoric-sdk/issu
  - [ ] care with interleaving points: "The hazard is that, when both writing and reading a program, especially when reading other people's programs, an explicit `await` is not salient enough for people to understand that there's a turn boundary there, and that arbitrary turns interleave at that point, invalidating stateful assumptions." -- [erights Apr 2020](https://github.com/Agoric/Jessie/issues/45#issuecomment-615469084)
  - [ ] exceptions are not for flow control (or "errors are not normal API" or something like that)
  - [ ] use `unknown` rather than `any` in type declarations (or document justification for `any`) [SES-shim/issues/600](https://github.com/Agoric/SES-shim/issues/600)
+ - [ ] identify code not intended to be written in Jessie (@erights Jun 8)
+
