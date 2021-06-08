@@ -1,4 +1,4 @@
-_migrating from [[Coding Style]]_
+_part of [[Coding Style]]_
 
 Please try to leave the Git history tidy and readable. This helps with `git bisect`, as well as basic human readability.
 
@@ -19,3 +19,6 @@ Example of a tidy commit history, with both single-commit and multi-commit PRs:
 
 Example of a tangled commit history, due to merge commits:
 ![tangled history](https://gist.githubusercontent.com/warner/d41b4ec0fbbe443e528f6adba26e699c/raw/5447c0cd4af9579edbdf4ab1f099f1e478779d65/gc-history-bad.png)
+
+---- 
+_category: [[Coding Style]]_
