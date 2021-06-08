@@ -3,7 +3,8 @@ Our best-practices and guidelines include:
 - [[OCap Discipline]]
 - [[Arrow Function Style]]
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
-- whitespace etc.: `yarn lint` with [eslint-config](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config)
+- whitespace etc.: `yarn lint`
+  - Our [eslint-config](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) is based on [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
 - static type checking with typescript and JSDoc: [properjs](http://properjs.org/)
 - Change Logs and Release Notes  
   Each package may use one of two styles:
