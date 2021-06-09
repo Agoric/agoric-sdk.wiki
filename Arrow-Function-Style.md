@@ -12,9 +12,9 @@ harden(bar);
 ```
 
 ```js
-const obj = {
+const obj = harden({
   add: (a, b) => a + b,
-};
+});
 ```
 
 ## Finding without `function foo`
