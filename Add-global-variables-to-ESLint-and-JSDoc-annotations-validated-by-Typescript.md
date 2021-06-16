@@ -16,7 +16,9 @@ Make sure to remove any `/* global */` comments as they will cause a linting err
 Find or add a `globals.d.ts` to your package. Within the file, add a line, like:
 
 ```ts
-declare var makeKind: function;
+declare global {
+  var makeKind: function;
+}
 ```
 
 In the `jsconfig.json` for your package, make sure the `globals.d.ts` is included:
