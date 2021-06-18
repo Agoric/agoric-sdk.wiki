@@ -16,6 +16,21 @@ Our best-practices and guidelines include:
 
 See also: issues labelled [code-style](https://github.com/Agoric/agoric-sdk/issues?q=label%3Acode-style+).
 
+## vs-code eslint plugin flakiness
+
+_where to put this? under eslint, vs-code, or other?_
+
+symptoms:
+```
+[Error - 11:42:15 AM] ESLint stack trace:
+[Error - 11:42:15 AM] Error: Failed to load config "@endo" to extend from.
+```
+
+treatment: try restarting vs code
+
+see also https://github.com/Agoric/agoric-sdk/pull/3355
+
+
 ## todo
  - [ ] static type checking with typescript and JSDoc: [properjs](http://properjs.org/)
   - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]
