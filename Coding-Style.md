@@ -26,9 +26,11 @@ symptoms:
 [Error - 11:42:15 AM] Error: Failed to load config "@endo" to extend from.
 ```
 
-treatment: try restarting vs code
+treatment: restart the eslint plug-in:
+ - Command palette (Ctrl + P), "Developer: reload window", or
+ - quit and restart vs-code
 
-see also https://github.com/Agoric/agoric-sdk/pull/3355
+_background: [#3355](https://github.com/Agoric/agoric-sdk/pull/3355)_
 
 
 ## todo
