@@ -7,7 +7,7 @@ First, stop your node and copy the contents of `$HOME/.ag-chain-cosmos` to keep 
 ```shell
 myKey=<your key name (the one you specified with `keys add`) or address (agoric1...)>
 myMoniker="<the actual value you want to use as your validator's moniker>"
-chainName=agorictest-11
+chainName=agorictest-13
 
 # Stop your node.
 systemctl stop ag-chain-cosmos
