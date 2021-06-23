@@ -2,7 +2,7 @@ _part of: [[Validator Guide for Incentivized Testnet]]_
 
 **Note Well**: `ag-chain-cosmos` and `ag-cosmos-helper` use different directories. Keys are managed with `ag-cosmos-helper`, usually, so we need to tell `ag-chain-cosmos` where to find those keys with the `--keyring-dir` argument:
 
-If the software release is not ready for the chain, you can still use the previous software to create your `gentx`.
+**NOTE**: The **agorictest-12** release is reported to work better than the **agorictest-13** release for this purpose. See https://github.com/Agoric/testnet-notes/issues/10.
 
 First, stop your node and copy the contents of `$HOME/.ag-chain-cosmos` to keep a backup of it.
 
