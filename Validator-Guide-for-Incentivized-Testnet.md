@@ -47,13 +47,8 @@ From `testnet.agoric.net`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| 2021-06-24 | `v0.26.5` | >>[`agorictest-13`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-13)<< | 02b6507 | `agorictest-13` |
-| 2021-05-10 | `v0.26.2` | [`agorictest-12`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-12) | d8f34ff | `agorictest-12` |
-| 2021-05-06 | `v0.26.1` | [`agorictest-11`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-11) | f4b0e0b | `agorictest-11` |
-| 2021-04-19 | `v0.25.3` | [`agorictest-10`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-10) | 7d87aad | `agorictest-8` |
-| 2021-04-15 | `v0.25.2` | [`agorictest-9`](https://github.com/Agoric/agoric-sdk/tree/agorictest-9/) | 65c6d743 | agorictest-9
-| 2021-04-14 | `v0.25.1` | [`agorictest-8`](https://github.com/Agoric/agoric-sdk/tree/agorictest-8/) | 55807af8 | agorictest-8
-| 2021-03-24 | `v0.24.3` | [`@agoric/sdk@2.15.1`](https://github.com/Agoric/agoric-sdk/tree/@agoric/sdk@2.15.1/) | ed0ffad | agorictest-7 
+| 2021-06-25 | `v0.26.7` | >>[`agorictest-14`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-14)<< | a62941a | `agorictest-14` |
+| 2021-06-24 | `v0.26.5` | [`agorictest-13`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-13) | 02b6507 | `agorictest-13` |
 
 # Installing an Agoric Validator
 
