@@ -1,3 +1,9 @@
+# THIS IS STALE 
+
+Please see [Beta Getting Started](https://agoric.com/documentation/getting-started/beta.html)
+***
+
+
 # Prerequisites
 
 You must have tested your Dapp (dapp-encouragement in this guide) locally to ensure it will work as you expect.
