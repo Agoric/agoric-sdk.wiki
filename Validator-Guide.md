@@ -7,7 +7,7 @@ see:
 
 ### What does Power Change: 49 -> 0 mean?
 
-Your validator was jailed.
+Your validator was jailed.  If your validator never signed any blocks be sure to read the next section before trying to unjail.
 
 ### How can I verify my validator is properly created?
 
@@ -15,7 +15,7 @@ You can run a [simple check script](https://gist.github.com/michaelfig/2319d0573
 
 If this script runs to completion but fails to find your key on-chain, then no amount of unjailing will help you.
 
-You should try to recover the `~/.ag-chain-cosmos/config/*_key.json` files that were present when you ran your `gentx` or `tx create-validator`, then you can rerun the script, and it should complete successfully.  After that, restart (but don't reset), and unjail your node.
+You should try to recover the validator node key from the `~/.ag-chain-cosmos/config/*_key.json` files that were present when you ran your `gentx` or `tx create-validator` (this is **NOT** the same as the operator key you manage with `ag-cosmos-helper`).  After that, you can rerun the script, and it should complete successfully.  After that, restart (but don't reset), and unjail your node.
 
 If you can't, you'll have to make a new operator account, transfer tokens to it, and `tx create-validator` again.
 
