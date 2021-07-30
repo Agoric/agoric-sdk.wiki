@@ -51,7 +51,7 @@ The Agoric platform currently uses Node.js (version 14.15.0 or higher) to evalua
 
 ```sh
 # Download the nodesource PPA for Node.js
-curl https://deb.nodesource.com/setup_12.x | sudo bash
+curl https://deb.nodesource.com/setup_14.x | sudo bash
 
 # Download the Yarn repository configuration
 # See instructions on https://legacy.yarnpkg.com/en/docs/install/
@@ -64,7 +64,7 @@ sudo apt upgrade -y
 
 # Install Node.js, Yarn, and build tools
 # Install jq for formatting of JSON data
-sudo apt install nodejs=12.* yarn build-essential jq -y
+sudo apt install nodejs=14.* yarn build-essential jq -y
 ```
 
 ## Install Go
