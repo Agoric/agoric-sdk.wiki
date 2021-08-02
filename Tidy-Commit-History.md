@@ -2,6 +2,13 @@ _part of [[Coding Style]]_
 
 Please try to leave the Git history tidy and readable. This helps with `git bisect`, as well as basic human readability.
 
+**GOOD:** tidy commit history, with both single-commit and multi-commit PRs:  
+![tidy history](https://gist.githubusercontent.com/warner/d41b4ec0fbbe443e528f6adba26e699c/raw/5447c0cd4af9579edbdf4ab1f099f1e478779d65/gc-history-good.png)
+
+**BAD:** tangled commit history, due to merge commits:  
+![tangled history](https://gist.githubusercontent.com/warner/d41b4ec0fbbe443e528f6adba26e699c/raw/5447c0cd4af9579edbdf4ab1f099f1e478779d65/gc-history-bad.png)
+
+
 Some PRs wind up with many tiny commits as feedback issues are addressed. Please consider rewriting or squashing the commits together so the result tells a better story. It's fine to wind up with multiple commits in a PR, and sometimes this is far more readable than if they were all squashed into a single commit (i.e. one commit moves some files around or performs non-behavior-changing refactoring, then the second commit makes the real behavioral changes). Having lots of tiny "fixed typo" commits is noisy and distracting for the later reader. My practice is to address feedback on the branch in-place with new (small) commits, then once approval is received, squash the small commits into the others until the sequence is easy to read, force-push the branch and allow CI to check my work, then land. The code tree on my squashed branch should be exactly the same as the one approved by reviewers.
 
 In a straight-line sequence of commits, each one should move the tree from one functional coherent state to the next (all tests should pass on every commit). When merges occur, the left-most parent of each merge should move the tree from one functional coherent state to the next. It's ok for the changes on the right-hand side to fail tests, e.g. if one commit introduces a new test, and the second commit fixes the bug it revealed.
@@ -13,12 +20,6 @@ If a PR involves multiple commits, it is even more important to rebase first, be
 The GitHub PR page offers an "Update branch" button when your branch is not up to date. Pushing this creates a merge commit with the current trunk as the left-hand parent, and your branch as the right-hand. This is fine to let CI test the updated code, but the result can get tangled if landed as-is, especially if the "Update branch" button is used multiple times. When the PR only contains a single commit, landing it with "squash" or "rebase" will take care of everything. But if it contains multiple commits, the result will be ugly.
 
 If your PR contains multiple commits and is not up-to-date with trunk, please run `git rebase master` locally, which should collapse the history into just the commits you care about, removing all the spurious merges. Then force-push the result to your branch and let CI execute. Once CI is happy and your multi-commit branch is up-to-date, use the GitHub "merge commit" mode to land the PR.
-
-Example of a tidy commit history, with both single-commit and multi-commit PRs:
-![tidy history](https://gist.githubusercontent.com/warner/d41b4ec0fbbe443e528f6adba26e699c/raw/5447c0cd4af9579edbdf4ab1f099f1e478779d65/gc-history-good.png)
-
-Example of a tangled commit history, due to merge commits:
-![tangled history](https://gist.githubusercontent.com/warner/d41b4ec0fbbe443e528f6adba26e699c/raw/5447c0cd4af9579edbdf4ab1f099f1e478779d65/gc-history-bad.png)
 
 ---- 
 _category: [[Coding Style]]_
