@@ -2,6 +2,7 @@ Our best-practices and guidelines include:
 
 - [[OCap Discipline]]
 - [[Arrow Function Style]]
+- Modules and packages: [Rules for import specifiers (`import ... from './x.js';`) in in our RESM to NESM transition](https://github.com/Agoric/agoric-sdk/pull/3634#issuecomment-896159044)
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
 - whitespace etc.: `yarn lint`
   - Our [eslint-config](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) is based on [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
