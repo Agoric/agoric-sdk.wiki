@@ -1,6 +1,6 @@
 Our best-practices and guidelines include:
 
-- [[Hardened JS]](https://github.com/Agoric/documentation/blob/js-hardened-intro/main/platform/hardened-js.md) aka Jessie
+- [Hardened JS](https://github.com/Agoric/documentation/blob/js-hardened-intro/main/platform/hardened-js.md) aka Jessie
   - [[Arrow Function Style]]
 - [[OCap Discipline]]
 - Modules and packages: [Rules for import specifiers (`import ... from './x.js';`) in in our RESM to NESM transition](https://github.com/Agoric/agoric-sdk/pull/3634#issuecomment-896159044)
