@@ -1,7 +1,8 @@
 Our best-practices and guidelines include:
 
+- [[Hardened JS]](https://github.com/Agoric/documentation/blob/js-hardened-intro/main/platform/hardened-js.md) aka Jessie
+  - [[Arrow Function Style]]
 - [[OCap Discipline]]
-- [[Arrow Function Style]]
 - Modules and packages: [Rules for import specifiers (`import ... from './x.js';`) in in our RESM to NESM transition](https://github.com/Agoric/agoric-sdk/pull/3634#issuecomment-896159044)
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
 - whitespace etc.: `yarn lint`
