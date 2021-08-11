@@ -23,5 +23,7 @@ The GitHub PR page offers an **Update branch** button when your branch is not up
 
 If your PR contains multiple commits and is not up-to-date with trunk, please run `git rebase master` locally, which should collapse the history into just the commits you care about, removing all the spurious merges. Then force-push the result to your branch and let CI execute. Once CI is happy and your multi-commit branch is up-to-date, use the GitHub **merge commit** mode to land the PR.
 
+[Stacking pull requests](https://www.michaelagreiler.com/stacked-pull-requests/) is a good technique for building a sequence of separately-reviewable pull requests that build upon each other, minimizing merge conflicts among your own changes. [Tools for restacking branches](https://abhinavg.net/posts/restacking-branches/) exist that make it easier to update multiple pull requests as you apply review feedback to prior changes.
+
 ---- 
 _category: [[Coding Style]]_
