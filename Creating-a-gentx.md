@@ -2,14 +2,14 @@ _part of: [[Validator Guide for Incentivized Testnet]]_
 
 **Note Well**: `ag-chain-cosmos` and `ag-cosmos-helper` use different directories. Keys are managed with `ag-cosmos-helper`, usually, so we need to tell `ag-chain-cosmos` where to find those keys with the `--keyring-dir` argument:
 
-**NOTE**: The **agorictest-12** release is reported to work better than the **agorictest-13** release for this purpose. See https://github.com/Agoric/testnet-notes/issues/10.
+**NOTE**: The **agorictest-16** release should work for generating a `gentx` for the launch of `agorictest-17`.
 
 First, stop your node and copy the contents of `$HOME/.ag-chain-cosmos` to keep a backup of it.
 
 ```shell
 myKey=<your key name (the one you specified with `keys add`) or address (agoric1...)>
 myMoniker="<the actual value you want to use as your validator's moniker>"
-chainName=agorictest-13
+chainName=agorictest-17
 
 # Stop your node.
 systemctl stop ag-chain-cosmos
