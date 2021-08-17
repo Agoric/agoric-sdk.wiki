@@ -146,6 +146,10 @@ If the software version does not match, then please check your `$PATH` to ensure
 
 # Configuring Your Node
 
+## Creating a gentx
+
+Only if instructed, you should see [[Creating a gentx]] to make a gentx before the chain is launched instead of trying to initialize your node on the network.  Then you can stop here until the genesis.json is published.
+
 ## Check the Network Parameters
 
 To check the current testnet network parameters:
@@ -400,10 +404,6 @@ ag-cosmos-helper status 2>&1 | jq .ValidatorInfo
 
 After you have completed this guide, your validator should be up and ready to receive delegations. Note that only the top 100 validators by weighted stake (self-delegations + other delegations) are eligible for block rewards. To view the current validator list, check out an Agoric block explorer (in the [Network Status section](#Network-Status)).
 
-
-## Creating a gentx
-
-see [[Creating a gentx]]
 
 ## Frequently Asked Questions
 
