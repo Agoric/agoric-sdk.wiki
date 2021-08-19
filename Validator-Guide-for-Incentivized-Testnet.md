@@ -49,7 +49,7 @@ From `testnet.agoric.net`, you can find the current [`chain.json`](https://testn
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| 2021-08-19 @ 18:00 UTC | `v0.33.3` | [agorictest-17](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-17) | 6dc7152  | `agorictest-17`
+| 2021-08-19 @ 18:00 UTC | `v0.33.3` | >>[`agorictest-17`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-17)<< | 6dc7152  | `agorictest-17`
 | 2021-07-01 | `v0.26.9` | [`agorictest-16`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-16) | 2706020 | `agorictest-16` |
 | 2021-06-28 | `v0.26.8` | [`agorictest-15`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-15) | 330365c | `agorictest-15` |
 | 2021-06-26 | `v0.26.7` | [`agorictest-14`](https://github.com/Agoric/agoric-sdk/releases/tag/agorictest-14) | a62941a | `agorictest-14` |
