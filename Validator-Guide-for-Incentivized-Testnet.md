@@ -4,7 +4,7 @@ _The Agoric networks are still under active development, and should not be used 
 
 See the main [Agoric Incentivized Testnet site](https://validate.agoric.com/) for an overview.
 
-Note especially [Instructions on collecting "slogfiles"](https://validate.agoric.com/1502a834856c45c693041aed8e30b7b6).
+Note especially [Instructions on collecting "slogfiles"](https://validate.agoric.com/7b2b930d508d4f3999788264236c7aff).
 
 
 ## Join Discord Chat for Technical Discussion
