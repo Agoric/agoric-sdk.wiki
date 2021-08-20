@@ -337,7 +337,7 @@ The above loop will poll your node every 5 seconds, displaying the `sync_info`. 
 ag-chain-cosmos tendermint show-validator
 ```
 
-This will display something like `agoricvalconspub1...`. Paste this key somewhere you can access it in the below step.
+This will display something like `{"@type":"/cosmos.crypto...`. Paste this key somewhere you can access it in the below step.
 
 ## Submit the create-validator transaction
 
@@ -347,7 +347,7 @@ You can see the options for creating a validator:
 ag-cosmos-helper tx staking create-validator -h
 ```
 
-An example of creating a validator with 50 BLD self-delegation and 10% commission.  You need the correct `--pubkey=` flag as described in the previous section, or you will **lose your staking tokens**:
+An example of creating a validator with 50 BLD self-delegation and 10% commission.  You need the correct `--pubkey=` flag with the key in single quotes as described in the previous section, or you will **lose your staking tokens**:
 
 ```sh
 # Set the chainName value again
@@ -358,7 +358,7 @@ echo $chainName
 ag-cosmos-helper tx staking create-validator \
   --amount=50000000ubld \
   --broadcast-mode=block \
-  --pubkey=<your-agoricvalconspub1-key> \
+  --pubkey='{"@type":"/cosmos.crypto...' \
   --moniker=<your-node-name> \
   --website=<your-node-website> \
   --details=<your-node-details> \
