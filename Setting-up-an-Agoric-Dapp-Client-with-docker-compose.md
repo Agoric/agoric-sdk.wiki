@@ -154,3 +154,5 @@ docker-compose ps
 If you want to reset the client state (note that this will **LOSE ALL
 TOKENS**), use `docker-compose down -v` to remove the persistent
 volume.
+
+If you just want to create a new client, then shut down your `ag-solo` service [as described above](#persistent-state-the-ag-solo-volume).  That makes port 8000 available again.  Then, create and change to a differently-named directory and start again by downloading the `docker-compose.yml` into the new directory and continuing from there.  The different name will mean that the docker containers and state won't conflict with your previous client.
