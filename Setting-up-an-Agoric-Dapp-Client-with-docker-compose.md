@@ -151,8 +151,13 @@ docker-compose ps
 
 ### DANGER ZONE
 
-If you want to reset the client state (note that this will **LOSE ALL
+You have two different choices for initializing a new client:
+
+A. If you just want to create a new client then:
+  1. shut down your `ag-solo` service [as described above](#persistent-state-the-ag-solo-volume).  That makes port 8000 available again.  
+  2. create and change to a differently-named directory
+  3. download the `docker-compose.yml` into the new directory and continue from there.  The different name will mean that the docker containers and state won't conflict with your previous client.
+
+B. On the other hand, if you want to reset the client state (note that this will **LOSE ALL ITS
 TOKENS**), use `docker-compose down -v` to remove the persistent
 volume.
-
-If you just want to create a new client, then shut down your `ag-solo` service [as described above](#persistent-state-the-ag-solo-volume).  That makes port 8000 available again.  Then, create and change to a differently-named directory and start again by downloading the `docker-compose.yml` into the new directory and continuing from there.  The different name will mean that the docker containers and state won't conflict with your previous client.
