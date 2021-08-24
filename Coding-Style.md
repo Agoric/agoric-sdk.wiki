@@ -4,7 +4,6 @@ Our best-practices and guidelines include:
   - [[Arrow Function Style]]
   - [[No Nested Await]]
 - [[OCap Discipline]]
-- Modules and packages: [Rules for import specifiers (`import ... from './x.js';`) in in our RESM to NESM transition](https://github.com/Agoric/agoric-sdk/pull/3634#issuecomment-896159044)
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
 - whitespace etc.: `yarn lint`
   - Our [eslint-config](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) is based on [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
@@ -35,6 +34,23 @@ treatment: restart the eslint plug-in:
 
 _background: [#3355](https://github.com/Agoric/agoric-sdk/pull/3355)_
 
+## Module systems
+
+Agoric SDK and most Dapps use Node.js modules (NESM).
+
+Each `package.json` has properties that indicate whether it is using Node.js modules (NESM) or emulated modules using [standardthings/esm](https://github.com/standard-things/esm), which we call RESM for short, since the invocation is `node -r esm entrypoint.js`. Modules in a NESM package _should_ have a `"type": "module"` property in `package.json`, and modules in a RESM package _must not_ have a `"type": "module"` property in their `package.json` on Node.js 12 or newer. A RESM package will also have `-r esm` in any scripts, a `"ava": {"require": ["esm"]}` directive, and a dependency or dev-dependency on `"esm"`. A RESM package must use the Agoric fork of `esm`, like `"esm": "agoric-labs/esm#Agoric-built"` or `"resolutions": {"**/esm": "agoric-labs/esm#Agoric-built"}` to be able to import from NESM-migrated packages. Published versions of `esm` can only import other RESM packages, transitively.
+
+## Rules for module import specifiers
+
+The following guidance applies to NESM packaging, and is stricter than RESM, which is a thin veneer over Node.js’s implementation of CommonJS.
+
+- All import specifiers within the same package are merely paths to the exact file, must have an extension, and must begin with `./` or `../` to distinguish them from specifiers for modules in other packages.
+- Any specifier that is the exact name of another package does not need an extension. The reference points, effectively, at `package.json` which must have a `main` property that points to an exact file with an extension.
+- Any other external specifier needs to have an extension.
+
+The motivation behind the rules is that ESM is intended to be more suitable for direct use on the web, which means that ESM does not have a “search path”, won’t issue a sequence of HTTP requests until the response is not 404. It will only try one URL for each module specifier. That disqualifies old tricks like probing the extension (is there a `.node` DLL? is there a `.js` file?) or probing for `name` (if name is a file) or `name/index` (if name is a directory).
+
+These rules are not exhaustive.  Node.js ESM introduces the properties `exports` and `imports` in `package.json` that provide module aliases externally or internally to a package. When using `exports`, another package *cannot* reach for an arbitrary module in another package. There must be an alias, so packages can determine their own API surface and often provide better names, like `@agoric/zoe/contract-support`, which would not need an extension. The sensible convention going forward, after RESM is fully exorcised, would be that *all* external module specifiers are aliases and should not have extensions. We’re not there yet.
 
 ## todo
  - [ ] emphasize Jessie; e.g. objects-as-closures over `class`
