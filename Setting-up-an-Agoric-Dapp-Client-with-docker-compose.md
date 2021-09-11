@@ -28,7 +28,8 @@ In particular, be sure to:
  3. [Register your client via the Agoric discord faucet](#register-your-client-via-the-agoric-discord-faucet)
  4. [Issue an unguessable URL to the wallet](#open-the-agoric-wallet-using-an-unguessable-url): `docker-compose exec ag-solo agoric open --repl`
 
-See also: [How To: Connect Your Wallet video](https://www.youtube.com/watch?v=e5LQx0EqR0o).
+See also: [Agoric Wallet Set-up Video Walkthrough](https://www.youtube.com/watch?v=e5LQx0EqR0o).  
+[![image](https://user-images.githubusercontent.com/150986/132946048-aae40291-381a-4e81-b4ad-f6f02d92910c.png)](https://www.youtube.com/watch?v=e5LQx0EqR0o)
 
 ## Detailed Instructions
 
