@@ -1,5 +1,7 @@
-## Note for Incentivized Testnet participants:
+## Quick Start (Overview)
 
+<details>
+<summary>Note for Incentivized Testnet participants</summary>
 Some of the following instructions are different if you're on the incentivised testnet.
 In particular, be sure to:
 
@@ -17,8 +19,9 @@ In particular, be sure to:
   # exit Bash
   exit
   ```
+</details>
 
-## Quick Start (Overview)
+
  0. [Install Docker Compose](#install-docker-compose) (if you haven't already)
  1. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
  2. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
