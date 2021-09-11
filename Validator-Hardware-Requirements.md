@@ -1,3 +1,5 @@
+_part of (Validator Guide)[Validator-Guide]_
+
 You should select an all-purpose server with
 
  - at least **4 GB of RAM**,
