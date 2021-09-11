@@ -4,6 +4,7 @@ Our best-practices and guidelines include:
   - [[Arrow Function Style]]
   - [[No Nested Await]]
 - [[OCap Discipline]]
+- [[Creating User-friendly Errors]]
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
 - whitespace etc.: `yarn lint`
   - Our [eslint-config](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) is based on [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
