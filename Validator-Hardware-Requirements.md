@@ -1,4 +1,4 @@
-_part of (Validator Guide)[Validator-Guide]_
+_part of [Validator Guide](Validator-Guide)_
 
 You should select an all-purpose server with
 
