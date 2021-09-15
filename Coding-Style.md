@@ -9,7 +9,7 @@ Our best-practices and guidelines include:
 - whitespace etc.: `yarn lint`
   - Our [eslint-config](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) is based on [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
   - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]
-  - [[Lint|Set up Agoric lint rules for new projects]]
+  - [[Set up Agoric lint rules for new projects|Lint]]
 - Change Logs and Release Notes  
   Each package may use one of two styles:
    - `CHANGELOG.md` is auto-generated from [[Conventional commits]]
