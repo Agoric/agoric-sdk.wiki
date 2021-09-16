@@ -6,10 +6,9 @@ Our best-practices and guidelines include:
 - [[OCap Discipline]]
 - [[Creating User-friendly Errors]]
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
-- whitespace etc.: `yarn lint`
-  - Our [eslint-config](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) is based on [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
-  - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]
+- whitespace etc.: `yarn lint` with [our flavor](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) of [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
   - [[Set up Agoric lint rules for new projects|Lint]]
+  - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]
 - Change Logs and Release Notes  
   Each package may use one of two styles:
    - `CHANGELOG.md` is auto-generated from [[Conventional commits]]
