@@ -1,5 +1,7 @@
 # Linting for Agoric Style
 
+_part of [[Coding Style]]_
+
 To be consistent with Agoric style, packages must use Agoric’s eslint rules and tooling. These are captured in packages, `@agoric/eslint-config` and `@agoric/eslint-plugin`. These must be configured in each of a project’s `package.json` files. The best way to get set up is to graft the most up-to-date properties from an example dapp like [`dapp-card-store`](https://github.com/agoric/dapp-card-store).
 
 - [package.json](https://github.com/Agoric/dapp-card-store/blob/main/package.json)
