@@ -51,7 +51,7 @@ Docker Compose is included as part of those desktop installs. You will need to o
 
 ### Start background `ag-solo`
 Get
-[docker-compose.yml (for beta)](https://beta.agoric.net/docker-compose.yml) or [docker-compose.yml (for testnet)](https://testnet.agoric.net/docker-compose.yml), make sure it's in the current directory of your terminal, and enter the following commands:
+[docker-compose.yml (for beta / devnet)](https://beta.agoric.net/docker-compose.yml); make sure it's in the current directory of your terminal, and enter the following commands:
 
 ```sh
 docker-compose pull    # get the current image
