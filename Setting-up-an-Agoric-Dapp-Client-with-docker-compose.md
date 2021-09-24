@@ -127,7 +127,7 @@ Visit that URL to open the Agoric wallet and REPL.
 Right away the wallet should show "connected" to the local `ag-solo`,
 but most of the page is inactive while it does a few on-chain
 transactions to locate issuers and such. Then you should see a few
-purses with balances of various (fictitous) tokens.
+purses with balances of various (fictitious) tokens.
 
 ## Persistent state: the `ag-solo` volume
 
