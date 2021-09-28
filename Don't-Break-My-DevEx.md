@@ -17,3 +17,5 @@ If breakpoints and `debugger;` statements don't work in vs-code, it's a drag.
 ### npm package XYZ breaks when I use it with SES / lockdown
 
 _Most_ JavaScript in the wild gets along fine with SES. But when, for example, React tries to do some platform refinement of its own after `lockdown()`, life gets complicated. See also [`lockdown` Options](https://github.com/endojs/endo/blob/master/packages/ses/lockdown-options.md)
+
+See also: [devex issues](https://github.com/Agoric/agoric-sdk/issues?q=is%3Aissue+label%3Adevex)
