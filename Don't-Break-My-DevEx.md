@@ -8,6 +8,8 @@ If you're making a change that refines the platform, you put the developer exper
 
 In so-called "swingset tests" that run contract code in a compartment, make sure stack traces (with file and line numbers!) still work. For example, break something in `packages/zoe/test/swingsetTests` and see if you get a good diagnostic. _TODO: something more specific?_
 
+Also check for censored vs. uncensored error messages. (_how, specifically?_)
+
 ## vs-code debugging
 
 If breakpoints and `debugger;` statements don't work in vs-code, it's a drag.
