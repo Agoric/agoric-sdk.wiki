@@ -14,6 +14,10 @@ Also check for censored vs. uncensored error messages. (_how, specifically?_)
 
 If breakpoints and `debugger;` statements don't work in vs-code, it's a drag.
 
+## REPL
+
+Evaluating expressions and assigning values in the REPL is pretty important. 
+
 ## Appendix: rough edges that should probably be documented somewhere else
 
 ### npm package XYZ breaks when I use it with SES / lockdown
