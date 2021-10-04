@@ -6,6 +6,6 @@ Previously, we used the keybase `#engineering` channel to coordinate this. The p
 
 We're experimenting with https://mergify.io now (@michaelfig is driving).
 
-For repositories that have opted into the Mergify queue management, you can add an `automerge:<method>` GitHub label (in the Labels section to the right of the PR conversation) to a PR to have it queued for landing on trunk.  This is a more powerful replacement for hitting the `Automerge` button on GitHub, which will help replace the manual rebasing process.
+For repositories that have opted into the Mergify queue management, you can add an `automerge:<method>` GitHub label (in the `Labels` section to the right of the PR conversation) to a PR to have it queued for landing on trunk.  This is a more powerful replacement for hitting the `Automerge` button on GitHub, which will help replace the manual rebasing process.
 
 If you'd like, you can see the current merge queue at https://dashboard.mergify.io
