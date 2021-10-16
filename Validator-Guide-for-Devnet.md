@@ -121,7 +121,7 @@ To verify that Agoric Cosmos support has been built, check especially the `versi
 ag-chain-cosmos version --long
 
 name: agoriccosmos
-server_name: ag-cosmos-server
+server_name: agd
 version: <SOFTWARE-VERSION>
 commit: <GIT-COMMIT>
 build_tags: ""
@@ -230,13 +230,7 @@ sudo systemctl start ag-chain-cosmos
 To check on the status of syncing:
 
 ```sh
-ag-cosmos-helper status 2>&1 | jq .SyncInfo
-```
-
-If this command fails with `parse error: ...`, then try just:
-
-```sh
-ag-cosmos-helper status
+ag-cosmos-helper status | jq .SyncInfo
 ```
 
 ## `ag-cosmos-helper status` Errors
