@@ -10,23 +10,24 @@ First, stop your node and copy the contents of `$HOME/.agoric` to keep a backup 
 myKey=<your key name (the one you specified with `keys add`) or address (agoric1...)>
 myMoniker="<the actual value you want to use as your validator's moniker>"
 chainName=agorictest-18
+AGD=ag0
 
 # Stop your node.
-systemctl stop ag0
+systemctl stop $AGD
 
 # Keep a backup of your old validator directory.
 cp -a ~/.agoric ~/backup-before-$chainName
 
 # Reset your genesis state.
-ag0 init --overwrite "$myMoniker"
+$AGD init --overwrite "$myMoniker"
 
 # This following command solves
 # Error: failed to validate account in genesis: account agoric1... does not have a balance in the genesis state
-ag0 add-genesis-account $myKey 50000000ubld
+$AGD add-genesis-account $myKey 50000000ubld
 
 # Create the gentx.
 # Note, your gentx will be rejected if you use any amount greater than 50000000ubld.
-ag0 gentx $myKey 50000000ubld --output-document=gentx.json \
+$AGD gentx $myKey 50000000ubld --output-document=gentx.json \
   --chain-id=$chainName \
   --moniker="$myMoniker" \
   --website=<your-node-website> \
