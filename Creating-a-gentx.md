@@ -22,13 +22,12 @@ ag0 init --overwrite "$myMoniker"
 
 # This following command solves
 # Error: failed to validate account in genesis: account agoric1... does not have a balance in the genesis state
-ag0 add-genesis-account $myKey 50000000ubld --keyring-dir=$HOME/.ag-cosmos-helper
+ag0 add-genesis-account $myKey 50000000ubld
 
 # Create the gentx.
 # Note, your gentx will be rejected if you use any amount greater than 50000000ubld.
 ag0 gentx $myKey 50000000ubld --output-document=gentx.json \
   --chain-id=$chainName \
-  --keyring-dir=$HOME/.ag-cosmos-helper \
   --moniker="$myMoniker" \
   --website=<your-node-website> \
   --details=<your-node-details> \
