@@ -118,7 +118,7 @@ Note that you will need to keep the `agoric-sdk` directory intact when running t
 To verify that Agoric Cosmos support has been built, check especially the `version` matches the software version described in the [Network Status section](#Network-Status):
 
 ```sh
-ag-chain-cosmos version --long
+agd version --long
 
 name: agoriccosmos
 server_name: agd
@@ -128,7 +128,7 @@ build_tags: ""
 go: go version go1.15.7 linux/amd64]
 ```
 
-If the software version does not match, then please check your `$PATH` to ensure the correct `ag-chain-cosmos` is running.
+If the software version does not match, then please check your `$PATH` to ensure the correct `agd` is running.
 
 # Configuring Your Node
 
@@ -156,17 +156,17 @@ If you've never initialized your validator before, use:
 ```sh
 # Replace <your_moniker> with the public name of your node.
 # NOTE: The `--home` flag (or `AG_CHAIN_COSMOS_HOME` environment variable) determines where the chain state is stored.
-# By default, this is `$HOME/.ag-chain-cosmos`.
-ag-chain-cosmos init --chain-id $chainName <your_moniker>
+# By default, this is `$HOME/.agoric`.
+agd init --chain-id $chainName <your_moniker>
 ```
 
 Once you have an initialized validator, do:
 
 ```sh
 # Download the genesis file
-curl https://devnet.agoric.net/genesis.json > $HOME/.ag-chain-cosmos/config/genesis.json 
+curl https://devnet.agoric.net/genesis.json > $HOME/.agoric/config/genesis.json 
 # Reset the state of your validator.
-ag-chain-cosmos unsafe-reset-all
+agd unsafe-reset-all
 ```
 
 ### Adjust configuration
@@ -182,9 +182,9 @@ seeds=$(jq '.seeds | join(",")' < chain.json)
 echo $peers
 echo $seeds
 # Fix `Error: failed to parse log level`
-sed -i.bak 's/^log_level/# log_level/' $HOME/.ag-chain-cosmos/config/config.toml
+sed -i.bak 's/^log_level/# log_level/' $HOME/.agoric/config/config.toml
 # Replace the seeds and persistent_peers values
-sed -i.bak -e "s/^seeds *=.*/seeds = $seeds/; s/^persistent_peers *=.*/persistent_peers = $peers/" $HOME/.ag-chain-cosmos/config/config.toml
+sed -i.bak -e "s/^seeds *=.*/seeds = $seeds/; s/^persistent_peers *=.*/persistent_peers = $peers/" $HOME/.agoric/config/config.toml
 ```
 
 # Syncing Your Node
@@ -192,14 +192,14 @@ sed -i.bak -e "s/^seeds *=.*/seeds = $seeds/; s/^persistent_peers *=.*/persisten
 To sync our node, we will use `systemd`, which manages the Agoric Cosmos daemon and automatically restarts it in case of failure. To use `systemd`, we will create a service file:
 
 ```sh
-sudo tee <<EOF >/dev/null /etc/systemd/system/ag-chain-cosmos.service
+sudo tee <<EOF >/dev/null /etc/systemd/system/agd.service
 [Unit]
 Description=Agoric Cosmos daemon
 After=network-online.target
 
 [Service]
 User=$USER
-ExecStart=$HOME/go/bin/ag-chain-cosmos start --log_level=warn
+ExecStart=$HOME/go/bin/agd start --log_level=warn
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=4096
@@ -209,48 +209,48 @@ WantedBy=multi-user.target
 EOF
 
 # Check the contents of the file, especially User, Environment and ExecStart lines
-cat /etc/systemd/system/ag-chain-cosmos.service
+cat /etc/systemd/system/agd.service
 ```
 
 If you decide to run from the console, you can just do the following:
 
 ```sh
-ag-chain-cosmos start --log_level=warn
+agd start --log_level=warn
 ```
 
 To start syncing:
 
 ```sh
 # Start the node
-sudo systemctl enable ag-chain-cosmos
+sudo systemctl enable agd
 sudo systemctl daemon-reload
-sudo systemctl start ag-chain-cosmos
+sudo systemctl start agd
 ```
 
 To check on the status of syncing:
 
 ```sh
-ag-cosmos-helper status | jq .SyncInfo
+agd status | jq .SyncInfo
 ```
 
-## `ag-cosmos-helper status` Errors
+## `agd status` Errors
 
-If `ag-cosmos-helper status` fails with:
+If `agd status` fails with:
 ```
 Error: failed to parse log level (main:info,state:info,statesync:info,*:error): Unknown Level String: 'main:info,state:info,statesync:info,*:error', defaulting to NoLevel
 ```
 
 then run:
 ```sh
-sed -i.bak 's/^log_level/# log_level/' $HOME/.ag-cosmos-helper/config/config.toml
+sed -i.bak 's/^log_level/# log_level/' $HOME/.agoric/config/config.toml
 ```
 
-If `ag-cosmos-helper status` fails with:
+If `agd status` fails with:
 ```
 ERROR: Status: Post http://localhost:26657: dial tcp [::1]:26657: connect: connection refused
 ```
 
-then you should run `sudo journalctl -u ag-chain-cosmos` and diagnose the failure.
+then you should run `sudo journalctl -u agd` and diagnose the failure.
 
 ## Status output
 
@@ -280,9 +280,9 @@ First, create a wallet, which will give you a private key / public key pair for 
 
 ```sh
 # Replace <your-key-name> with a name for your operator key that you will remember
-ag-cosmos-helper keys add <your-key-name>
+agd keys add <your-key-name>
 # To see a list of wallets on your node
-ag-cosmos-helper keys list
+agd keys list
 ```
 
 **NOTE: Be sure to write down the mnemonic for your wallet and store it securely. Losing your mnemonic could result in the irrecoverable loss of Agoric tokens.  Also, recovering pre-`testnet-3` keys from their mnemonic has changed.  Please refer to the [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).**
@@ -302,7 +302,7 @@ If you see a 🤔 please be patient: it means your request is awaiting manual ap
 ```sh
 # View the tokens ("coins") currently deposited in your operator account.
 # The "ubld" tokens are millionths of Agoric staking tokens
-ag-cosmos-helper query bank balances `ag-cosmos-helper keys show -a <your-key-name>`
+agd query bank balances `agd keys show -a <your-key-name>`
 ```
 
 Verify that you have at least 1 BLD (*1000000ubld*).
@@ -313,7 +313,7 @@ Your node must have caught up with the rest of the chain before you can create t
 
 ```sh
 while sleep 5; do
-  sync_info=`ag-cosmos-helper status 2>&1 | jq .SyncInfo`
+  sync_info=`agd status | jq .SyncInfo`
   echo "$sync_info"
   if test `echo "$sync_info" | jq -r .catching_up` == false; then
     echo "Caught up"
@@ -330,7 +330,7 @@ The above loop will poll your node every 5 seconds, displaying the `sync_info`. 
 
 ```sh
 # Get the public key from the current node.
-ag-chain-cosmos tendermint show-validator
+agd tendermint show-validator
 ```
 
 This will display something like `{"@type":"/cosmos.crypto...`. Paste this key somewhere you can access it in the below step.
@@ -340,7 +340,7 @@ This will display something like `{"@type":"/cosmos.crypto...`. Paste this key s
 You can see the options for creating a validator:
 
 ```sh
-ag-cosmos-helper tx staking create-validator -h
+agd tx staking create-validator -h
 ```
 
 An example of creating a validator with 50 BLD self-delegation and 10% commission.  You need the correct `--pubkey=` flag with the key in single quotes as described in the previous section, or you will **lose your staking tokens**:
@@ -351,7 +351,7 @@ chainName=`curl https://devnet.agoric.net/network-config | jq -r .chainName`
 # Confirm value: should be something like agoricdev-N
 echo $chainName
 # Replace <key_name> with the key you created previously
-ag-cosmos-helper tx staking create-validator \
+agd tx staking create-validator \
   --amount=50000000ubld \
   --broadcast-mode=block \
   --pubkey='{"@type":"/cosmos.crypto...' \
@@ -371,7 +371,7 @@ ag-cosmos-helper tx staking create-validator \
 To check on the status of your validator:
 
 ```sh
-ag-cosmos-helper status 2>&1 | jq .ValidatorInfo
+agd status | jq .ValidatorInfo
 ```
 
 # Next steps
@@ -404,7 +404,7 @@ chainName=`curl https://devnet.agoric.net/network-config | jq -r .chainName`
 # Confirm value: should be something like agoricdev-N
 echo $chainName
 # Replace <key_name> with the key you created previously
-ag-cosmos-helper tx slashing unjail \
+agd tx slashing unjail \
   --broadcast-mode=block \
   --from=<your-key-name> \
   --chain-id=$chainName \
@@ -414,9 +414,9 @@ ag-cosmos-helper tx slashing unjail \
 
 ### How do I move my validator to another machine?
 
-To preserve your validator's identity, you must copy the `$HOME/.ag-chain-cosmos` directory to the new machine.  Be sure that your `ag-chain-cosmos` is not running on the old machine.  If it is, you will be slashed for double-signing.
+To preserve your validator's identity, you must copy the `$HOME/.agoric` directory to the new machine.  Be sure that your `agd` is not running on the old machine.  If it is, you will be slashed for double-signing.
 
-Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
+Finally, just start `agd` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
 
 ## How do I upgrade my validator to a new network?
 
@@ -431,10 +431,10 @@ You will need your 24-word mnemonic, then run:
 You should try the following:
 
 ```sh
-ag-cosmos-helper keys add <your-new-key-name> --recover
+agd keys add <your-new-key-name> --recover
 ```
 
-If `ag-cosmos-helper keys list` doesn't show your correct address, and you have been a validator since before `testnet-3`, go on to the next step.
+If `agd keys list` doesn't show your correct address, and you have been a validator since before `testnet-3`, go on to the next step.
 
 Otherwise, you're done!
 
@@ -443,7 +443,7 @@ Otherwise, you're done!
 Only use this method if you are certain you need to recover a key you generated before `testnet-3`.
 
 ```sh
-ag-cosmos-helper keys add <your-new-key-name> --recover --coin-type=118
+agd keys add <your-new-key-name> --recover --coin-type=118
 ```
 
 ## Caveats
