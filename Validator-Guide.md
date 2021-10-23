@@ -16,7 +16,7 @@ You can run a [simple check script](https://gist.github.com/michaelfig/2319d0573
 
 If this script runs to completion but fails to find your key on-chain, then no amount of unjailing will help you.
 
-You should try to recover the validator node key from the `~/.ag-chain-cosmos/config/*_key.json` files that were present when you ran your `gentx` or `tx create-validator` (this is **NOT** the same as the operator key you manage with `ag-cosmos-helper`).  After that, you can rerun the script, and it should complete successfully.  After that, restart (but don't reset), and unjail your node.
+You should try to recover the validator node key from the `~/.agoric/config/*_key.json` files that were present when you ran your `gentx` or `tx create-validator` (this is **NOT** the same as the operator key you manage with `ag0` or `agd`).  After that, you can rerun the script, and it should complete successfully.  After that, restart (but don't reset), and unjail your node.
 
 If you can't, you'll have to make a new operator account, transfer tokens to it, and `tx create-validator` again.
 
@@ -32,7 +32,7 @@ chainName=`curl https://testnet.agoric.net/network-config | jq -r .chainName`
 # Confirm value: should be something like agoricdev-N
 echo $chainName
 # Replace <key_name> with the key you created previously
-ag-cosmos-helper tx slashing unjail \
+agd tx slashing unjail \
   --broadcast-mode=block \
   --from=<your-key-name> \
   --chain-id=$chainName \
@@ -43,9 +43,9 @@ ag-cosmos-helper tx slashing unjail \
 
 ### How do I move my validator to another machine?
 
-To preserve your validator's identity, you must copy the `$HOME/.ag-chain-cosmos` directory to the new machine.  Be sure that your `ag-chain-cosmos` is not running on the old machine.  If it is, you will be slashed for double-signing.
+To preserve your validator's identity, you must copy the `$HOME/.ag-chain-cosmos` directory to the new machine.  Be sure that your `agd start` is not running on the old machine.  If it is, you will be slashed for double-signing.
 
-Finally, just start `ag-chain-cosmos` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
+Finally, just `agd start` on the new machine.  If your validator has been jailed due to downtime, you may have to [unjail it](#how-do-i-unjail-my-validator).
 
 ### How do I recover a key?
 
@@ -56,10 +56,10 @@ You will need your 24-word mnemonic, then run:
 You should try the following:
 
 ```sh
-ag-cosmos-helper keys add <your-new-key-name> --recover
+agd keys add <your-new-key-name> --recover
 ```
 
-If `ag-cosmos-helper keys list` doesn't show your correct address, and you have been a validator since before `testnet-3`, go on to the next step.
+If `agd keys list` doesn't show your correct address, and you have been a validator since before `testnet-3`, go on to the next step.
 
 Otherwise, you're done!
 
@@ -68,7 +68,7 @@ Otherwise, you're done!
 Only use this method if you are certain you need to recover a key you generated before `testnet-3`.
 
 ```sh
-ag-cosmos-helper keys add <your-new-key-name> --recover --coin-type=118
+agd keys add <your-new-key-name> --recover --coin-type=118
 ```
 
 ---
