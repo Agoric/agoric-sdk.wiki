@@ -1,8 +1,14 @@
-## Agoric Phase 0
+## Agoric Mainnet Phase 0
 
-The Agoric phase 0 testnet is using [Agoric/ag0](https://github.com/Agoric/ag0) for the chain software.  Get the `agoric-3.1` Git tag, and refer to https://testnet.agoric.net/network-config and https://testnet.agoric.net/genesis.json
+We are in the process of creating this network.  More details will be released when joining the network becomes permissionless.
 
-Otherwise, see:
+## Test networks
+
+See:
+ - The Agoric phase 0 testnet is running
+    - Use the `agoric-3.1` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
+    - Refer to https://testnet.agoric.net/network-config and https://testnet.agoric.net/genesis.json
+    - Block explorer is at https://testnet.explorer.agoric.net
  - [[Validator Guide for Devnet]] where participation is open to everyone
  - [[Validator Guide for Incentivized Testnet]] where participation is limited  
    _Applications closed 2021-03-18_
