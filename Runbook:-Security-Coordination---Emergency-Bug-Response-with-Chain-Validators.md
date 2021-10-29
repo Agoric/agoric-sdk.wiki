@@ -20,7 +20,7 @@ If the Agoric code maintainers have knowledge of a software vulnerability or inc
 If the chain validators have knowledge of a software vulnerability or active vulnerability exploitation: 
 * Chain validators may consider creating a working group of trusted partners to validate or confirm the issue by reproducing it. 
 * Chain validators may consider developing detection tools to investigate active exploitation of a bug on the network. 
-* Chain validators should report the issue to Agoric code maintainers by engaging with the vulnerability disclosure process outlined in the “Reporting a Security Bug” runbook. 
+* Chain validators should report the issue to Agoric code maintainers by engaging with the vulnerability disclosure process outlined in the “[Reporting a Security Bug](https://github.com/Agoric/agoric-sdk/wiki/Runbook:-Reporting-a-Security-Bug)” runbook. 
 
 
 Once a security issue or incident has been validated, chain validators and Agoric code maintainers will begin discussing technical remediation approaches to resolve the issue.   
