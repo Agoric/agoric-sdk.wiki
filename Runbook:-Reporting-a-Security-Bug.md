@@ -22,6 +22,8 @@ While building on the Agoric stack or operating a node on the Agoric network, it
 	* While the current industry standard for vulnerability coordination resolution is 90 days, Agoric code maintainers will strive to release a patch as quickly as possible. 
 	
 When a bug patch is included in a software release, the Agoric code maintainers will:
-	* Confirm the version and date of the software release with the reporter.
-	* Provide information about the security issue that the software release resolves.
-	* Credit the bug reporter for discovery by adding thanks in release notes, securing a CVE designation, or adding the researcher’s name to a Hall of Fame. 
+* Confirm the version and date of the software release with the reporter.
+* Provide information about the security issue that the software release resolves.
+* Credit the bug reporter for discovery by adding thanks in release notes, securing a CVE designation, or adding the researcher’s name to a Hall of Fame. 
+
+Discussion of this topic, including recommendations and edits, is located in [Issue #4013](https://github.com/Agoric/agoric-sdk/issues/4013).
