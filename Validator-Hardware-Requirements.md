@@ -1,5 +1,7 @@
 _part of [Validator Guide](Validator-Guide)_
 
+_possibly obsolete in favor of [[Runbook: Recommended Hardware Baseline for Node Operation]]_
+
 You should select an all-purpose server with
 
  - at least **4 GB of RAM**,
