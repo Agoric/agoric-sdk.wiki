@@ -13,6 +13,10 @@ See:
  - [[Validator Guide for Incentivized Testnet]] where participation is limited  
    _Applications closed 2021-03-18_
 
+## Runbooks
+
+see [[Runbooks]]
+
 ## FAQs
 
 ### What does Power Change: 49 -> 0 mean?
