@@ -1,7 +1,7 @@
 While building on the Agoric stack or operating a node on the Agoric network, it is inevitable that participants in the ecosystem will discover a bug or security vulnerability. The process outlined below supports coordinated vulnerability disclosure with bug reporters whose contributions improve the overall resiliency of the ecosystem. 
 
 
-* Bugs in the Agoric SDK and can be reported to the Agoric HackerOne program (https://hackerone.com/agoric?type=team), or security@agoric.com. 
+* Bugs in the Agoric SDK and can be reported to the [Agoric HackerOne program](https://hackerone.com/agoric?type=team), or security@agoric.com. 
 	* Bugs submitted to H1 that are within the scope of the program will be eligible for reward. It may be necessary to create a HackerOne account to submit a bug report. 
 	* Bug reporters who may not want to sign up for a H1 account can always directly contact Agoric’s code maintainers via  security@agoric.com with an issue. [Do we have to do PGP?]
 
