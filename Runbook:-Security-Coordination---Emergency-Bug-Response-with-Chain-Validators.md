@@ -38,3 +38,4 @@ Once a patch is released or emergency actions are taken:
 * Agoric code maintainers will collaborate with chain validators to gather facts, confirm a timeline of events, and publish information including a retrospective timeline about the security emergency within a week of the security patch release.
 
 
+Discussion of this topic, including recommendations and edits, should take place in [Issue #4012](https://github.com/Agoric/agoric-sdk/issues/4012).
