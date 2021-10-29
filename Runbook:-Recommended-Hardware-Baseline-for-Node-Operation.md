@@ -20,3 +20,5 @@ Chain validators may also want to consider the following recommendations to supp
 * Disaster recovery and backup procedures
 * High-availability of services across diverse geography
 * Multi-factor authentication and access control
+
+Discussion of this topic, including recommendations and edits is located in [Issue #4014](https://github.com/Agoric/agoric-sdk/issues/4014).
