@@ -2,7 +2,7 @@
 
 The current phase of Mainnet doesn't have the Agoric JS VM enabled.
 
-All BLD assets are locked under the Cosmos "vesting" contract, but you can still use them to `tx staking create-validator` or `tx staking delegate`.  Just be aware that staking rewards are not yet turned on.
+Most BLD assets are locked under the Cosmos "vesting" contract, but you can still use them to `tx staking create-validator` or `tx staking delegate`.  Just be aware that staking rewards are not yet turned on.
 
 - Block explorer is at https://main.explorer.agoric.net
 - Use the `agoric-3.1` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
