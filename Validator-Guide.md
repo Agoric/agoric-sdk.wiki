@@ -14,9 +14,9 @@ Note: for Ledger support with `ag0`, you should use `--coin-type=118`.
 
 See:
  - The Agoric phase 0 testnet is running
+    - Block explorer is at https://testnet.explorer.agoric.net
     - Use the `agoric-3.1` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
     - Refer to https://testnet.agoric.net/network-config and https://testnet.agoric.net/genesis.json
-    - Block explorer is at https://testnet.explorer.agoric.net
  - [[Validator Guide for Devnet]] where participation is open to everyone
  - [[Validator Guide for Incentivized Testnet]] where participation is limited  
    _Applications closed 2021-03-18_
