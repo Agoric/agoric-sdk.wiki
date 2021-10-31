@@ -8,7 +8,7 @@ Most BLD assets are locked under the Cosmos "vesting" contract, but you can stil
 - Use the `agoric-3.1` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
 - Refer to https://main.agoric.net/network-config and https://main.agoric.net/genesis.json
 
-Note: for Ledger (hardware wallet) support with `ag0`, you should use `--coin-type=118`.
+Note: If you require Ledger (hardware wallet) support with `ag0`, use `--coin-type=118`.
 
 ## Test networks
 
