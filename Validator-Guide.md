@@ -1,6 +1,14 @@
 ## Agoric Mainnet Phase 0
 
-We are in the process of creating this network.  More details will be released when joining the network becomes permissionless.
+The current phase of Mainnet doesn't have the Agoric JS VM enabled.
+
+All BLD assets are locked under the Cosmos "vesting" contract, but you can still use them to `tx staking create-validator` or `tx staking delegate`.  Just be aware that staking rewards are not yet turned on.
+
+- Use the `agoric-3.1` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
+- Refer to https://main.agoric.net/network-config and https://main.agoric.net/genesis.json
+- Block explorer is at https://main.explorer.agoric.net
+
+Note: for Ledger support with `ag0`, you should use `--coin-type=118`.
 
 ## Test networks
 
