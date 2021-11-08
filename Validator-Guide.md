@@ -70,7 +70,7 @@ Finally, just `agd start` on the new machine.  If your validator has been jailed
 
 ### How do I recover a key?
 
-You will need your 24-word mnemonic, then run:
+You should have your 24-word mnemonic; then run:
 
 #### Most keys
 
@@ -91,6 +91,13 @@ Only use this method if you are certain you need to recover a key you generated 
 ```sh
 agd keys add <your-new-key-name> --recover --coin-type=118
 ```
+
+#### Private key only; no mnemonic recovery phrase
+
+Cosmos-SDK supports only recovery from a mnemonic recovery phrase.
+
+If you have only a private key and you want to import it, see [the keyFmt work-around](https://github.com/Agoric/agoric-sdk/issues/4024#issuecomment-962225321).
+
 
 ---
 *Disclaimer: This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisors as to those matters. References to any securities or digital assets are for illustrative purposes only and do not constitute an investment recommendation or offer to provide investment advisory services. Furthermore, this content is not directed at nor intended for use by any investors or prospective investors, and may not under any circumstances be relied upon when making investment decisions.*
