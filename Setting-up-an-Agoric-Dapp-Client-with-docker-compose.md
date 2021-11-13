@@ -23,10 +23,11 @@ In particular, be sure to:
 
 
  0. [Install Docker Compose](#install-docker-compose) (if you haven't already)
- 1. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
- 2. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
- 3. [Register your client via the Agoric discord faucet](#register-your-client-via-the-agoric-discord-faucet)
- 4. [Issue an unguessable URL to the wallet](#open-the-agoric-wallet-using-an-unguessable-url): `docker-compose exec ag-solo agoric open --repl`
+ 1. Download the [latest Beta network docker-compose.yml](https://beta.agoric.net/docker-compose.yml)
+ 2. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
+ 3. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
+ 4. [Register your client via the Agoric discord faucet](#register-your-client-via-the-agoric-discord-faucet)
+ 5. [Issue an unguessable URL to the wallet](#open-the-agoric-wallet-using-an-unguessable-url): `docker-compose exec ag-solo agoric open --repl`
 
 See also: [Agoric Wallet Set-up Video Walkthrough](https://www.youtube.com/watch?v=e5LQx0EqR0o).  
 [![image](https://user-images.githubusercontent.com/150986/132946048-aae40291-381a-4e81-b4ad-f6f02d92910c.png)](https://www.youtube.com/watch?v=e5LQx0EqR0o)
