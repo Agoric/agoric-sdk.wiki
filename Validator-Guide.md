@@ -23,7 +23,7 @@ See:
 
 ## Runbooks
 
-see [[Runbooks]]
+see [[Runbooks]] on Recommended Hardware Baseline, Security Coordination, etc.
 
 ## FAQs
 
