@@ -199,7 +199,11 @@ Description=Agoric Cosmos daemon
 After=network-online.target
 
 [Service]
+# OPTIONAL: turn on JS debugging information.
+#SLOGFILE=.agoric/data/chain.slog
 User=$USER
+# OPTIONAL: turn on Cosmos nondeterminism debugging information
+#ExecStart=$HOME/go/bin/agd start --log_level=info --trace-store=.agoric/data/kvstore.trace
 ExecStart=$HOME/go/bin/agd start --log_level=warn
 Restart=on-failure
 RestartSec=3
