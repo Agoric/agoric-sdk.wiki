@@ -1,4 +1,4 @@
-This repo uses TypeScript to annotate code. The code remains Javascript code, not TypeScript code, with the types defines in JSDoc.
+Part of our [[Coding Style]] is to use TypeScript to annotate code. The code remains Javascript code, not TypeScript code, with the types defines in JSDoc.
 
 There are some `.d.ts` files for when the [JSDoc supported types](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) don't suffice. (For example,   - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]).
 
