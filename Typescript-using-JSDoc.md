@@ -15,6 +15,12 @@ Many types are still defined in the `types.js` and available implicitly through 
 /** @typedef {import('child_process').ChildProcess} ChildProcess */
 ```
 
+## Prefer `unknown` to `any`
+
+Use `unknown` rather than `any` in type declarations (or document justification for `any`) [SES-shim/issues/600](https://github.com/Agoric/SES-shim/issues/600)
+
+----
+
 see also:
  - [[Add global variables to ESLint and JSDoc annotations validated by Typescript]]
  - http://properjs.org/
