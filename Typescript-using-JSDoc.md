@@ -14,3 +14,5 @@ Many types are still defined in the `types.js` and available implicitly through 
 ```js
 /** @typedef {import('child_process').ChildProcess} ChildProcess */
 ```
+
+see also: [[Add global variables to ESLint and JSDoc annotations validated by Typescript]]
