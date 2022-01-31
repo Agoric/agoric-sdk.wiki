@@ -20,6 +20,19 @@ Our best-practices and guidelines include:
 
 See also: issues labelled [code-style](https://github.com/Agoric/agoric-sdk/issues?q=label%3Acode-style+).
 
+## Code comments
+
+Try to write code that makes clear what it does without comments. Of course comments often make the code more clear or give helpful context about history and patterns.
+
+We use [JSDoc with Typescript extensions](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) so that the types written in comments are checked statically.
+
+We also have several codes for kinds of comments,
+- `TODO` notes something to come back and do. It's best to file an issue and link it so we can track it getting done.
+- `FIXME` notes something that is broken that needs fixing.
+- `XXX` acknowledges some tech debt. It's not _broken_ and doesn't need to be tracked as something to change, but it should not be emulated.
+- `HACK` acknowledges it's not pretty but doesn't recommend changing it.
+
+
 ## vs-code eslint plugin flakiness
 
 _where to put this? under eslint, vs-code, or other?_
