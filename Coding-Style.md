@@ -57,10 +57,6 @@ These rules are not exhaustive.  Node.js ESM introduces the properties `exports`
 ## todo
  - [ ] emphasize Jessie; e.g. objects-as-closures over `class`
    - [ ] identify code not intended to be written in Jessie (@erights Jun 8)
- - [ ] static type checking with typescript and JSDoc: [properjs](http://properjs.org/)
-   - [ ] handling / avoiding "ambient" types
-   - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]
-   - [ ] use `unknown` rather than `any` in type declarations (or document justification for `any`) [SES-shim/issues/600](https://github.com/Agoric/SES-shim/issues/600)
  - [ ] CONTRIBUTING.md : move to or cite from 
  - [ ] [github PR template](https://docs.github.com/en/github/building-a-strong-community/creating-a-pull-request-template-for-your-repository) : move / copy to or cite from 
  - [ ] care with interleaving points: "The hazard is that, when both writing and reading a program, especially when reading other people's programs, an explicit `await` is not salient enough for people to understand that there's a turn boundary there, and that arbitrary turns interleave at that point, invalidating stateful assumptions." -- [erights Apr 2020](https://github.com/Agoric/Jessie/issues/45#issuecomment-615469084)
