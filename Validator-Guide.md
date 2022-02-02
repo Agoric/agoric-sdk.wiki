@@ -1,6 +1,6 @@
 ## Agoric Mainnet Phase 0
 
-The current phase of Mainnet is Cosmos-SDK-only.  Phase 1 is planned to enable the Agoric JS VM.
+The current phase of Mainnet is Cosmos-SDK-only.  [Future phases](https://agoric.com/blog/announcements/mainnet-phase-0-launch/) include the Agoric JavaScript VM, RUN Protocol, etc.
 
 Most BLD assets are locked under the Cosmos "vesting" contract, but you can still use them to `tx staking create-validator` or `tx staking delegate`.  Just be aware that staking rewards are not yet turned on.
 
