@@ -4,7 +4,11 @@ Everyone is more than welcome to run a node on devnet. See:
 
  - [[Validator Guide for Devnet]]
 
-## Agoric Mainnet Phase 0
+## Runbooks
+
+see [[Runbooks]] on Recommended Hardware Baseline, Security Coordination, etc.
+
+## Mainnet Phase 0
 
 The current phase of Mainnet is Cosmos-SDK-only.  [Future phases](https://agoric.com/blog/announcements/mainnet-phase-0-launch/) include the Agoric JavaScript VM, RUN Protocol, etc.
 
@@ -16,20 +20,20 @@ Most BLD assets are locked under the Cosmos "vesting" contract, but you can stil
 
 Note: If you require Ledger (hardware wallet) support with `ag0`, use `--coin-type=118`.
 
-## Test networks
+### Phase 0 Testnet
 
-See:
- - The Agoric phase 0 testnet is running
+The Agoric phase 0 testnet is running
     - Block explorer is at https://testnet.explorer.agoric.net
-    - Use the `agoric-3.1` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
+    - Use the `agoric-upgrade-5` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
     - Refer to https://testnet.agoric.net/network-config and https://testnet.agoric.net/genesis.json
- - [[Validator Guide for Devnet]] where participation is open to everyone
- - [[Validator Guide for Incentivized Testnet]] where participation is limited  
-   _Applications closed 2021-03-18_
 
-## Runbooks
+## Incentivized Testnet 2021
 
-see [[Runbooks]] on Recommended Hardware Baseline, Security Coordination, etc.
+_Applications closed 2021-03-18_
+
+For reference:
+
+ - [[Validator Guide for Incentivized Testnet]]
 
 ## FAQs
 
