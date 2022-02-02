@@ -5,8 +5,7 @@ The current phase of Mainnet is Cosmos-SDK-only.  Phase 1 is planned to enable t
 Most BLD assets are locked under the Cosmos "vesting" contract, but you can still use them to `tx staking create-validator` or `tx staking delegate`.  Just be aware that staking rewards are not yet turned on.
 
 - Block explorer is at https://main.explorer.agoric.net
-- Use the `agoric-3.1` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
-  - Use `agoric-upgrade-5,` as of [proposal 5](https://commonwealth.im/agoric/discussion/3667-agoric-mainnet-upgrade-proposal)
+- Use the `agoric-upgrade-5` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
 - Refer to https://main.agoric.net/network-config and https://main.agoric.net/genesis.json
 
 Note: If you require Ledger (hardware wallet) support with `ag0`, use `--coin-type=118`.
