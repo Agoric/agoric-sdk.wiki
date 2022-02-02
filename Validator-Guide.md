@@ -3,6 +3,7 @@
 Everyone is more than welcome to run a node on devnet. See:
 
  - [[Validator Guide for Devnet]]
+ - [#validators](https://discord.com/channels/585576150827532298/755164695849205942) channel in [agoric discord](https://agoric.com/discord)
 
 ## Runbooks
 
@@ -19,6 +20,9 @@ Most BLD assets are locked under the Cosmos "vesting" contract, but you can stil
 - Block explorer is at https://main.explorer.agoric.net
 - Use the `agoric-upgrade-5` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
 - Refer to https://main.agoric.net/network-config and https://main.agoric.net/genesis.json
+- Stay tuned to
+  - [#validators-mainnet-announce](https://discord.com/channels/585576150827532298/938133972859355137)
+  - [Agoric commonwealth governance discussion](https://commonwealth.im/agoric)
 
 Note: If you require Ledger (hardware wallet) support with `ag0`, use `--coin-type=118`.
 
