@@ -1,3 +1,9 @@
+## Devnet
+
+Everyone is more than welcome to run a node on devnet. See:
+
+ - [[Validator Guide for Devnet]]
+
 ## Agoric Mainnet Phase 0
 
 The current phase of Mainnet is Cosmos-SDK-only.  [Future phases](https://agoric.com/blog/announcements/mainnet-phase-0-launch/) include the Agoric JavaScript VM, RUN Protocol, etc.
