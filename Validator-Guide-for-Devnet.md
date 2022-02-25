@@ -33,7 +33,7 @@ From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet
 
 # Installing an Agoric Validator
 
-**NOTE: First see the latest [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/NEWS.md).** Any breaking changes for this release will be described there.
+**NOTE: First see the latest [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/CHANGELOG.md).** Any breaking changes for this release will be described there.
 
 **Also, note that the `timeout_commit` parameter has been changed back to 5s.** The value in some Devnets was 2s, which was too low for globally-dispersed validators.
 
