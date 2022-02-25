@@ -17,19 +17,19 @@ From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| **>>CURRENT<<** | `v0.27.2` | [`agoricdev-7`](/Agoric/agoric-sdk/tree/agoricdev-7) | 2b0ce50c0dcb73674fee5587f7342cde2e06d09f | agoricdev-7 |
-| 2021-12-26T01:00:00Z | `v0.27.2` | [`agoricdev-7`](/Agoric/agoric-sdk/tree/agoricdev-7) | 2b0ce50c0dcb73674fee5587f7342cde2e06d09f | agoricdev-7 |
-| 2021-12-03T01:00:00Z | `v0.27.1` | [`agoricdev-6`](/Agoric/agoric-sdk/tree/agoricdev-6) | 6bf2266dced044bdf0152dd1ecf68fedf95c40a4 | agoricdev-6 |
-| 2021-10-14T03:00:00Z | `v0.27.0` | [`agoricdev-5.1`](/Agoric/agoric-sdk/tree/agoricdev-5.1) | f65033489cb824d115a6c6dc5811868e5b53aeae | agoricdev-5 |
-| 2021-09-22 | `v0.26.19` | [`agoricdev-4`](/Agoric/agoric-sdk/tree/agoricdev-4) | 9f3978dbc0a136e149a7c46a4abde96c44f9f249 | agoricdev-4 |
-| 2021-07-28 | `v0.26.10` | [`agoricdev-3`](/Agoric/agoric-sdk/tree/agoricdev-3) | 65cec90b079c5c242c22db613e3c5b259996646c | agoricdev-3 |
-| 2021-04-22T18:00:00Z | `v0.25.4` | [`agoricdev-2`](/Agoric/agoric-sdk/tree/agoricdev-2) | cd015a9c4ee8f2d52f7b99d265f82ebe27bbbeef | agoricdev-2 |
-| 2021-03-17T18:00:00Z | `@agoric/cosmos@0.24.2` | [`@agoric/sdk@2.14.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.14.0) | 5ad5f483f05ba20d903b4423bfb4fa0d2ce75fd7 | agoricdev-1 |
-| 2021-02-17T18:00:00Z | `@agoric/cosmos@0.24.0` | [`@agoric/sdk@2.12.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.12.1) | 3169872b4b290e74cc64487d711f6a5139855490 | agorictest-6 |
-| 2020-12-11T18:00:00Z | `@agoric/cosmos@0.23.0` | [`@agoric/sdk@2.11.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.11.1) | 940a9ebf83eb33cbfd74167ea22c4815f8ad394b | agorictest-4 |
-| 2020-10-14T18:00:00Z | `@agoric/cosmic-swingset@0.22.0` | [`@agoric/sdk@2.9.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) | f7e1505b777deb04e64740c04f10fdaab9de55b0 | testnet-3
-| 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a03901539beb8e8f4aca7b20e01bfbf6ab3 | testnet-2.8.0
-| 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7973bffab2b63eab1837d2e6dd2abfdd3e | testnet-2.7.2
+| **>>CURRENT<<** | `v0.28.0` | [`agoricdev-8`](/Agoric/agoric-sdk/tree/agoricdev-8) | 2b0ce50 | agoricdev-8 |
+| 2021-12-26 | `v0.27.2` | [`agoricdev-7`](/Agoric/agoric-sdk/tree/agoricdev-7) | 2b0ce50 | agoricdev-7 |
+| 2021-12-03 | `v0.27.1` | [`agoricdev-6`](/Agoric/agoric-sdk/tree/agoricdev-6) | 6bf2266 | agoricdev-6 |
+| 2021-10-14 | `v0.27.0` | [`agoricdev-5.1`](/Agoric/agoric-sdk/tree/agoricdev-5.1) | f650334 | agoricdev-5 |
+| 2021-09-22 | `v0.26.19` | [`agoricdev-4`](/Agoric/agoric-sdk/tree/agoricdev-4) | 9f3978d | agoricdev-4 |
+| 2021-07-28 | `v0.26.10` | [`agoricdev-3`](/Agoric/agoric-sdk/tree/agoricdev-3) | 65cec90 | agoricdev-3 |
+| 2021-04-22 | `v0.25.4` | [`agoricdev-2`](/Agoric/agoric-sdk/tree/agoricdev-2) | cd015a9 | agoricdev-2 |
+| 2021-03-17 | `@agoric/cosmos@0.24.2` | [`@agoric/sdk@2.14.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.14.0) | 5ad5f48 | agoricdev-1 |
+| 2021-02-17 | `@agoric/cosmos@0.24.0` | [`@agoric/sdk@2.12.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.12.1) | 3169872 | agorictest-6 |
+| 2020-12-11 | `@agoric/cosmos@0.23.0` | [`@agoric/sdk@2.11.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.11.1) | 940a9eb | agorictest-4 |
+| 2020-10-14 | `@agoric/cosmic-swingset@0.22.0` | [`@agoric/sdk@2.9.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) | f7e1505 | testnet-3
+| 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a0 | testnet-2.8.0
+| 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7 | testnet-2.7.2
 
 # Installing an Agoric Validator
 
