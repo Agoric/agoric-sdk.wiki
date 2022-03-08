@@ -19,6 +19,12 @@ Many types are still defined in the `types.js` and available implicitly through 
 
 Use `unknown` rather than `any` in type declarations (or document justification for `any`) [SES-shim/issues/600](https://github.com/Agoric/SES-shim/issues/600)
 
+## Prefer `ts-expect-error` to `ts-ignore`
+
+`ts-ignore` can be ignored forever but `ts-expect-error` will notify us when the suppression is no longer necessary, so we can clean it up. E.g. https://github.com/Agoric/agoric-sdk/pull/4759/commits/d9b0717d9a0b3691b7fe813c5ba7a99293eb4291
+
+There's a gotcha though with using either, which is that if you suppress on a key in an object the whole object is suppressed. In that case you may want to use `any`. E.g. https://github.com/Agoric/agoric-sdk/pull/4764
+
 ----
 
 see also:
