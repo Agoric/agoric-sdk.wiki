@@ -11,9 +11,9 @@ see [[Runbooks]] on Recommended Hardware Baseline, Security Coordination, etc.
 
 ## Mainnet Phase 0
 
-**Updates:
- - [[Request 1 BLD]] if you have none
- - [Validator Delegation Program](https://agoric.com/blog/announcements/agoric-validator-program/)** announced January 28, 2022
+**Updates**:
+ - [Request 1 BLD](https://github.com/Agoric/validator-profiles/wiki/Request-1-BLD) if you have none
+ - [Validator Delegation Program](https://agoric.com/blog/announcements/agoric-validator-program/) announced January 28, 2022
 
 The current phase of Mainnet is Cosmos-SDK-only.  [Future phases](https://agoric.com/blog/announcements/mainnet-phase-0-launch/) include the Agoric JavaScript VM, RUN Protocol, etc.
 
