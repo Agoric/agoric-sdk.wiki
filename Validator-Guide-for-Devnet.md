@@ -17,7 +17,8 @@ From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| **>>CURRENT<<** | `v0.28.0` | [`agoricdev-8`](/Agoric/agoric-sdk/tree/agoricdev-8) | 8eef3e3 | agoricdev-8 |
+| **>>CURRENT<<** | `v0.29.0` | [`agoricdev-10`](/Agoric/agoric-sdk/tree/agoricdev-10) | 75965ee | agoricdev-10 |
+| 2022-02-25 | `v0.28.0` | [`agoricdev-8`](/Agoric/agoric-sdk/tree/agoricdev-8) | 8eef3e3 | agoricdev-8 |
 | 2021-12-26 | `v0.27.2` | [`agoricdev-7`](/Agoric/agoric-sdk/tree/agoricdev-7) | 2b0ce50 | agoricdev-7 |
 | 2021-12-03 | `v0.27.1` | [`agoricdev-6`](/Agoric/agoric-sdk/tree/agoricdev-6) | 6bf2266 | agoricdev-6 |
 | 2021-10-14 | `v0.27.0` | [`agoricdev-5.1`](/Agoric/agoric-sdk/tree/agoricdev-5.1) | f650334 | agoricdev-5 |
