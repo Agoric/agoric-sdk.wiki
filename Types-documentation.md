@@ -1,6 +1,21 @@
+We use [JSDoc](https://jsdoc.app/) with [Typescript extensions](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) so that the types written in comments are checked statically.
+
 Part of our [[Coding Style]] is to use TypeScript to annotate code. The code remains Javascript code, not TypeScript code, with the types defines in JSDoc.
 
 There are some `.d.ts` files for when the [JSDoc supported types](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) don't suffice. (For example,   - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]).
+
+# Rules
+
+## No Google Closure syntax
+For [optional parameters](https://jsdoc.app/tags-param.html#optional-parameters-and-default-values) use brackets:
+```
+ @param {number} [optionalNumber]
+```
+not the Google Closure syntax
+```
+ @param {number=} optionalNumber NOPE
+```
+
 
 # Guidance
 
