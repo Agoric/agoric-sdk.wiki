@@ -53,3 +53,21 @@ make start-runStake VOTE_PROPOSAL=2
 make gov-q
 ```
 
+## Vote on our validators
+
+_It may be necessary to become a whale if we don't get sufficient community partipation._
+
+ - [ ] _how was Ari doing this?_
+
+For voting 1 user:
+[gov-cosmos-vote.sh](https://github.com/Agoric/agoric-sdk/blob/dc-stage-gov-wip/packages/run-protocol/docs/gov-cosmos-vote.sh)
+
+## Test the results
+
+in the REPL, check `E(E(home.agoricNames).lookup('instance')).getEntries()` and look for...
+
+  - [ ] details TBD.
+
+[21 Apr attempt](https://github.com/Agoric/agoric-sdk/issues/5062#issuecomment-1105776172) showed instances; yay!
+
+![image](https://user-images.githubusercontent.com/150986/164554791-bb5af258-1497-4a5d-9af1-3b148440f05c.png)
