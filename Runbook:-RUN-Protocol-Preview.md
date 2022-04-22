@@ -3,7 +3,7 @@ _context: [\#5062 Install RUN Protocol Preview release in devnet](https://github
 ## Train voters; develop support for the proposal
 
  - [x] announce in discord
- - [x] voting with keplr notes (with video)
+ - [x] [voting with keplr notes (with video)](https://github.com/Agoric/documentation/issues/668)
  - [ ] draft proposal title, description
  - [ ] post to commonwealth?
 
