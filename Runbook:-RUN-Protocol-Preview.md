@@ -1,0 +1,53 @@
+## Train voters; develop support for the proposal
+
+ - [x] announce in discord
+ - [x] voting with keplr notes (with video)
+ - [ ] draft proposal title, description
+ - [ ] post to commonwealth?
+
+## Store contracts on chain; generate proposal to start them
+
+### install agoric-sdk
+
+_what version, exactly?_
+
+```
+git clone ...
+yarn
+yarn build
+```
+
+### start local solo
+
+```sh
+cd packages/solo
+
+# NETCONFIG_URL=https://stage.agoric.net/network-config # for practice
+NETCONFIG_URL=https://devnet.agoric.net/network-config
+
+export AG_SOLO_BASEDIR=/tmp/stage20  # directory of your choosing
+
+./bin/ag-solo setup --netconfig=${NETCONFIG_URL}
+```
+
+### Deploy the contracts
+
+This takes several minutes and costs quite a few RUN. _I think enough RUN is automatically provisioned above._
+
+```sh
+cd ../../packages/run-protocol
+yarn build  # not necessary, by design, but a worthwhile double-check
+yarn deploy
+```
+
+## Send the governance proposal to the blockchain
+
+_this prototype from [PR 5165](https://github.com/Agoric/agoric-sdk/pull/5165) needs work:_
+
+```
+cd ../cosmic-swingset
+make start-committee VOTE_PROPOSAL=1 # salt to taste
+make start-runStake VOTE_PROPOSAL=2
+make gov-q
+```
+
