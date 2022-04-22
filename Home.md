@@ -15,5 +15,8 @@ These documents discuss [Agoric's](https://agoric.com) smart contract integratio
 * [[Testnet]]
 * [[Validator Guide]]
 
+Runbooks:
+ * [[Runbook: RUN Protocol Preview]]
+
 Security considerations:
  * [[Limited Risk from Bad Issuers]]
