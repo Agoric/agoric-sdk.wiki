@@ -2,7 +2,7 @@ _context: [\#5062 Install RUN Protocol Preview release in devnet](https://github
 
 ## Train voters; develop support for the proposal
 
- - [x] announce in discord
+ - [x] announce in [Agoric discord](https://agoric.com/discord): [Tue 19 Apr to #devnet-announce](https://discord.com/channels/585576150827532298/966004229875564634/966119000272687144)
  - [x] [voting with keplr notes (with video)](https://github.com/Agoric/documentation/issues/668)
  - [x] [draft proposal title, description](https://github.com/Agoric/agoric-sdk/blob/dc-stage-gov-wip/packages/run-protocol/docs/run-protocol-preview.md)
  - [ ] post to [Agoric commonwealth forum](https://commonwealth.im/agoric)?
