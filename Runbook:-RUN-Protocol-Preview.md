@@ -32,6 +32,8 @@ export AG_SOLO_BASEDIR=/tmp/stage20  # directory of your choosing
 ./bin/ag-solo setup --netconfig=${NETCONFIG_URL}
 ```
 
+Verify that your ag-solo is up and that you can run `E(home.myAddressNameAdmin).getMyAddress()`.
+
 ### Deploy the contracts
 
 This takes several minutes and costs quite a few RUN. _I think enough RUN is automatically provisioned above._
