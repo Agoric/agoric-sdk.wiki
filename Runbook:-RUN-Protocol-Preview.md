@@ -59,6 +59,12 @@ make gov-q
 
 _It may be necessary to become a whale if we don't get sufficient community partipation._
 
+### voting in devnet
+
+_TODO_
+
+### Voting in **stage**
+
 For example (_presuming Ari set you up with `simulationlab` access and the `Makefile` stuff_):
 
 ```
