@@ -65,7 +65,7 @@ _TODO_
 
 ### Voting in **stage**
 
-For example (_presuming Ari set you up with `simulationlab` access and the `Makefile` stuff_):
+For example (_presuming you have the `Makefile` stuff and relevant access_):
 
 ```
 CHAIN_ID=agoricstage-22 PROPOSAL_NUM=1 make vote
