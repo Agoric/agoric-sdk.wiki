@@ -59,7 +59,11 @@ make gov-q
 
 _It may be necessary to become a whale if we don't get sufficient community partipation._
 
- - [ ] _how was Ari doing this?_
+For example (_presuming Ari set you up with `simulationlab` access and the `Makefile` stuff_):
+
+```
+CHAIN_ID=agoricstage-22 PROPOSAL_NUM=1 make vote
+```
 
 For voting 1 user:
 [gov-cosmos-vote.sh](https://github.com/Agoric/agoric-sdk/blob/dc-stage-gov-wip/packages/run-protocol/docs/gov-cosmos-vote.sh)
