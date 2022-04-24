@@ -42,20 +42,26 @@ Verify that your ag-solo is up and that you can run `E(home.myAddressNameAdmin).
 
 This takes several minutes and costs around 20K RUN. _I think enough RUN is automatically provisioned above._
 
-```sh
+```
 cd ../../packages/run-protocol
 yarn build  # not necessary, by design, but a worthwhile double-check
-yarn deploy:contracts
-...
-adding @agoric/vats-v0.8.0-n176/src/mintHolder.js 937 ...
-waiting for 67 (~193096B) final additions...
-installing...
-{ initial: 0, added: 10, total: 10 }
-{ boardId: 'board04719' }
-Done in 602.11s.
 ```
-Run `yarn deploy:contracts` again to see that the output is stable.
-_It should only take a few seconds this time._
+
+```sh
+yarn deploy:contracts
+# ...
+# adding @agoric/vats-v0.8.0-n176/src/mintHolder.js 937 ...
+# waiting for 67 (~193096B) final additions...
+# installing...
+# { initial: 0, added: 10, total: 10 }
+# { boardId: 'board04719' }
+# Done in 602.11s.
+
+# Run again to see that the output is stable.
+# It should only take a few seconds this time.
+yarn deploy:contracts
+# { boardId: 'board04719' }
+```
 
 **Save the resulting boardId:**
 
