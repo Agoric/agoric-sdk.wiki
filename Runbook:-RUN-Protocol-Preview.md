@@ -41,8 +41,39 @@ This takes several minutes and costs quite a few RUN. _I think enough RUN is aut
 ```sh
 cd ../../packages/run-protocol
 yarn build  # not necessary, by design, but a worthwhile double-check
-yarn deploy
+yarn deploy:contracts
+...
+{ boardId: 'board04827' }
 ```
+
+**Take note of the resulting boardId.**
+
+### Get Anchor IBC denom
+
+For example:
+
+```
+% agd query bank balances agoric1yumvyl7f5nkalss7w59gs6n3jtqv5gmarudx55 --node http://35.184.159.154:26657 
+balances:
+- amount: "10000"
+  denom: ibc/949E954E05CE9E63E072ABD13A7DAAAB338A1E57FFBC148C50D74451AB5067D1
+pagination:
+  next_key: null
+  total: "0"
+```
+
+### Build executable proposal
+
+Using the boardId and IBC denom above:
+
+```
+yarn build:eval-permit:psm
+INSTALL_CACHE=board04827 \
+  ANCHOR_DENOM=ibc/949E954E05CE9E63E072ABD13A7DAAAB338A1E57FFBC148C50D74451AB5067D1 \
+  yarn build:eval-code:psm
+```
+
+_TODO: eval-code for the rest..._
 
 ## Send the governance proposal to the blockchain
 
