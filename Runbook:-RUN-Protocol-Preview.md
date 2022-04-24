@@ -36,7 +36,7 @@ Verify that your ag-solo is up and that you can run `E(home.myAddressNameAdmin).
 
 ### Deploy the contracts
 
-This takes several minutes and costs quite a few RUN. _I think enough RUN is automatically provisioned above._
+This takes several minutes and costs around 20K RUN. _I think enough RUN is automatically provisioned above._
 
 ```sh
 cd ../../packages/run-protocol
