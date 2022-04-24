@@ -67,22 +67,27 @@ pagination:
 Using the boardId and IBC denom above:
 
 ```
+yarn build:eval:main
+
 yarn build:eval-permit:psm
 INSTALL_CACHE=board04827 \
   ANCHOR_DENOM=ibc/949E954E05CE9E63E072ABD13A7DAAAB338A1E57FFBC148C50D74451AB5067D1 \
   yarn build:eval-code:psm
 ```
 
-_TODO: eval-code for the rest..._
-
 ## Send the governance proposal to the blockchain
 
-_this prototype from [PR 5165](https://github.com/Agoric/agoric-sdk/pull/5165) needs work:_
+_Check NETWORK_CONFIG and such in the Makefile._
 
 ```
-cd ../cosmic-swingset
-make start-committee VOTE_PROPOSAL=1 # salt to taste
-make start-runStake VOTE_PROPOSAL=2
+make submit-proposal
+```
+
+### check progress
+
+As often as you like:
+
+```
 make gov-q
 ```
 
@@ -106,6 +111,8 @@ For voting 1 user:
 [gov-cosmos-vote.sh](https://github.com/Agoric/agoric-sdk/blob/dc-stage-gov-wip/packages/run-protocol/docs/gov-cosmos-vote.sh)
 
 ## Test the results
+
+You should see an **AUSD** wallet in the purse; this is needed by PSM.
 
 in the REPL, check `E(E(home.agoricNames).lookup('instance')).getEntries()` and look for...
 
