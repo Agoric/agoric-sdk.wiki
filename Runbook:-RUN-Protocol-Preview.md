@@ -79,9 +79,7 @@ yarn build:eval:main
 creating gov-amm-vaults-etc-permit.json
 creating gov-amm-vaults-etc.js
 You can now run a governance submission command like:
-  agd tx gov submit-proposal swingset-core-eval gov-amm-vaults-etc-permit.json gov-amm-vaults-etc.js \
-    --title="Enable <something>" --description="Evaluate gov-amm-vaults-etc.js" --deposit=1000000ubld \
-    --gas=auto --gas-adjustment=1.2
+  agd tx gov submit-proposal swingset-core-eval gov-amm-vaults-etc-permit.json gov-amm-vaults-etc.js ...
 
 { initial: 10, total: 10 }
 Done in 133.90s.
