@@ -140,7 +140,7 @@ For voting 1 user:
 
 You should see an **AUSD** wallet in the purse; this is needed by PSM.
 
-in the REPL, check `E(E(home.agoricNames).lookup('instance')).getEntries()` and look for...
+in the REPL, check `E(E(home.agoricNames).lookup('instance')).entries()` and look for...
 
   - [ ] details TBD.
 
