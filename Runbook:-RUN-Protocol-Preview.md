@@ -38,9 +38,19 @@ export AG_SOLO_BASEDIR=/tmp/stage20  # directory of your choosing
 
 Verify that your ag-solo is up and that you can run `E(home.myAddressNameAdmin).getMyAddress()`.
 
+### Get funds
+
+_For local testing, the `Makefile` in `packages/cosmic-swingset` provides enough funds._
+
+Use `!faucet client ...` as usual to provision your account and get some RUN.
+Also use `!faucet delegate ...` to get at least 1 BLD.
+_In stage, add the `stage arg` as in: `!faucet stage client ADDR`._
+
+The usual 100 RUN is not enough. Use `agd tx bank send ...` from an infrastructure account to send yourself at least 20K RUN.
+
 ### Deploy the contracts
 
-This takes several minutes and costs around 20K RUN. _I think enough RUN is automatically provisioned above._
+This takes several minutes and costs around 20K RUN.
 
 ```
 cd ../../packages/run-protocol
