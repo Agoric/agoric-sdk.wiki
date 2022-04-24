@@ -13,6 +13,10 @@ _context: [\#5062 Install RUN Protocol Preview release in devnet](https://github
 
 _what version, exactly?_
 
+currently:
+
+ - [dc-psm-gov-workaround](https://github.com/Agoric/agoric-sdk/tree/dc-psm-gov-workaround)
+
 ```
 git clone ...
 yarn
