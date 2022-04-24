@@ -45,6 +45,7 @@ yarn deploy:contracts
 ...
 { boardId: 'board04827' }
 ```
+Run `yarn deploy:contracts` again to see that the output is stable.
 
 **Take note of the resulting boardId.**
 
