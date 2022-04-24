@@ -71,15 +71,34 @@ pagination:
 
 ### Build executable proposal
 
-Using the boardId and IBC denom above:
+The first part takes a couple minutes:
 
 ```
 yarn build:eval:main
+...
+creating gov-amm-vaults-etc-permit.json
+creating gov-amm-vaults-etc.js
+You can now run a governance submission command like:
+  agd tx gov submit-proposal swingset-core-eval gov-amm-vaults-etc-permit.json gov-amm-vaults-etc.js \
+    --title="Enable <something>" --description="Evaluate gov-amm-vaults-etc.js" --deposit=1000000ubld \
+    --gas=auto --gas-adjustment=1.2
 
+{ initial: 10, total: 10 }
+Done in 133.90s.
+```
+
+Then, using the boardId and IBC denom above:
+
+```
 yarn build:eval-permit:psm
+...
+Done in 0.28s.
+
 INSTALL_CACHE=board04827 \
   ANCHOR_DENOM=ibc/949E954E05CE9E63E072ABD13A7DAAAB338A1E57FFBC148C50D74451AB5067D1 \
   yarn build:eval-code:psm
+...
+Done in 0.30s.
 ```
 
 ## Send the governance proposal to the blockchain
