@@ -43,10 +43,12 @@ cd ../../packages/run-protocol
 yarn build  # not necessary, by design, but a worthwhile double-check
 yarn deploy:contracts
 ...
-{ boardId: 'board04719' }
-Done in 602.11s.
+{ initial: 10, added: 0, total: 10 }
+{ boardId: 'board06120' }
+Done in 5.18s.
 ```
 Run `yarn deploy:contracts` again to see that the output is stable.
+_It should only take a few seconds this time._
 
 **Take note of the resulting boardId.**
 
