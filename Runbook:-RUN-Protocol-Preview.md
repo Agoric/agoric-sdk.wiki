@@ -43,9 +43,12 @@ cd ../../packages/run-protocol
 yarn build  # not necessary, by design, but a worthwhile double-check
 yarn deploy:contracts
 ...
-{ initial: 10, added: 0, total: 10 }
-{ boardId: 'board06120' }
-Done in 5.18s.
+adding @agoric/vats-v0.8.0-n176/src/mintHolder.js 937 ...
+waiting for 67 (~193096B) final additions...
+installing...
+{ initial: 0, added: 10, total: 10 }
+{ boardId: 'board04719' }
+Done in 602.11s.
 ```
 Run `yarn deploy:contracts` again to see that the output is stable.
 _It should only take a few seconds this time._
