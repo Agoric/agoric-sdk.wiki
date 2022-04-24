@@ -57,7 +57,11 @@ Done in 602.11s.
 Run `yarn deploy:contracts` again to see that the output is stable.
 _It should only take a few seconds this time._
 
-**Take note of the resulting boardId.**
+**Save the resulting boardId:**
+
+```
+export INSTALL_CACHE=board04719
+```
 
 ### Get Anchor IBC denom
 
@@ -89,16 +93,16 @@ You can now run a governance submission command like:
 Done in 133.90s.
 ```
 
-Then, using the boardId and IBC denom above:
+Then, using the INSTALL_CACHE boardId and IBC denom above:
 
 ```
 yarn build:eval-permit:psm
 ...
 Done in 0.28s.
 
-INSTALL_CACHE=board04827 \
-  ANCHOR_DENOM=ibc/949E954E05CE9E63E072ABD13A7DAAAB338A1E57FFBC148C50D74451AB5067D1 \
-  yarn build:eval-code:psm
+export ANCHOR_DENOM=ibc/949E954E05CE9E63E072ABD13A7DAAAB338A1E57FFBC148C50D74451AB5067D1
+
+yarn build:eval-code:psm
 ...
 Done in 0.30s.
 ```
