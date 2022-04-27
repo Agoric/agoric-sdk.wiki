@@ -1,6 +1,56 @@
 
 We've migrated to AVA (from tap/tape) for tests.
 
+## Selecting Tests
+
+Running `yarn test` from the top of the `agoric-sdk` tree will run all tests in all packages.
+
+Running `yarn test` from the top of a package will run all tests of that package, in parallel.
+
+`yarn test` really just runs `ava`, and any additional command-line arguments are passed through. So `yarn test --help` will tell you what options you can add.
+
+Run `yarn test test/test-foo.js` to run only the tests within a single file. This accepts multiple filenames and globs (`yarn test test/subdir/test-*.js`) too.
+
+`yarn test -m '*substring*'` will look at all test files and run only the test *functions* with `substring` in their names. This uses a simple pattern match (not a glob or regexp), and does not pay attention to the filename. You may wish to use short-but-distinctive test names, without spaces, to make this most useful. `yarn test -m foo` will only run tests which were defined with `test('foo', async t => ...)`. To run a single test in a single file, use something like `yarn test test/test-foo.js -m test1`.
+
+Within a test file, changing `test(..)` to `test.only` or `test.skip` works as in tape.
+
+## Status Output, Parallel Execution, Verbose Mode
+
+If all tests passed, and nothing wrote to `console.log`, AVA's default output is a terse "NN tests passed".
+
+Running `yarn test -v` enables verbose mode, which prints one line per test. The line it prints is a shortened form of the test filename, plus the test name itself. From what I can tell, it uses the filename glob you provide (our default is `test/**/test-*.js`) and only displays the parts that were matched by a wildcard. So in the `captp` package, wher we have `test/test-crosstalk.js` and `test/test-disco.js` and `test/test-loopback.js`, the output looks like:
+
+```
+$ yarn test -v
+yarn run v1.22.4
+$ ava -v
+
+  ✔ crosstalk › prevent crosstalk
+  ✔ disco › try disconnecting captp
+  ✔ loopback › try loopback captp (209ms)
+  ─
+
+  3 tests passed
+Done in 1.24s.
+```
+
+Where `crosstalk > prevent crosstalk` means that `test/test-crosstalk.js` contained a `test('prevent crosstalk, t => ..)` definition.
+
+Verbose mode appears to emit the file/test name *after* the test finishes. Any `console.log` will thus appear before the file/test name.
+
+By default, AVA runs all tests in parallel (one worker process per CPU core), which frequently speeds things up. Any console output is interleaved at random. If you want to debug tests by adding `console.log` statements, you will either want to use `yarn test -s` (aka `--serial`) to disable parallel execution, and/or run just a single test function from a single test file.
+
+You can add `t.log(msg)` calls in your test program and their output will be emitted *after* the the file/test name.
+
+## Debugger, Other Node.js Options
+
+`yarn test debug test/test-foo.js` will start the Node.js inspector and run the test, whereupon it will wait for a debugger to connect.
+
+`yarn test --node-arguments "nodearg1 nodearg2"` will let you supply other Node.js arguments.
+
+Unlike tape/tap, AVA test files cannot be run standalone (`node -r esm test/test-foo.js` will fail), but in practice the previous two options are probably sufficient.
+
 ## Setup for New Packages
 
 Each package's `package.json` needs a devDependency on `ava`, and a clause that configures it.
@@ -93,56 +143,6 @@ t.assert(x === y, `oops ${x} !== ${y}`);
 ```
 
 or adding commented-out `console.log(x, y)` just in case.
-
-## Selecting Tests
-
-Running `yarn test` from the top of the `agoric-sdk` tree will run all tests in all packages.
-
-Running `yarn test` from the top of a package will run all tests of that package, in parallel.
-
-`yarn test` really just runs `ava`, and any additional command-line arguments are passed through. So `yarn test --help` will tell you what options you can add.
-
-Run `yarn test test/test-foo.js` to run only the tests within a single file. This accepts multiple filenames and globs (`yarn test test/subdir/test-*.js`) too.
-
-`yarn test -m '*substring*'` will look at all test files and run only the test *functions* with `substring` in their names. This uses a simple pattern match (not a glob or regexp), and does not pay attention to the filename. You may wish to use short-but-distinctive test names, without spaces, to make this most useful. `yarn test -m foo` will only run tests which were defined with `test('foo', async t => ...)`. To run a single test in a single file, use something like `yarn test test/test-foo.js -m test1`.
-
-Within a test file, changing `test(..)` to `test.only` or `test.skip` works as in tape.
-
-## Status Output, Parallel Execution, Verbose Mode
-
-If all tests passed, and nothing wrote to `console.log`, AVA's default output is a terse "NN tests passed".
-
-Running `yarn test -v` enables verbose mode, which prints one line per test. The line it prints is a shortened form of the test filename, plus the test name itself. From what I can tell, it uses the filename glob you provide (our default is `test/**/test-*.js`) and only displays the parts that were matched by a wildcard. So in the `captp` package, wher we have `test/test-crosstalk.js` and `test/test-disco.js` and `test/test-loopback.js`, the output looks like:
-
-```
-$ yarn test -v
-yarn run v1.22.4
-$ ava -v
-
-  ✔ crosstalk › prevent crosstalk
-  ✔ disco › try disconnecting captp
-  ✔ loopback › try loopback captp (209ms)
-  ─
-
-  3 tests passed
-Done in 1.24s.
-```
-
-Where `crosstalk > prevent crosstalk` means that `test/test-crosstalk.js` contained a `test('prevent crosstalk, t => ..)` definition.
-
-Verbose mode appears to emit the file/test name *after* the test finishes. Any `console.log` will thus appear before the file/test name.
-
-By default, AVA runs all tests in parallel (one worker process per CPU core), which frequently speeds things up. Any console output is interleaved at random. If you want to debug tests by adding `console.log` statements, you will either want to use `yarn test -s` (aka `--serial`) to disable parallel execution, and/or run just a single test function from a single test file.
-
-You can add `t.log(msg)` calls in your test program and their output will be emitted *after* the the file/test name.
-
-## Debugger, Other Node.js Options
-
-`yarn test debug test/test-foo.js` will start the Node.js inspector and run the test, whereupon it will wait for a debugger to connect.
-
-`yarn test --node-arguments "nodearg1 nodearg2"` will let you supply other Node.js arguments.
-
-Unlike tape/tap, AVA test files cannot be run standalone (`node -r esm test/test-foo.js` will fail), but in practice the previous two options are probably sufficient.
 
 ### WebStorm
 
