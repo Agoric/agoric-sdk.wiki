@@ -1,7 +1,3 @@
-## Notice: agoricdev-8 status
-
-The Agoric beta "devnet" chain `agoricdev-8` was started Feb 24 using a more production-like environment where only the BLD holders have the power to start the economic institutions (AMM, vaults, ...). Stay tuned to [#4348](https://github.com/Agoric/agoric-sdk/issues/4348)
-
 ## Quick Start (Overview)
 
  0. [Install Docker Compose](#install-docker-compose) (if you haven't already)
