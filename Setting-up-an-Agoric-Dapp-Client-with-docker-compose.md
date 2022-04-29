@@ -9,7 +9,7 @@ The Agoric beta "devnet" chain `agoricdev-8` was started Feb 24 using a more pro
 Some of the following instructions are different if you're on the incentivised testnet.
 In particular, be sure to:
 
-1. When [starting your background `ag-solo`](#start-background-ag-solo), use the following [docker-compose.yml](https://testnet.agoric.net/docker-compose.yml) (not the one for the beta)
+1. When [starting your background `ag-solo`](#start-background-ag-solo), use the following [docker-compose.yml](https://testnet.agoric.net/docker-compose.yml) (this connects to the testnet chain rather than devnet)
 2. When [registering your client](#register-your-client-via-the-agoric-discord-faucet), send your `!faucet client agoric1...` request to `#testnet-faucet` **not** `#faucet`
 3. Use the following to run `ag-cosmos-helper` commands:
   ```sh
@@ -27,7 +27,7 @@ In particular, be sure to:
 
 
  0. [Install Docker Compose](#install-docker-compose) (if you haven't already)
- 1. Download the [latest Beta network docker-compose.yml](https://beta.agoric.net/docker-compose.yml)
+ 1. Download the [latest Devnet Preview Release network docker-compose.yml](https://beta.agoric.net/docker-compose.yml)
  2. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
  3. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
  4. [Register your client via the Agoric discord faucet](#register-your-client-via-the-agoric-discord-faucet)
