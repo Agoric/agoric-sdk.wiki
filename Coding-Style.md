@@ -4,6 +4,7 @@ Our best-practices and guidelines include:
   - [[Arrow Function Style]]
   - [[No Nested Await]]
 - [[OCap Discipline]]
+- [[Prepare-Commit]] pattern in smart contracts
 - [[Creating User-friendly Errors]]
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
 - whitespace etc.: `yarn lint` with [our flavor](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) of [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
