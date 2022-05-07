@@ -13,7 +13,7 @@ You can browse the current Devnet at an Agoric block explorer:
 _Participants in the [incentivized testnet](https://validate.agoric.com) should see the [[Validator Guide for Incentivized Testnet]]._
 
 
-From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet.agoric.net/network-config) and [`genesis.json`](https://devnet.agoric.net/genesis.json).
+From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet.agoric.net/network-config).
 
 | launch | software version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
@@ -167,7 +167,7 @@ Once you have an initialized validator, do:
 
 ```sh
 # Download the genesis file
-curl https://devnet.agoric.net/genesis.json > $HOME/.agoric/config/genesis.json 
+curl https://devnet.rpc.agoric.net/genesis | jq .result.genesis > $HOME/.agoric/config/genesis.json 
 # Reset the state of your validator.
 agd unsafe-reset-all
 ```
