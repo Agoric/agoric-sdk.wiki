@@ -5,8 +5,7 @@ Chain validators should operate a node with the following recommendations in min
 
 * An all-purpose server with at least 16 GB RAM
 * Supported processor architecture with at least 4 cores/ vCPU
-  * x86_64 CPUs are what we have most experience with and hence recommend
-  * We aim to address issues with arm64 compatibility in due course, but we are not in a position to give them high priority at this time.
+  * x86_64 CPUs are recommended as there known issues with arm64 compatibility. We aim to fix these issues in the long term, but are currently focused on network launch.
 * High-performance SSD, e.g. NVMe SSD with storage that accommodates the following estimated value with a block cadence of 5 seconds/block:
 	* a full node (with the default pruning=syncable) grows at the rate of ~6GB_month (approximately 200MB_day)
 	* an archiving node (with pruning=nothing) grows at the rate of ~12GB_month (approximately 400MB_day)
