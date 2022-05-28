@@ -299,13 +299,7 @@ agd keys list
 
 ## Tap the Faucet
 
-To request tokens, go to the [Agoric Discord server #faucet](https://discord.gg/9nKvca) channel and send the following chat message with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
-
-```
-!faucet delegate agoric1...
-```
-
-If you see a 🤔 please be patient: it means your request is awaiting manual approval.  When you get the ✅ the `ubld` tokens have been sent, and you can view the tokens in your account.
+To request tokens, use the [Devnet Faucet](https://devnet.faucet.agoric.net) with your generated Agoric address (the `address: agoric1...` address, not the `pubkey: agoricpub1...` public key):
 
 ## Check your balance
 
