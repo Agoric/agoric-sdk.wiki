@@ -1,3 +1,5 @@
+_context: [[Coding Style]]_
+
 # Avoid Nested/Conditional Await
 
 Our general rule (which will be enforced as part of the Jessie linter) is that `await` must only appear in the top level of any given function. It should not appear inside of a conditional or a loop.
