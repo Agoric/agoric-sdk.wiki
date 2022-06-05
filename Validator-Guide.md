@@ -5,19 +5,17 @@ Everyone is more than welcome to run a node on devnet. See:
  - [[Validator Guide for Devnet]]
  - [#validators](https://discord.com/channels/585576150827532298/755164695849205942) channel in [agoric discord](https://agoric.com/discord)
 
-**Mainnet validators should have experience operating proof-of-stake nodes sufficient to safeguard security of significant assets.** You are welcome to set up a node to follow the Agoric mainnet, but note that until BLD holders stake 10s of thousands of BLD with your validator, it will not participate in voting nor receive a share of rewards.
-
 ## Runbooks
 
 see [[Runbooks]] on Recommended Hardware Baseline, Security Coordination, etc.
 
 ## Mainnet Phase 0
 
-**Updates**:
- - [Request 1 BLD](https://github.com/Agoric/validator-profiles/wiki/Request-1-BLD) if you have none
- - [Validator Delegation Program](https://agoric.com/blog/announcements/agoric-validator-program/) announced January 28, 2022
+**Mainnet validators should have experience operating proof-of-stake nodes sufficient to safeguard security of significant assets.** You are welcome to set up a node to follow the Agoric mainnet, but note that until BLD holders stake 10s of thousands of BLD with your validator, it will not participate in voting nor receive a share of rewards.
 
-The current phase of Mainnet is Cosmos-SDK-only.  [Future phases](https://agoric.com/blog/announcements/mainnet-phase-0-launch/) include the Agoric JavaScript VM, RUN Protocol, etc.
+ - [Request 1 BLD](https://github.com/Agoric/validator-profiles/wiki/Request-1-BLD) if you have none
+
+The current phase of Mainnet is Cosmos-SDK-only.  [Future phases](https://agoric.com/#roadmap) include the Agoric JavaScript VM, RUN Protocol, etc.
 
 Most BLD assets are locked under the Cosmos "vesting" contract, but you can still use them to `tx staking create-validator` or `tx staking delegate`.  Just be aware that staking rewards are not yet turned on.
 
