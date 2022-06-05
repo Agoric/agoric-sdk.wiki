@@ -1,4 +1,4 @@
-_The Agoric Devnet is still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" ([schedule](https://agoric.com/faqs/)) before doing any transactions outside of research and testing._
+_The Agoric Devnet should not be used for production store of value. Mainnet is covered in other [[Validator Guide]] sections._
 
 ## Join Discord Chat for Technical Discussion
 
