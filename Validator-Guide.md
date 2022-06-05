@@ -5,6 +5,8 @@ Everyone is more than welcome to run a node on devnet. See:
  - [[Validator Guide for Devnet]]
  - [#validators](https://discord.com/channels/585576150827532298/755164695849205942) channel in [agoric discord](https://agoric.com/discord)
 
+**Mainnet validators should have experience operating proof-of-stake nodes sufficient to safeguard security of significant assets.** You are welcome to set up a node to follow the Agoric mainnet, but note that until BLD holders stake 10s of thousands of BLD with your validator, it will not participate in voting nor receive a share of rewards.
+
 ## Runbooks
 
 see [[Runbooks]] on Recommended Hardware Baseline, Security Coordination, etc.
