@@ -30,7 +30,8 @@ Note: If you require Ledger (hardware wallet) support with `ag0`, use `--coin-ty
 
 ### Phase 0 Testnet
 
-The Agoric phase 0 testnet is running
+When the Agoric phase 0 testnet is running:
+
     - Block explorer is at https://testnet.explorer.agoric.net
     - Use the `agoric-upgrade-5` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
     - Refer to https://testnet.agoric.net/network-config and https://testnet.agoric.net/genesis.json
