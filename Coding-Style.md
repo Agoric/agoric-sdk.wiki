@@ -6,6 +6,7 @@ Our best-practices and guidelines include:
 - [[OCap Discipline]]
 - [[Prepare-Commit]] pattern in smart contracts
 - [[Creating User-friendly Errors]]
+  - Note: pending resolution of [#5672](https://github.com/Agoric/agoric-sdk/issues/5672), within agoric-sdk, let's use the SES global rather than importing from `@agoric/assert`.
 - [[unit testing|agoric sdk unit testing]]: `yarn test`
 - whitespace etc.: `yarn lint` with [our flavor](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) of [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
   - [[Set up Agoric lint rules for new projects|Lint]]
