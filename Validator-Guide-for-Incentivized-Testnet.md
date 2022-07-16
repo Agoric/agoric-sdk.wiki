@@ -1,3 +1,11 @@
+Note: [Agoric Mainnet Phase 0 Launched Nov 1, 2021](https://agoric.com/blog/announcements/mainnet-phase-0-launch/)
+
+## Phases 1-4 completed in 2021
+
+Applications closed in March 2021.
+
+## Disclaimer
+
 _The Agoric networks are still under active development, and should not be used for production store of value.  Please wait until our "Mainnet" ([schedule](https://agoric.com/faqs/)) before doing any transactions outside of research and testing._
 
 ## Join Discord Chat for Technical Discussion
