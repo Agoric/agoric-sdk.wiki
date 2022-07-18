@@ -8,6 +8,6 @@ By *transactional* I mean an all-or-nothing constraint about a set of effects. S
 
 Cranks are transactional but not atomic, because activity started within one turn of the crank may interleave with activities started by other turns within the same crank.
 
-Our upgrade mechanism makes use of the transactional nature of the first crank of the upgraded (successor) vat. If this first crank fails, then the upgrade fails and the ancestor is not yet destroyed.
+Our upgrade mechanism makes use of the transactional nature of the first crank of the upgraded (successor) vat. If this first crank fails, then the upgrade fails and the ancestor vat is not yet destroyed.
 
 Our [no nested await](https://github.com/Agoric/agoric-sdk/wiki/No-Nested-Await) rules are all about atomicity, minimizing surprise caused by the interleaving of other code at turn boundaries.
