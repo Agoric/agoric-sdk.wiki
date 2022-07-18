@@ -16,6 +16,7 @@ not the Google Closure syntax
  @param {number=} optionalNumber NOPE
 ```
 
+See also https://github.com/Agoric/agoric-sdk/wiki/Express-optional-parameters-in-both-JS-and-JSDoc-TS-syntax
 
 # Guidance
 
