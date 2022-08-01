@@ -19,22 +19,22 @@ The current phase of Mainnet is Cosmos-SDK-only.  [Future phases](https://agoric
 
 Most BLD assets are locked under the Cosmos "vesting" contract, but you can still use them to `tx staking create-validator` or `tx staking delegate`.
 
-- Block explorer is at https://main.explorer.agoric.net
-- Use the `agoric-upgrade-5` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
-- Refer to https://main.agoric.net/network-config and https://main.agoric.net/genesis.json
 - Stay tuned to
   - [#validators-mainnet-announce](https://discord.com/channels/585576150827532298/938133972859355137)
   - [Agoric commonwealth governance discussion](https://commonwealth.im/agoric)
+- Use the `agoric-upgrade-5` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
+- Refer to https://main.agoric.net/network-config and https://main.agoric.net/genesis.json
+- Block explorers include
+  - https://agoric.bigdipper.live/
+  - https://main.explorer.agoric.net
+  - https://ping.pub/agoric
+  - https://agoric.explorers.guru/
 
 Note: If you require Ledger (hardware wallet) support with `ag0`, use `--coin-type=118`.
 
 ### Phase 0 Testnet
 
-When the Agoric phase 0 testnet is running:
-
-    - Block explorer is at https://testnet.explorer.agoric.net
-    - Use the `agoric-upgrade-5` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
-    - Refer to https://testnet.agoric.net/network-config and https://testnet.agoric.net/genesis.json
+See https://ollinet.agoric.net/
 
 ## Incentivized Testnet 2021
 
