@@ -22,7 +22,7 @@ Most BLD assets are locked under the Cosmos "vesting" contract, but you can stil
 - Stay tuned to
   - [#validators-mainnet-announce](https://discord.com/channels/585576150827532298/938133972859355137)
   - [Agoric commonwealth governance discussion](https://commonwealth.im/agoric)
-- Use the `agoric-upgrade-5` git tag of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
+- Use the appropriate tag(s) of the [Agoric/ag0](https://github.com/Agoric/ag0) chain software.
 - Refer to https://main.agoric.net/network-config and https://main.agoric.net/genesis.json
 - Block explorers include
   - https://agoric.bigdipper.live/
