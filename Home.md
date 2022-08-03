@@ -20,3 +20,6 @@ Runbooks:
 
 Security considerations:
  * [[Limited Risk from Bad Issuers]]
+
+Live discussion / help:
+ * [[Office Hours]]
