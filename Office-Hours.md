@@ -1,9 +1,8 @@
 ## Agoric Dev Office Hours
 
 Wednesdays - _Usually 9am [PT](https://en.wikipedia.org/wiki/Pacific_Time_Zone)_
-for 60 to 90min
-but occasionally a little earlier or later for community calls etc.
-come and go as you please; don't feel obliged to stay for the whole thing
+but occasionally a little earlier or later for community calls etc.  
+60 to 90min but come and go as you please; don't feel obliged to stay for the whole thing.
 
 hosts: @dckc and @kennyrowe
 
