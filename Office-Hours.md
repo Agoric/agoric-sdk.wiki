@@ -24,5 +24,6 @@ _For best results, put your topic in a github issue (or issue comment) and/or di
     - https://github.com/Agoric/validator-profiles/wiki/Request-1-BLD
   - [Getting started with the Agoric SDK](https://agoric.com/documentation/)
     - Zoe smart contracts
+    - [JavaScript Framework for Secure Distributed Computing](https://agoric.com/documentation/guides/js-programming/)
 
 Other topics are welcome, though when it comes to tokens and such: we can help you find published materials, but we are not in a position to make forward-looking statements.
