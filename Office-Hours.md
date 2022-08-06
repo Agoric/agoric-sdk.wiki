@@ -1,10 +1,29 @@
+## Agoric Dev Office Hours
+
 Wednesdays - _Usually 9am [PT](https://en.wikipedia.org/wiki/Pacific_Time_Zone)_
+for 60 to 90min
 but occasionally a little earlier or later for community calls etc.
+come and go as you please; don't feel obliged to stay for the whole thing
 
 hosts: @dckc and @kennyrowe
 
 Venue: [Zoom room 87343330101](https://agoric.zoom.us/j/87343330101?pwd=M0dhMmdyZ0JOSXNkeTc3ZzRFcGYyZz09)
 Passcode: `47695358`
 
+with notes in
+ - [#dev channel](https://discord.com/channels/585576150827532298/755164472397660313/910194888069484604) in [Agoric discord](https://agoric.com/discord) and
+ - [#576](https://github.com/Agoric/documentation/issues/576) in [Agoric documentation issues](https://github.com/Agoric/documentation/issues)
 
-with notes in the [#dev channel](https://discord.com/channels/585576150827532298/755164472397660313/910194888069484604) in [Agoric discord](https://agoric.com/discord) and a tab-dump in https://github.com/Agoric/documentation/issues/576 afterward.
+### Topics: Mostly Dev
+
+_For best results, put your topic in a github issue (or issue comment) and/or discord thread a day or so in advance._
+
+  - bounties:
+    - [bounty issues](https://github.com/Agoric/agoric-sdk/labels/bounty) / [agoric bounties at Gitcoin](https://gitcoin.co/agoric/bounties)
+    - [Agoric \- Bug Bounty Program \| HackerOne](https://hackerone.com/agoric?type=team)
+  - [Running a Validator](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide)
+    - https://github.com/Agoric/validator-profiles/wiki/Request-1-BLD
+  - [Getting started with the Agoric SDK](https://agoric.com/documentation/)
+    - Zoe smart contracts
+
+Other topics are welcome, though when it comes to tokens and such: we can help you find published materials, but we are not in a position to make forward-looking statements.
