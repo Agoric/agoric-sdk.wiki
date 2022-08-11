@@ -1,5 +1,7 @@
 ## Agoric Dev Office Hours
 
+Getting started with Agoric smart contracts? Or are you deep into it but struggling with a detail? Join the Agoric team for open discussion of all things Agoric.
+
 Wednesdays - _Usually 9am [PT](https://en.wikipedia.org/wiki/Pacific_Time_Zone)_
 but occasionally a little earlier or later for community calls etc.  
 60 to 90min but come and go as you please; don't feel obliged to stay for the whole thing.
