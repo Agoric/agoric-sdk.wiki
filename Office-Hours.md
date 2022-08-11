@@ -6,7 +6,7 @@ Wednesdays - _Usually 9am [PT](https://en.wikipedia.org/wiki/Pacific_Time_Zone)_
 but occasionally a little earlier or later for community calls etc.  
 60 to 90min but come and go as you please; don't feel obliged to stay for the whole thing.
 
-hosts: @dckc and @kennyrowe
+hosts: [@dckc](https://github.com/dckc) and [@kennyrowe](https://github.com/kennyrowe)
 
 Venue: [Zoom room 87343330101](https://agoric.zoom.us/j/87343330101?pwd=M0dhMmdyZ0JOSXNkeTc3ZzRFcGYyZz09)
 Passcode: `47695358`
