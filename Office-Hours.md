@@ -17,7 +17,7 @@ with notes in
 
 ### Topics: Mostly Dev
 
-_For best results, put your topic in a github issue (or issue comment) and/or discord thread a day or so in advance._
+_For best results, put your topic in a github issue / discussion (or comment on one) and/or discord thread a day or so in advance._
 
   - bounties:
     - [bounty issues](https://github.com/Agoric/agoric-sdk/labels/bounty) / [agoric bounties at Gitcoin](https://gitcoin.co/agoric/bounties)
@@ -27,5 +27,6 @@ _For best results, put your topic in a github issue (or issue comment) and/or di
   - [Getting started with the Agoric SDK](https://agoric.com/documentation/)
     - Zoe smart contracts
     - [JavaScript Framework for Secure Distributed Computing](https://agoric.com/documentation/guides/js-programming/)
+    - [agoric-sdk/discussions](https://github.com/Agoric/agoric-sdk/discussions)
 
 Other topics are welcome, though when it comes to tokens and such: we can help you find published materials, but we are not in a position to make forward-looking statements.
