@@ -1,6 +1,7 @@
 Our best-practices and guidelines include:
 
-- [Hardened JS](https://github.com/Agoric/documentation/blob/js-hardened-intro/main/platform/hardened-js.md) aka Jessie
+- [Hardened JS](https://github.com/Agoric/documentation/blob/js-hardened-intro/main/platform/hardened-js.md) 
+  - Jessie
   - [[Arrow Function Style]]
   - [[No Nested Await]]
 - [[OCap Discipline]]
