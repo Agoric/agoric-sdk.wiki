@@ -34,7 +34,7 @@ Note: If you require Ledger (hardware wallet) support with `ag0`, use `--coin-ty
 
 ### Phase 0 Testnet
 
-See https://ollinet.agoric.net/
+See https://emerynet.agoric.net/
 
 ## Incentivized Testnet 2021
 
