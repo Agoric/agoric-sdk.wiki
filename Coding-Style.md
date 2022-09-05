@@ -72,6 +72,10 @@ The motivation behind the rules is that ESM is intended to be more suitable for 
 
 These rules are not exhaustive.  Node.js ESM introduces the properties `exports` and `imports` in `package.json` that provide module aliases externally or internally to a package. When using `exports`, another package *cannot* reach for an arbitrary module in another package. There must be an alias, so packages can determine their own API surface and often provide better names, like `@agoric/zoe/contract-support`, which would not need an extension. The sensible convention going forward, after RESM is fully exorcised, would be that *all* external module specifiers are aliases and should not have extensions. We’re not there yet.
 
+## Method Naming guide
+
+See [Method Naming Structure](https://docs.agoric.com/ertp/guide/#method-naming-structure) for an explanation of our distinction between `makeFoo()`, `createFoo()`, `getFoo()`, `makeFooKit()`, and `provideFoo()`.
+
 ## todo
  - [ ] emphasize Jessie; e.g. objects-as-closures over `class`
    - [ ] identify code not intended to be written in Jessie (@erights Jun 8)
