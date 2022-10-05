@@ -17,8 +17,9 @@ From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet
 
 | launch | `agd` version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| **>>CURRENT<<** | `v0.31.0` | [`release-pismo`](/Agoric/agoric-sdk/tree/release-pismo) | bc883b | agoricdev-14 |
-| 2022-09-20 | `v0.31.0` | [`release-pismo`](/Agoric/agoric-sdk/tree/release-pismo) | bc883b | agoricdev-14 |
+| **>>CURRENT<<** | `v0.32.0` | [`agoricdev-15`](/Agoric/agoric-sdk/tree/release-pismo) | fa272e | pismoA-rc2 |
+| 2022-10-05 | `v0.32.0` | [`agoricdev-15`](/Agoric/agoric-sdk/tree/release-pismo) | fa272e | pismoA-rc2 |
+| 2022-09-20 | `v0.31.0` | [`agoricdev-14`](/Agoric/agoric-sdk/tree/release-pismo) | bc883b | agoricdev-14 |
 | 2022-05-27 | `v0.30.0` | [`agoricdev-13`](/Agoric/agoric-sdk/tree/agoricdev-13) | fca3db8 | agoricdev-13 |
 | 2022-05-07 | `v0.29.0` | [`agoricdev-11`](/Agoric/agoric-sdk/tree/agoricdev-11) | e9ed050 | agoricdev-11 |
 | 2022-04-18 | `v0.29.0` | [`agoricdev-10`](/Agoric/agoric-sdk/tree/agoricdev-10) | 75965ee | agoricdev-10 |
