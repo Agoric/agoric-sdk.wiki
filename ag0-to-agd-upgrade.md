@@ -54,13 +54,9 @@ export GO111MODULE=on
 export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin
 EOF
 source $HOME/.profile
-```
 
-To verify that Go is installed:
-
-```sh
-go version
-# Should return go version go1.18.x linux/amd64
+# Verify that Go is installed:
+go version | grep 1.18
 ```
 
 ## Install Agoric SDK
