@@ -13,8 +13,6 @@ see [[Runbooks]] on Recommended Hardware Baseline, Security Coordination, etc.
 
 **Mainnet validators should have experience operating proof-of-stake nodes sufficient to safeguard security of significant assets.** You are welcome to set up a node to follow the Agoric mainnet, but note that until BLD holders stake 10s of thousands of BLD with your validator, it will not participate in voting nor receive a share of rewards.
 
- - [Request 1 BLD](https://github.com/Agoric/validator-profiles/wiki/Request-1-BLD) if you have none
-
 The current phase of Mainnet is Cosmos-SDK-only.  [Future phases](https://agoric.com/#roadmap) include the Agoric JavaScript VM, RUN Protocol, etc.
 
 Most BLD assets are locked under the Cosmos "vesting" contract, but you can still use them to `tx staking create-validator` or `tx staking delegate`.
