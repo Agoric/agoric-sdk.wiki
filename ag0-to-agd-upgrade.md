@@ -22,7 +22,8 @@ sudo apt upgrade -y
 
 # Install Node.js, Yarn, and build tools
 # Install jq for formatting of JSON data
-sudo apt install nodejs=16.* yarn build-essential jq -y
+# We'll need git below.
+sudo apt install nodejs=16.* yarn build-essential git jq -y
 
 # verify installation
 node --version | grep 16
