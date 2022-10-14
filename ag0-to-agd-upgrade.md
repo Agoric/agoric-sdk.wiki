@@ -1,8 +1,12 @@
 **Work in Progress**
 
+## Platform: Ubuntu 22.04
+
+These instructions were tested on Ubuntu 22.04.1 LTS with with `sudo` and `curl` available.
+
 ## Install Node.js and yarn
 
-Install node.js v16. Following [Node.js download instructions](https://nodejs.org/en/download/) for details Ubuntu / debian platform with `sudo` and `curl` available:
+Install node.js v16. Following [Node.js download instructions](https://nodejs.org/en/download/):
 
 ```sh
 # Download the nodesource PPA for Node.js
