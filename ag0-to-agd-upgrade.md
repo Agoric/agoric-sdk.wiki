@@ -2,7 +2,7 @@
 
 ## Platform: Ubuntu 22.04
 
-These instructions were tested on Ubuntu 22.04.1 LTS with with `sudo` and `curl` available.
+These instructions were tested on an Ubuntu 22.04.1 LTS amd64 with with `sudo` and `curl` available.
 
 ## Install Node.js and yarn
 
@@ -37,8 +37,11 @@ Agoric's Cosmos integration is built using Go and requires Go version 1.17+. In 
 # First remove any existing old Go installation
 sudo rm -rf /usr/local/go
 
-# Install correct Go version
-curl https://dl.google.com/go/go1.18.linux-amd64.tar.gz | sudo tar -C/usr/local -zxvf -
+# Download go
+https://go.dev/dl/go1.18.7.linux-amd64.tar.gz
+sha256sum --check <<EOF
+e83747e0e41665aca4a5bc61fb93e0f212c1c2911957bf4d9d806321c74ebdda  /tmp/go1.18.7.linux-amd64.tar.gz
+EOF
 
 # Update environment variables to include go
 cat <<'EOF' >>$HOME/.profile
