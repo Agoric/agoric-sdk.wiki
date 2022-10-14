@@ -1,25 +1,28 @@
 **Work in Progress**
 
-## Install Node.js
+## Install Node.js and yarn
 
-The Agoric platform currently uses Node.js (version 14.15.0 or higher) to evaluate Javascript smart contracts.  See [Node.js download instructions](https://nodejs.org/en/download/) for details.  In this example, we will be installing Node.js on a fresh install of Ubuntu 20.04:
+Install node.js v16. Following [Node.js download instructions](https://nodejs.org/en/download/) for details Ubuntu / debian platform with `sudo` and `curl` available:
 
 ```sh
 # Download the nodesource PPA for Node.js
-curl https://deb.nodesource.com/setup_14.x | sudo bash
+curl https://deb.nodesource.com/setup_16.x | sudo bash
 
-# Download the Yarn repository configuration
-# See instructions on https://legacy.yarnpkg.com/en/docs/install/
-curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
-echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+# Install the Yarn package manager
+curl -sL https://dl.yarnpkg.com/debian/pubkey.gpg | gpg --dearmor | sudo tee /usr/share/keyrings/yarnkey.gpg >/dev/null
+echo "deb [signed-by=/usr/share/keyrings/yarnkey.gpg] https://dl.yarnpkg.com/debian stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 
 # Update Ubuntu
-sudo apt update
+sudo apt-get update
 sudo apt upgrade -y
 
 # Install Node.js, Yarn, and build tools
 # Install jq for formatting of JSON data
-sudo apt install nodejs=14.* yarn build-essential jq -y
+sudo apt install nodejs=16.* yarn build-essential jq -y
+
+# verify installation
+node --version | grep 16
+yarn --version
 ```
 
 ## Install Go
