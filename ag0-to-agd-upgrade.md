@@ -1,5 +1,7 @@
 **Work in Progress**
 
+**note**: one more release candidate is expected after `pismoA-rc3`
+
 ## Platform: Ubuntu 22.04
 
 These instructions were tested on an Ubuntu 22.04.1 LTS amd64 with with `sudo` and `curl` available.
@@ -62,15 +64,17 @@ go version | grep 1.18
 
 ## Install Agoric SDK
 
-We’ll install the Agoric SDK using `git clone`.  For network timelines and the correct `<GIT-BRANCH>` to use, please check the [Network Status section](#Network-Status).
+**note**: one more release candidate is expected after `pismoA-rc3`
+
+We’ll install the Agoric SDK from source using `git clone`.
 
 ```sh
-git clone https://github.com/Agoric/agoric-sdk -b <GIT-BRANCH>
+cd /usr/local/src
+git clone https://github.com/Agoric/agoric-sdk -b pismoA-rc3
 cd agoric-sdk
 
 # Install and build Agoric Javascript packages
-yarn install
-yarn build
+yarn install && yarn build
 
 # Install and build Agoric Cosmos SDK support
 (cd packages/cosmic-swingset && make)
@@ -78,17 +82,22 @@ yarn build
 
 Note that you will need to keep the `agoric-sdk` directory intact when running the validator, as it contains data files necessary for correct operation.
 
-To verify that Agoric Cosmos support has been built, check especially the `version` matches the software version described in the [Network Status section](#Network-Status):
+To verify the build:
 
 ```sh
 agd version --long
+```
 
+The output should start with:
+
+```
 name: agoriccosmos
-server_name: agd
-version: <SOFTWARE-VERSION>
-commit: <GIT-COMMIT>
-build_tags: ""
-go: go version go1.15.7 linux/amd64]
+server_name: ag-cosmos-helper
+version: 0.32.1
+commit: ef8aa3c56
+build_tags: ledger,
+go: go version go1.18.7 linux/amd64
+...
 ```
 
 If the software version does not match, then please check your `$PATH` to ensure the correct `agd` is running.
