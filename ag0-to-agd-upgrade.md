@@ -38,9 +38,9 @@ Agoric's Cosmos integration is built using Go and requires Go version 1.17+. In 
 sudo rm -rf /usr/local/go
 
 # Download and verify go
-curl -o /tmp/go1.18.7.linux-amd64.tar.gz https://go.dev/dl/go1.18.7.linux-amd64.tar.gz
+curl -L -o /tmp/go1.18.7.linux-amd64.tar.gz https://go.dev/dl/go1.18.7.linux-amd64.tar.gz
 sha256sum --check <<EOF
-e83747e0e41665aca4a5bc61fb93e0f212c1c2911957bf4d9d806321c74ebdda  /tmp/go1.18.7.linux-amd64.tar.gz
+6c967efc22152ce3124fc35cdf50fc686870120c5fd2107234d05d450a6105d8  /tmp/go1.18.7.linux-amd64.tar.gz
 EOF
 
 # install
