@@ -2,9 +2,13 @@
 
 **note**: one more release candidate is expected after `pismoA-rc3`
 
-## Platform: Ubuntu 22.04
+## Tested on Ubuntu 22.04
 
 These instructions were tested on an Ubuntu 22.04.1 LTS amd64 with with `sudo` and `curl` available.
+For a recording, see:
+
+ - [ag0 to agd upgrade \- asciinema](https://asciinema.org/a/528403)
+
 
 ## Install Node.js and yarn
 
