@@ -2,6 +2,14 @@
 
 **note**: one more release candidate is expected after `pismoA-rc3`
 
+Overview:
+  1. install node, yarn
+  2. install go
+  3. install agoric-sdk
+  4. ... _more in progress: migrate key material from ag0_
+  4. ... _more in progress: set up systemd_
+  4. ... _more in progress: stop ag0; start agd_
+
 ## Tested on Ubuntu 22.04
 
 These instructions were tested on an Ubuntu 22.04.1 LTS amd64 with with `sudo` and `curl` available.
