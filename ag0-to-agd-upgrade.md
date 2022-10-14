@@ -44,7 +44,7 @@ e83747e0e41665aca4a5bc61fb93e0f212c1c2911957bf4d9d806321c74ebdda  /tmp/go1.18.7.
 EOF
 
 # install
-sudo tar -C /usr/local -xzf /tmp/go1.19.2.linux-amd64.tar.gz
+sudo tar -C /usr/local -xzf /tmp/go1.18.7.linux-amd64.tar.gz
 
 # Update environment variables to include go
 cat <<'EOF' >>$HOME/.profile
