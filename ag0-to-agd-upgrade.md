@@ -2,7 +2,10 @@
 
 **note**: one more release candidate is expected after `pismoA-rc3`
 
-Overview:
+## Overview: build from source
+
+Our `agd` installation involves building from source. _A [binary installation package for agd](https://github.com/Agoric/agoric-sdk/issues/6455) is an outstanding issue: [#6455](https://github.com/Agoric/agoric-sdk/issues/6455)_.
+
   1. install node, yarn
   2. install go
   3. install agoric-sdk
