@@ -4,7 +4,7 @@
 
 ## Overview: build from source
 
-`agd` installation currently involves building from source. _A [binary installation package for agd](https://github.com/Agoric/agoric-sdk/issues/6455) is an outstanding issue: [#6455](https://github.com/Agoric/agoric-sdk/issues/6455)_.
+For this upgrade, `agd` installation involves building from source. _A [binary installation package for agd](https://github.com/Agoric/agoric-sdk/issues/6455) is an outstanding issue: [#6455](https://github.com/Agoric/agoric-sdk/issues/6455)_.
 
   1. install node, yarn
   2. install go
