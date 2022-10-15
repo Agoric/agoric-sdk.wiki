@@ -146,12 +146,25 @@ sudo systemctl enable agd
 sudo systemctl daemon-reload
 ```
 
-**???**
+To confirm that the service is configured, run `systemctl status agd`. The result should look like:
 
-To start syncing:
+```
+@@@@test this
+```
+
+## Disable `ag0` once it stops
+
+`ag0` should stop on its own at the block height in the software upgrade governance proposal.
+
+Once that happens, disable it:
 
 ```sh
-# Start the node
+sudo systemctl disable ag0
+```
+
+## Start `agd` to complete the upgrade
+
+```sh
 sudo systemctl start agd
 ```
 
