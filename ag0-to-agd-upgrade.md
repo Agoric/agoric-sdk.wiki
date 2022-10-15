@@ -117,6 +117,45 @@ go: go version go1.18.7 linux/amd64
 
 If the software version does not match, then please check your `$PATH` to ensure the correct `agd` is running.
 
+## Configure `agd.service`
+
+To use `systemd`, we will create a service file:
+
+```sh
+sudo tee <<EOF >/dev/null /etc/systemd/system/agd.service
+[Unit]
+Description=Agoric Cosmos daemon
+After=network-online.target
+
+[Service]
+# OPTIONAL: turn on JS debugging information.
+#SLOGFILE=.agoric/data/chain.slog
+User=$USER
+# OPTIONAL: turn on Cosmos nondeterminism debugging information
+#ExecStart=$HOME/go/bin/agd start --log_level=info --trace-store=.agoric/data/kvstore.trace
+ExecStart=$HOME/go/bin/agd start --log_level=warn
+Restart=on-failure
+RestartSec=3
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target
+EOF
+
+sudo systemctl enable agd
+sudo systemctl daemon-reload
+```
+
+**???**
+
+To start syncing:
+
+```sh
+# Start the node
+sudo systemctl start agd
+```
+
+
 ## Context / Background
 
  - [Proposal: Launch Inter Protocol MVP and Hardened JavaScript VM \- Governance / Network Upgrades \- Agoric Community Forum](https://community.agoric.com/t/proposal-launch-inter-protocol-mvp-and-hardened-javascript-vm/43)
