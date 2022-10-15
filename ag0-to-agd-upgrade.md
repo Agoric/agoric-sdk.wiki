@@ -18,7 +18,7 @@ For this upgrade, `agd` installation involves building from source. _A [binary i
 
 ### Tested on Ubuntu 22.04
 
-These instructions were tested on an Ubuntu 22.04.1 LTS amd64 host with with `sudo` and `curl` available.
+These source installation instructions were tested on an Ubuntu 22.04.1 LTS amd64 host with with `sudo` and `curl` available.
 For a recording, see:
 
  - [ag0 to agd upgrade \- asciinema](https://asciinema.org/a/528403)
