@@ -158,6 +158,13 @@ To confirm that the service is configured but not yet started, run `systemctl st
      Active: inactive (dead)
 ```
 
+To confirm that `agd` has access to the same key material that `ag0` was using:
+
+```
+ag0 tendermint show-validator
+agd tendermint show-validator
+```
+
 ## Disable `ag0` once it stops
 
 `ag0` should stop on its own at the block height in the software upgrade governance proposal.
