@@ -9,9 +9,9 @@ For this upgrade, `agd` installation involves building from source. _A [binary i
   1. install node, yarn
   2. install go
   3. install agoric-sdk
-  4. ... _more in progress: migrate key material from ag0_
-  4. ... _more in progress: set up systemd_
-  4. ... _more in progress: stop ag0; start agd_
+  4. Configure `agd.service`
+  5. Disable `ag0` once it stops
+  6. Start `agd` to complete the upgrade
 
 ## Tested on Ubuntu 22.04
 
