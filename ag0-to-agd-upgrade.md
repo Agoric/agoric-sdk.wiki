@@ -150,10 +150,12 @@ sudo systemctl enable agd
 sudo systemctl daemon-reload
 ```
 
-To confirm that the service is configured, run `systemctl status agd`. The result should look like:
+To confirm that the service is configured but not yet started, run `systemctl status agd`. The result should look like:
 
 ```
-@@@@test this
+○ agd.service - Agoric Cosmos daemon
+     Loaded: loaded (/etc/systemd/system/agd.service; enabled; vendor preset: enabled)
+     Active: inactive (dead)
 ```
 
 ## Disable `ag0` once it stops
