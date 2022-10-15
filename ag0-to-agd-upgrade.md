@@ -1,4 +1,4 @@
-**Work in Progress**
+**Work in Progress**: stay tuned to [emerynet #announce](https://discord.com/channels/585576150827532298/1004304576251449364) for next steps. Visit [#get-roles](https://discord.com/channels/585576150827532298/966411985833050164) on https://agoric.com/discord to get the `@emerynet` role if you have not already.
 
 **note**: one more release candidate is expected after `pismoA-rc3`
 
@@ -6,14 +6,17 @@
 
 For this upgrade, `agd` installation involves building from source. _A [binary installation package for agd](https://github.com/Agoric/agoric-sdk/issues/6455) is an outstanding issue: [#6455](https://github.com/Agoric/agoric-sdk/issues/6455)_.
 
-  1. install node, yarn
-  2. install go
-  3. install agoric-sdk
-  4. Configure `agd.service`
+  1. Install `agd` from source
+     1. install node, yarn
+     2. install go
+     3. install agoric-sdk
+     4. Configure `agd.service`
   5. Disable `ag0` once it stops
   6. Start `agd` to complete the upgrade
 
-## Tested on Ubuntu 22.04
+## Install `agd`
+
+### Tested on Ubuntu 22.04
 
 These instructions were tested on an Ubuntu 22.04.1 LTS amd64 host with with `sudo` and `curl` available.
 For a recording, see:
@@ -21,7 +24,7 @@ For a recording, see:
  - [ag0 to agd upgrade \- asciinema](https://asciinema.org/a/528403)
 
 
-## Install Node.js and yarn
+### Install Node.js and yarn
 
 Install node.js v16. Following [Node.js download instructions](https://nodejs.org/en/download/):
 
@@ -47,7 +50,7 @@ node --version | grep 16
 yarn --version
 ```
 
-## Install Go
+### Install Go
 
 Agoric's Cosmos integration is built using Go and requires Go version 1.17+. In this example, we will be installing Go on the above Ubuntu 20.04 with Node.js installed:
 
@@ -77,7 +80,7 @@ source $HOME/.profile
 go version | grep 1.18
 ```
 
-## Install Agoric SDK
+### Install Agoric SDK
 
 **note**: one more release candidate is expected after `pismoA-rc3`
 
@@ -117,7 +120,7 @@ go: go version go1.18.7 linux/amd64
 
 If the software version does not match, then please check your `$PATH` to ensure the correct `agd` is running.
 
-## Configure `agd.service`
+### Configure `agd.service`
 
 To use `systemd`, we will create a service file:
 
