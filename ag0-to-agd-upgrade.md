@@ -182,6 +182,21 @@ sudo systemctl start agd
 ```
 
 
+## Proposing the upgrade
+
+The upgrade starts with an on-chain governance proposal; the following commands should do it:
+
+```sh
+height=100000 # Calculate this height for voting period + some time, with https://github.com/agoric/estimator
+chain_id=agoric-emerynet-5
+upgradeto=agorictest-upgrade-8 #change this to agoric-upgrade-8 for mainnet
+from=agoric1withAtLeast10BLD
+agd tx gov submit-proposal software-upgrade $upgradeto --upgrade-height="$height" --title="Upgrade to $upgradeto" --description="pismoA-rc4 2c812d22161cd297587979b262eab6e2cc76e23d" --from=$from --chain-id="$chain_id" -bblock --yes --node $RPC 
+
+proposal=8 #update this with the resulting propsal
+agd tx gov deposit $proposal 10000000ubld --from=$from --chain-id="$chain_id" -bblock --yes --node $RPC 
+```
+
 ## Context / Background
 
  - [Proposal: Launch Inter Protocol MVP and Hardened JavaScript VM \- Governance / Network Upgrades \- Agoric Community Forum](https://community.agoric.com/t/proposal-launch-inter-protocol-mvp-and-hardened-javascript-vm/43)
