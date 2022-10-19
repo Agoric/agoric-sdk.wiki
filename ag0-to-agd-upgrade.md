@@ -1,5 +1,7 @@
 As noted in [emerynet #announce](https://discord.com/channels/585576150827532298/1004304576251449364), it's time to qualify this release candidate, rc4. Visit [#get-roles](https://discord.com/channels/585576150827532298/966411985833050164) on https://agoric.com/discord to get the `@emerynet` role if you have not already.
 
+ - **[emerynet proposal 8](https://explorer.kjnodes.com/agoric/gov/8) is live!**
+
 
 ## Overview: build from source
 
@@ -83,8 +85,6 @@ go version | grep 1.18
 ```
 
 ### Install Agoric SDK
-
-**note**: one more release candidate is expected after `pismoA-rc3`
 
 We’ll install the Agoric SDK from source using `git clone`.
 
