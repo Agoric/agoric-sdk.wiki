@@ -1,4 +1,4 @@
-As noted in [emerynet #announce](https://discord.com/channels/585576150827532298/1004304576251449364), it's time to quality this release. Visit [#get-roles](https://discord.com/channels/585576150827532298/966411985833050164) on https://agoric.com/discord to get the `@emerynet` role if you have not already.
+As noted in [emerynet #announce](https://discord.com/channels/585576150827532298/1004304576251449364), it's time to qualify this release candidate, rc4. Visit [#get-roles](https://discord.com/channels/585576150827532298/966411985833050164) on https://agoric.com/discord to get the `@emerynet` role if you have not already.
 
 
 ## Overview: build from source
