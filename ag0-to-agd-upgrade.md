@@ -89,6 +89,7 @@ go version | grep 1.18
 We’ll install the Agoric SDK from source using `git clone`.
 
 ```sh
+cd # Writeable directory of your choice. $HOME will do.
 git clone https://github.com/Agoric/agoric-sdk -b pismoA-rc4
 cd agoric-sdk
 
