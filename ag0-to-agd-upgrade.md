@@ -1,6 +1,5 @@
 **Work in Progress**: stay tuned to [emerynet #announce](https://discord.com/channels/585576150827532298/1004304576251449364) for next steps. Visit [#get-roles](https://discord.com/channels/585576150827532298/966411985833050164) on https://agoric.com/discord to get the `@emerynet` role if you have not already.
 
-**note**: one more release candidate is expected after `pismoA-rc3`
 
 ## Overview: build from source
 
@@ -89,7 +88,7 @@ We’ll install the Agoric SDK from source using `git clone`.
 
 ```sh
 cd /usr/local/src
-git clone https://github.com/Agoric/agoric-sdk -b pismoA-rc3
+git clone https://github.com/Agoric/agoric-sdk -b pismoA-rc4
 cd agoric-sdk
 
 # Install and build Agoric Javascript packages
