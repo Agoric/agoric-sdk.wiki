@@ -111,10 +111,10 @@ The output should start with:
 ```
 name: agoriccosmos
 server_name: ag-cosmos-helper
-version: 0.32.1
-commit: ef8aa3c56
-build_tags: ledger,
-go: go version go1.18.7 linux/amd64
+version: 0.32.2
+commit: 2c812d221
+build_tags: ',ledger'
+go: go version go1.18.1 linux/amd64
 ...
 ```
 
