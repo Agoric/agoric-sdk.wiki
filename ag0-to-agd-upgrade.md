@@ -23,6 +23,8 @@ For a recording, see:
  - [ag0 to agd upgrade \- asciinema](https://asciinema.org/a/528403)  
    duration: 6min
 
+_Note: this recording pre-dates rc4; it used rc3. Also, it shows running as root, which is probably not a good idea in production._
+
 
 ### Install Node.js and yarn
 
@@ -87,7 +89,6 @@ go version | grep 1.18
 We’ll install the Agoric SDK from source using `git clone`.
 
 ```sh
-cd /usr/local/src
 git clone https://github.com/Agoric/agoric-sdk -b pismoA-rc4
 cd agoric-sdk
 
