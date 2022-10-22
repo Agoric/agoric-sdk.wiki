@@ -188,14 +188,14 @@ sudo systemctl start agd
 The upgrade starts with an on-chain governance proposal; the following commands should do it:
 
 ```sh
-height=100000 # Calculate this height for voting period + some time, with https://github.com/agoric/estimator
-chain_id=agoric-emerynet-5
+height=7172035 # Calculate this height for voting period + some time, with https://github.com/agoric/estimator
+chain_id=agoric-3
 upgradeto=agoric-upgrade-8 #change this to agoric-upgrade-8 for mainnet
 from=agoric1withAtLeast10BLD
-agd tx gov submit-proposal software-upgrade $upgradeto --upgrade-height="$height" --title="Upgrade to $upgradeto" --description="pismoA 2c812d22161cd297587979b262eab6e2cc76e23d" --from=$from --chain-id="$chain_id" -bblock --yes --node $RPC 
+agd tx gov submit-proposal software-upgrade $upgradeto --upgrade-height="$height" --title="Upgrade to $upgradeto" --description="pismoA 2c812d22161cd297587979b262eab6e2cc76e23d" --from=$from --chain-id="$chain_id" -bblock --yes --node $RPC --gas=auto --gas-adjustment=1.2
 
 proposal=8 #update this with the resulting propsal
-agd tx gov deposit $proposal 10000000ubld --from=$from --chain-id="$chain_id" -bblock --yes --node $RPC 
+agd tx gov deposit $proposal 10000000ubld --from=$from --chain-id="$chain_id" -bblock --yes --node $RPC --gas=auto --gas-adjustment=1.2
 ```
 
 ## Context / Background
