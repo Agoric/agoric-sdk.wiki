@@ -1,7 +1,8 @@
-As noted in [emerynet #announce](https://discord.com/channels/585576150827532298/1004304576251449364), it's time to qualify this release candidate, rc4. Visit [#get-roles](https://discord.com/channels/585576150827532298/966411985833050164) on https://agoric.com/discord to get the `@emerynet` role if you have not already.
 
- - **[emerynet proposal 8](https://explorer.kjnodes.com/agoric/gov/8) is live!**
+ - **[proposal 16](https://wallet.keplr.app/chains/agoric/proposals/16) is open. Please vote!**
+   - background: [Proposal: Launch Inter Protocol MVP and Hardened JavaScript VM \- Governance / Network Upgrades \- Agoric Community Forum](https://community.agoric.com/t/proposal-launch-inter-protocol-mvp-and-hardened-javascript-vm/43)
 
+**See also** https://github.com/polkachu/validator-guide/blob/main/upgrade_guides/agoric/upgrade_agoric-upgrade-8.md
 
 ## Overview: build from source
 
