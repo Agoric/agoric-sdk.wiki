@@ -1,8 +1,19 @@
 
- - **[proposal 16](https://wallet.keplr.app/chains/agoric/proposals/16) is open. Please vote!**
-   - background: [Proposal: Launch Inter Protocol MVP and Hardened JavaScript VM \- Governance / Network Upgrades \- Agoric Community Forum](https://community.agoric.com/t/proposal-launch-inter-protocol-mvp-and-hardened-javascript-vm/43)
+ - **[Proposal 16](https://wallet.keplr.app/chains/agoric/proposals/16) is open for voting, and has reached quorum. Please vote!**
+   - Background: [Proposal: Launch Inter Protocol MVP and Hardened JavaScript VM \- Governance / Network Upgrades \- Agoric Community Forum](https://community.agoric.com/t/proposal-launch-inter-protocol-mvp-and-hardened-javascript-vm/43)
 
 **See also** https://github.com/polkachu/validator-guide/blob/main/upgrade_guides/agoric/upgrade_agoric-upgrade-8.md
+
+## 🛡️ Network Upgrade Recommendations
+To prepare for this network upgrade, which is the first time that the Agoric JavaScript VM will be include on-chain, here is everything you need to know in advance:
+
+* **There is no binary release of 'agd', so validators MUST build the code from source in advance of reaching the blockheight specified in the proposal.** The compilation of the code takes longer than `ag0`, and it requires installing the `agd` binary as well as additional dependencies. Taking this step in advance will help validators start producing blocks more quickly. 
+* **Agoric recommends orchestrating the running of `agD` manually, or create a `systemd` service for `agd` as described below.** While the code was under evaluation on Emerynet, several validators experienced compatability issues with Cosmovisor, and the Agoric team recommends against relying on it for this upgrade. If you've found a comfortable workaround and would like to proceed with Cosmovisor for this upgrade, please consult [Polkachu's Unofficial Upgrade Guide for `agoric-upgrade-8`](https://github.com/polkachu/validator-guide/blob/main/upgrade_guides/agoric/upgrade_agoric-upgrade-8.md) to avoid any issues with symlink or file path names.  
+* **Before you upgrade, Agoric recommends creating a backup of your local.agoric directory.** It is always a good idea to backup important data (e.g. state) before initiating major changes in your environment.  
+
+If you have any questions, the Agoric team is available in the [#peer-support](https://discord.gg/42NxQ5Pd) channel in the Mainnet Validator category of the Agoric Discord. 
+
+
 
 ## Overview: build from source
 
