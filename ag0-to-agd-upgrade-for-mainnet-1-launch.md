@@ -2,8 +2,6 @@
  - **[Proposal 16](https://wallet.keplr.app/chains/agoric/proposals/16) is open for voting, and has reached quorum. Please vote!**
    - Background: [Proposal: Launch Inter Protocol MVP and Hardened JavaScript VM \- Governance / Network Upgrades \- Agoric Community Forum](https://community.agoric.com/t/proposal-launch-inter-protocol-mvp-and-hardened-javascript-vm/43)
 
-**See also** https://github.com/polkachu/validator-guide/blob/main/upgrade_guides/agoric/upgrade_agoric-upgrade-8.md
-
 ## 🛡️ Network Upgrade Recommendations
 To prepare for this network upgrade, which is the first time that the Agoric JavaScript VM will be include on-chain, here is everything you need to know in advance:
 
