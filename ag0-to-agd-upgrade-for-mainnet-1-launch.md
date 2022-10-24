@@ -9,7 +9,7 @@ To prepare for this network upgrade, which is the first time that the Agoric Jav
 * **Agoric recommends orchestrating the running of `agD` manually, or create a `systemd` service for `agd` as described below.** While the code was under evaluation on Emerynet, several validators experienced compatability issues with Cosmovisor, and the Agoric team recommends against relying on it for this upgrade. If you've found a comfortable workaround and would like to proceed with Cosmovisor for this upgrade, please consult [Polkachu's Unofficial Upgrade Guide for `agoric-upgrade-8`](https://github.com/polkachu/validator-guide/blob/main/upgrade_guides/agoric/upgrade_agoric-upgrade-8.md) to avoid any issues with symlink or file path names.  
 * **Before you upgrade, Agoric recommends creating a backup of your local.agoric directory.** It is always a good idea to backup important data (e.g. state) before initiating major changes in your environment.  
 
-If you have any questions, the Agoric team is available in the [#peer-support](https://discord.gg/42NxQ5Pd) channel in the Mainnet Validator category of the Agoric Discord. 
+If you have any questions, the Agoric team is available in the [#peer-support](https://discord.gg/42NxQ5Pd) channel in the Mainnet Validator category of the [Agoric Discord](https://agoric.com/discord). _(If you don't see the Mainnet category, visit [#get-roles](https://discord.com/channels/585576150827532298/966411985833050164) to get the **M**ainnet role.)_
 
 
 
