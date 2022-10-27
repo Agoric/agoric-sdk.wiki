@@ -1,5 +1,5 @@
 
- - **[Proposal 16](https://wallet.keplr.app/chains/agoric/proposals/16) is open for voting, and has reached quorum. Please vote!**
+ - **[Proposal 16](https://wallet.keplr.app/chains/agoric/proposals/16) passed with 85% participation and over 1800 votes!**
    - Background: [Proposal: Launch Inter Protocol MVP and Hardened JavaScript VM \- Governance / Network Upgrades \- Agoric Community Forum](https://community.agoric.com/t/proposal-launch-inter-protocol-mvp-and-hardened-javascript-vm/43)
 
 ## 🛡️ Network Upgrade Recommendations
