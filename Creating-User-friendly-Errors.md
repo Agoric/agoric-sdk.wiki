@@ -40,10 +40,8 @@ So a solution to purses that are overdrawn might be:
 Or, in the case of errors that are assumed to be very common, you can preemptively assert that the error condition isn't present:
 
 ```js
-assert(
-  AmountMath.isGTE(currentBalance, amount),
-  X`Withdrawal of ${amount} failed because the purse only contained ${currentBalance}`,
-);
+AmountMath.isGTE(currentBalance, amount) ||
+  assert.fail(X`Withdrawal of ${amount} failed because the purse only contained ${currentBalance}`);
 const newPurseBalance = subtract(currentBalance, amount);
 ```
 
