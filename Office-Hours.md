@@ -24,8 +24,9 @@ _For best results, put your topic in a github issue / discussion (or comment on 
     - [Agoric \- Bug Bounty Program \| HackerOne](https://hackerone.com/agoric?type=team)
   - [Running a Validator](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide)
     - [Request-1-BLD](https://github.com/Agoric/validator-profiles/wiki/Request-1-BLD)
-  - [Getting started with the Agoric SDK](https://agoric.com/documentation/)
-    - Zoe smart contracts
+  - Agoric SDK and Zoe Smart Contract Framework
+    - [Getting started with the Agoric SDK](https://docs.agoric.com/guides/getting-started/)
+    - [How To Build a Composable DeFi Contract \- YouTube](https://www.youtube.com/watch?v=e9dMkC2oFh8&t=2202s) 2hrs
     - [JavaScript Framework for Secure Distributed Computing](https://agoric.com/documentation/guides/js-programming/)
     - [agoric-sdk/discussions](https://github.com/Agoric/agoric-sdk/discussions)
 
