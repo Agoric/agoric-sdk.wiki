@@ -18,3 +18,8 @@ While JavaScript platforms (browsers, node) don't enforce OCap discipline in gen
 ## References
  - 2006-05: Miller, M.S.: [Robust Composition: Towards a Unified Approach to Access Control and Concurrency Control](http://erights.org/talks/thesis/index.html). PhD thesis, Johns Hopkins University, Baltimore, Maryland, USA
    - See also [a history of E’s ideas](http://www.erights.org/history/index.html).
+
+See also;
+ - [Capability\-based security \- Wikipedia](https://en.wikipedia.org/wiki/Capability-based_security)
+ - [Ambient authority \- Wikipedia](https://en.wikipedia.org/wiki/Ambient_authority)
+
