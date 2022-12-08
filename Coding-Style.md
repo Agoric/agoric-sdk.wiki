@@ -5,6 +5,7 @@ Our best-practices and guidelines include:
   - [[Arrow Function Style]]
   - [[No Nested Await]]
 - [[OCap Discipline]]
+- [[Limit work by message size]]
 - [[Prepare-Commit]] pattern in smart contracts
 - [[Creating User-friendly Errors]]
   - Note: pending resolution of [#5672](https://github.com/Agoric/agoric-sdk/issues/5672), within agoric-sdk, let's use the SES global rather than importing from `@agoric/assert`.  
