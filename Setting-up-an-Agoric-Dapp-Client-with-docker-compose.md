@@ -4,7 +4,7 @@
  1. Download the [latest Devnet Preview Release network docker-compose.yml](https://beta.agoric.net/docker-compose.yml)
  2. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
  3. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
- 4. [Register your client using the devnet faucet](#register-your-client-using-the-devnet-faucet)
+ 4. [Register your client using the devnet faucet](#register-your-client-using-the-devnet-faucet) **updated 2022-12-08 for agoricdev-16**
  5. [Issue an unguessable URL to the wallet](#open-the-agoric-wallet-using-an-unguessable-url): `docker-compose exec ag-solo agoric open --repl`
 
 See also: [Agoric Wallet Set-up Video Walkthrough](https://www.youtube.com/watch?v=e5LQx0EqR0o).  
