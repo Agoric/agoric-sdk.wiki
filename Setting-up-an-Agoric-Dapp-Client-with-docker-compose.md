@@ -4,7 +4,7 @@
  1. Download the [latest Devnet Preview Release network docker-compose.yml](https://beta.agoric.net/docker-compose.yml)
  2. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
  3. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
- 4. [Register your client via the Agoric discord faucet](#register-your-client-via-the-agoric-discord-faucet)
+ 4. [Register your client using the devnet faucet](#register-your-client-using-the-devnet-faucet)
  5. [Issue an unguessable URL to the wallet](#open-the-agoric-wallet-using-an-unguessable-url): `docker-compose exec ag-solo agoric open --repl`
 
 See also: [Agoric Wallet Set-up Video Walkthrough](https://www.youtube.com/watch?v=e5LQx0EqR0o).  
@@ -53,25 +53,16 @@ ag-solo_1  | 2021-03-23T19:50:25.535Z ag-solo: init: HTTP/WebSocket will listen 
 
 _Note: visiting `0.0.0.0:8000` without an access token is of little use._
 
-### Register your client via the Agoric discord faucet
+### Register your client using the devnet faucet
 
-The `ag-solo` service will prompt you every few seconds until you register:
+Use https://devnet.faucet.agoric.net/ to register your client. Be sure to choose the **client** option and **ag-solo**.
+
+The `ag-solo` service will prompt you every few seconds until you register. _Please disregard the outdated references to discord._
 
 ```
 ag-solo_1  | =============
 ag-solo_1  | agoricdev-1 chain does not yet know of address agoric1l73dgx3yhxc6...
-ag-solo_1  | 
-ag-solo_1  | Send:
-ag-solo_1  | 
-ag-solo_1  |   !faucet client agoric1l73dgx3yhxc6...
-ag-solo_1  | 
-ag-solo_1  | to #faucet channel on https://agoric.com/discord
-ag-solo_1  | =============
 ```
-
-So visit https://agoric.com/discord , go to the `#faucet` channel, and
-enter the message as instructed. After a brief pause, you should see
-in discord that your request was approved.
 
 _Note: Each address can be registered this way only once. If you make
 another request with the same address, it will be declined._
@@ -79,7 +70,7 @@ another request with the same address, it will be declined._
 Your `ag-solo` log should show:
 
 ```
-ag-solo_1  | 2021-03-23T19:51:09.339Z start: swingset running
+ag-solo_1  | 2022-12-08T20:31:05.892Z chain-cosmos-sdk: gas estimate: ....
 ```
 
 At this point, you can stop the `docker-compose logs` process
