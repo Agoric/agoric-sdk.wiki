@@ -3,23 +3,24 @@ Our best-practices and guidelines include:
 - [Hardened JS](https://github.com/Agoric/documentation/blob/js-hardened-intro/main/platform/hardened-js.md) 
   - Jessie
   - [[Arrow Function Style]]
+  - [[OCap Discipline]]
   - [[No Nested Await]]
-- [[OCap Discipline]]
-- [[Limit work by message size]]
-- [[Prepare-Commit]] pattern in smart contracts
-- [[Creating User-friendly Errors]]
+- [[Control Flow|Errors and Control Flow]]
+- [[Errors|Creating User friendly Errors]]
   - Note: pending resolution of [#5672](https://github.com/Agoric/agoric-sdk/issues/5672), within agoric-sdk, let's use the SES global rather than importing from `@agoric/assert`.  
-    That is: use `const { details: X, quote: q} from assert;`.
-- [[Errors and Control Flow]]
-- [[unit testing|agoric sdk unit testing]]: `yarn test`
-- whitespace etc.: `yarn lint` with [our flavor](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) of [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
+    That is: use `const { details: X, quote: q, Fail } from assert;`.
+- [[Interfaces, Shapes, and Guards|Interfaces]]
+- [[Limit work by message size]]
+- Linting: `yarn lint` with [our flavor](https://github.com/Agoric/agoric-sdk/tree/master/packages/eslint-config) of [Airbnb JavaScript Style](https://github.com/airbnb/javascript)
   - [[Set up Agoric lint rules for new projects|Lint]]
   - [[adding globals|Add global variables to ESLint and JSDoc annotations validated by Typescript]]
+- [[Prepare-Commit]] pattern in smart contracts
 - [[Types documentation]]
 - Change Logs and Release Notes  
   Each package may use one of two styles:
    - `CHANGELOG.md` is auto-generated from [[Conventional commits]]
    - `NEWS.md` is manual
+- [[Unit Testing|agoric sdk unit testing]]: `yarn test`
 - Version control with git
   - commit messages: [[Conventional Commits]]
   - [[Tidy Commit History]]
