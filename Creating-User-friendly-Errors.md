@@ -41,7 +41,7 @@ Or, in the case of errors that are assumed to be very common, you can preemptive
 
 ```js
 AmountMath.isGTE(currentBalance, amount) ||
-  assert.fail(X`Withdrawal of ${amount} failed because the purse only contained ${currentBalance}`);
+  Fail`Withdrawal of ${amount} failed because the purse only contained ${currentBalance}`;
 const newPurseBalance = subtract(currentBalance, amount);
 ```
 
