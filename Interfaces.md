@@ -14,6 +14,15 @@ const <Noun>I = M.interface('Noun', {
   …
 });
 const <Noun>Shape = M.<array|bag|map|record|remotable|…>(…);
+
+// for multi-facet interfaces
+const <ComplexNoun>I = {
+  facet1: M.interface('Facet1', {
+    <methodName1>: M.call().returns(M.remotable('returnThing')),
+    <methodName2>: M.call(M.string()).returns(),
+  }),
+  facet2: M.interface('Facet2', { <methodName>: M.call(M.string()).returns() }),
+};
 ```
 
 Interfaces should be suffixed with "I", short for "Interface".
