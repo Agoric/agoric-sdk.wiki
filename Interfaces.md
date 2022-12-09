@@ -1,3 +1,5 @@
+_context: [[Coding Style]]_
+
 # Interfaces, Shapes, and Guards
 
 We have a "patterns" system for defining and validating values, located [in the store package](https://github.com/Agoric/agoric-sdk/tree/master/packages/store/src/patterns) as of December 2022.
