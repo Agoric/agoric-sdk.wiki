@@ -30,3 +30,15 @@ We prefer this over `<Noun>Guard`, `<Noun>Interface`, or `<Noun>InterfaceGuard`.
 "Guard" by itself is less specific, as we also have method guards and await guards, although we rarely if even need to name these.
 
 `<Noun>Shape` should only be used for patterns, not guards.
+
+## Resolving parameters
+
+If parameters to a function might be passed as promises, but the function will need the resolution of the promise in order to proceed, the work can be made the responsibility of the guards and the function can be expressed without an `await` on the parameter or an `E.when()` surrounding the code.
+
+```
+   <methodName>: M.callWhen(M.await(<paramType>)).returns(),
+```
+
+Two things to notice about this:
+ * this can change the order of processing incoming messages. The `deposit` method on purses requires the caller to supply a resolved payment, and doesn't use `callWhen()` so that incoming `deposit()` calls will be totally ordered.
+ * typeGuards are often remote from the code, which means the fact that there's a `callWhen` may not be obvious when reading the code. 
