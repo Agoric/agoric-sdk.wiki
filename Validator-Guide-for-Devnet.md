@@ -13,11 +13,12 @@ You can browse the current Devnet at an Agoric block explorer:
 _Participants in the [incentivized testnet](https://validate.agoric.com) should see the [[Validator Guide for Incentivized Testnet]]._
 
 
-From `devnet.agoric.net`, you can find the current [`chain.json`](https://devnet.agoric.net/network-config).
+From [devnet.agoric.net](https://devnet.agoric.net/), you can find the current [`chain.json`](https://devnet.agoric.net/network-config).
 
 | launch | `agd` version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
 | --- | --- | --- | --- | --- |
-| **>>CURRENT<<** | `v0.32.0` | [`v0.32.0`](/Agoric/agoric-sdk/tree/v0.32.0) | fa272e | agoricdev-15 |
+| **>>CURRENT<<** | ?? | ?? | 162fdf2 | agoricdev-16 |
+| ??? | `v0.32.0` | [`v0.32.0`](/Agoric/agoric-sdk/tree/v0.32.0) | fa272e | agoricdev-16 |
 | 2022-10-05 | `v0.32.0` | [`v0.32.0`](/Agoric/agoric-sdk/tree/v0.32.0) | fa272e | agoricdev-15 |
 | 2022-09-20 | `v0.31.0` | [`agoricdev-14`](/Agoric/agoric-sdk/tree/release-pismo) | bc883b | agoricdev-14 |
 | 2022-05-27 | `v0.30.0` | [`agoricdev-13`](/Agoric/agoric-sdk/tree/agoricdev-13) | fca3db8 | agoricdev-13 |
