@@ -34,14 +34,6 @@ Note: If you require Ledger (hardware wallet) support with `ag0`, use `--coin-ty
 
 See https://emerynet.agoric.net/
 
-## Incentivized Testnet 2021
-
-_Applications closed 2021-03-18_
-
-For reference:
-
- - [[Validator Guide for Incentivized Testnet]]
-
 ## FAQs
 
 ### What does Power Change: 49 -> 0 mean?
