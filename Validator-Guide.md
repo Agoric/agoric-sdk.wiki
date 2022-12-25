@@ -97,17 +97,8 @@ You should try the following:
 agd keys add <your-new-key-name> --recover
 ```
 
-If `agd keys list` doesn't show your correct address, and you have been a validator since before `testnet-3`, go on to the next step.
+Use `agd keys list` to confirm.
 
-Otherwise, you're done!
-
-#### Generated before `testnet-3`
-
-Only use this method if you are certain you need to recover a key you generated before `testnet-3`.
-
-```sh
-agd keys add <your-new-key-name> --recover --coin-type=118
-```
 
 #### Private key only; no mnemonic recovery phrase
 
