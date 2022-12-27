@@ -160,5 +160,5 @@ For other nifty AVA features, check out the [AVA home page](https://github.com/a
 
 ## Patterns
 
-In general we need to remove unsolicited `console.log`s from our codebase (I'm the most guilty party, having added a boatload in SwingSet). These are impossible to read when multiple tests are being run in parallel.
+In general we need to [remove unsolicited `console.log`s from our codebase](https://github.com/Agoric/agoric-sdk/issues/5222) (I'm the most guilty party, having added a boatload in SwingSet). These are impossible to read when multiple tests are being run in parallel.
 
