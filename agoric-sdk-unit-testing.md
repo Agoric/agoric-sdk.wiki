@@ -1,5 +1,5 @@
 
-We've migrated to AVA (from tap/tape) for tests.
+We've migrated to [AVA](https://github.com/avajs/ava) (from tap/tape) for tests.
 
 ## Selecting Tests
 
@@ -7,7 +7,7 @@ Running `yarn test` from the top of the `agoric-sdk` tree will run all tests in 
 
 Running `yarn test` from the top of a package will run all tests of that package, in parallel.
 
-`yarn test` really just runs [ava](https://github.com/avajs/ava), and any additional command-line arguments are passed through. So `yarn test --help` will tell you what options you can add.
+`yarn test` really just runs `ava`, and any additional command-line arguments are passed through. So `yarn test --help` will tell you what options you can add.
 
 Run `yarn test test/test-foo.js` to run only the tests within a single file. This accepts multiple filenames and globs (`yarn test test/subdir/test-*.js`) too.
 
