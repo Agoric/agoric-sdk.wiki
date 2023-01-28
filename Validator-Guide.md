@@ -9,6 +9,10 @@ Everyone is more than welcome to run a node on devnet. See:
 
 see [[Runbooks]] on Recommended Hardware Baseline, Security Coordination, etc.
 
+## Mainnet 1
+
+see [Syncing Up on Mainnet](https://docs.agoric.com/guides/getting-started/syncing-up.html)
+
 ## Mainnet Phase 0
 
 **Mainnet validators should have experience operating proof-of-stake nodes sufficient to safeguard security of significant assets.** You are welcome to set up a node to follow the Agoric mainnet, but note that until BLD holders stake 10s of thousands of BLD with your validator, it will not participate in voting nor receive a share of rewards.
