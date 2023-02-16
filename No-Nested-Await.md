@@ -51,3 +51,7 @@ The recommended approach rewrites this to avoid the `await`, and instead uses th
 We sometimes refer to this rule as "only use top-level `await`". Keep in mind that we mean "top of each function", rather than "top level of the file" (i.e. outside of any function body, which is a relatively recent addition to JS, and only works in a module context).
 
 See ["Atomic" vs "Transactional" terminology note](https://github.com/Agoric/agoric-sdk/wiki/%22Atomic%22-vs-%22Transactional%22-terminology-note)
+
+## Audit, refinement
+
+See [#6219](https://github.com/Agoric/agoric-sdk/pull/6219)
