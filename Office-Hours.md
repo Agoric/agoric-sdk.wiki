@@ -23,7 +23,7 @@ _For best results, put your topic in a github issue / discussion (or comment on 
     - [bounty issues](https://github.com/Agoric/agoric-sdk/labels/bounty) / [agoric bounties at Gitcoin](https://gitcoin.co/agoric/bounties)
     - [Agoric \- Bug Bounty Program \| HackerOne](https://hackerone.com/agoric?type=team)
   - [Running a Validator](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide)
-    - [Request-1-BLD](https://github.com/Agoric/validator-profiles/wiki/Request-1-BLD)
+    - [Syncing Up on Mainnet](https://docs.agoric.com/guides/getting-started/syncing-up.html)
   - Agoric SDK and Zoe Smart Contract Framework
     - [Getting started with the Agoric SDK](https://docs.agoric.com/guides/getting-started/)
     - [How To Build a Composable DeFi Contract \- YouTube](https://www.youtube.com/watch?v=e9dMkC2oFh8&t=2202s) 2hrs
