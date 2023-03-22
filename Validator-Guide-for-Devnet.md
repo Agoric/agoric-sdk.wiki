@@ -175,7 +175,7 @@ Once you have an initialized validator, do:
 # Download the genesis file
 curl https://devnet.rpc.agoric.net/genesis | jq .result.genesis > $HOME/.agoric/config/genesis.json 
 # Reset the state of your validator.
-agd unsafe-reset-all
+agd tendermint unsafe-reset-all
 ```
 
 ### Adjust configuration
