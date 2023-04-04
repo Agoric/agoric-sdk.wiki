@@ -12,3 +12,28 @@ then use the promise returned by `E.when`,
 ```js
 E.when(p, onfulfilled).catch(onrejected)
 ````
+
+Note that `E.when(p, onfulfilled).catch(onrejected)` still loses tracking info compared to
+```js
+E.when(
+  E.when(p, onfulfilled), 
+  undefined, 
+  onrejected
+)
+````
+
+Bear in mind that handler of the primary promise may reject as well. These will catch rejections in onFulfilled:
+```js
+p.then(onFulfilled).catch(onRejected);
+E.when(
+  E.when(p, onfulfilled), 
+  undefined, 
+  onrejected
+);
+```
+
+…and these won't:
+```
+p.then(onFulfilled, onRejected);
+E.when(p, onFulfilled, onRejected);
+```
