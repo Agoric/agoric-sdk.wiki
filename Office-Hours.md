@@ -13,6 +13,9 @@ Passcode: `47695358`
 
 with notes in
  - [#dev channel](https://discord.com/channels/585576150827532298/755164472397660313/910194888069484604) in [Agoric discord](https://agoric.com/discord) and
+ - [office hours discussions](https://github.com/Agoric/agoric-sdk/discussions/categories/office-hours)
+
+formerly:
  - [#576](https://github.com/Agoric/documentation/issues/576) in [Agoric documentation issues](https://github.com/Agoric/documentation/issues)
 
 ### Topics: Mostly Dev
