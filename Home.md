@@ -9,6 +9,7 @@ How to Deploy a new dApp:
 How to set up testing in our repos:
  * [[agoric sdk unit testing]]
  * [[Cross repo integration tests]]
+ * [[Static types testing]]
 
 These documents discuss [Agoric's](https://agoric.com) smart contract integration for the [Cosmos blockchain](https://cosmos.network).
 
