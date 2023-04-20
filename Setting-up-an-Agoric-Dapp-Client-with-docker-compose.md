@@ -1,10 +1,10 @@
 ## Quick Start (Overview)
 
  0. [Install Docker Compose](#install-docker-compose) (if you haven't already)
- 1. Download the [latest Devnet Preview Release network docker-compose.yml](https://beta.agoric.net/docker-compose.yml)
+ 1. Download the [latest Devnet Preview Release network docker-compose.yml](https://devnet.agoric.net/docker-compose.yml)
  2. [Start the `ag-solo` service](#start-background-ag-solo): `docker-compose up -d`
  3. [Watch the logs for registration details](#watch-the-logs): `docker-compose logs -f --tail=50`
- 4. [Register your client using the devnet faucet](#register-your-client-using-the-devnet-faucet) **updated 2022-12-08 for agoricdev-16**
+ 4. [Register your client using the devnet faucet](#register-your-client-using-the-devnet-faucet) **updated 2023-04-20 for agoricdev-17**
  5. [Issue an unguessable URL to the wallet](#open-the-agoric-wallet-using-an-unguessable-url): `docker-compose exec ag-solo agoric open --repl`
 
 See also: [Agoric Wallet Set-up Video Walkthrough](https://www.youtube.com/watch?v=e5LQx0EqR0o).  
@@ -55,9 +55,11 @@ _Note: visiting `0.0.0.0:8000` without an access token is of little use._
 
 ### Register your client using the devnet faucet
 
-Use https://devnet.faucet.agoric.net/ to register your client. Be sure to choose the **client** option and **ag-solo**.
+Use https://devnet.faucet.agoric.net/ to register your client. Be sure to choose the **IST** option and **ag-solo**.
 
-The `ag-solo` service will prompt you every few seconds until you register. _Please disregard the outdated references to discord._
+![image](https://user-images.githubusercontent.com/150986/233409533-666b3fe7-47b7-4891-90bb-40dfd6dda5e9.png)
+
+The `ag-solo` service will prompt you every few seconds until you register.
 
 ```
 ag-solo_1  | =============
