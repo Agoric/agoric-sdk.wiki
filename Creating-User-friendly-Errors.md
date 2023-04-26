@@ -29,7 +29,7 @@ So a solution to purses that are overdrawn might be:
     try {
       newPurseBalance = subtract(currentBalance, amount);
     } catch (err) {
-      const withdrawalError = Error(
+      const withdrawalError = assert.error(
         X`Withdrawal of ${amount} failed because the purse only contained ${currentBalance}`,
       );
       assert.note(withdrawalError, X`Caused by: ${err}`);
