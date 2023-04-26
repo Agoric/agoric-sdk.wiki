@@ -37,7 +37,7 @@ So a solution to purses that are overdrawn might be:
     }
 ```
 
-Or, in the case of errors that are assumed to be very common, you can preemptively assert that the error condition isn't present:
+Or you can preemptively assert that the error condition isn't present:
 
 ```js
 AmountMath.isGTE(currentBalance, amount) ||
@@ -45,4 +45,21 @@ AmountMath.isGTE(currentBalance, amount) ||
 const newPurseBalance = subtract(currentBalance, amount);
 ```
 
-`assert` is a library written by Agoric that serves two purposes: `assert` makes it possible to follow error stacks over asynchronous boundaries, and `assert` protects against the unintentional exposure of object capabilities and other secrets to the caller. For more information on assert, see the [error documentation in Endo](https://github.com/endojs/endo/tree/master/packages/ses/src/error).
+These two techniques have complementary pros and cons
+   * The `assert.note` technique has the pro of avoiding redundant tests. It only does extra work once an error has already been detected. But it has the con of possible mis-reporting. The catch clause assumes it understands why the low level error happened, when reporting this assumed cause in terms of a higher level explanation.
+   * The preemptive assertion technique has the con of doing a prior check that is redundant (in the typical success case) with a check in the operation it precedes. It has the pro that the higher level explanation is gated by a narrower accurate check, leaving the low level check as the explanation only for the error cases that the narrow check did not catch.
+
+We can often get the best of both worlds (both pros, neither con) by combining the techniques:
+
+```js
+    let newPurseBalance;
+    try {
+      newPurseBalance = subtract(currentBalance, amount);
+    } catch (err) {
+      AmountMath.isGTE(currentBalance, amount) ||
+        Fail`Withdrawal of ${amount} failed because the purse only contained ${currentBalance}`;
+      throw err;
+    }
+```
+
+For more information on `assert`, see the [error documentation in Endo](https://github.com/endojs/endo/tree/master/packages/ses/src/error).
