@@ -23,7 +23,7 @@ formerly:
 _For best results, put your topic in a github issue / discussion (or comment on one) and/or discord thread a day or so in advance._
 
   - bounties:
-    - [bounty issues](https://github.com/Agoric/agoric-sdk/labels/bounty) / [agoric bounties at Gitcoin](https://gitcoin.co/agoric/bounties)
+    - [bounty issues](https://github.com/Agoric/agoric-sdk/labels/bounty) / [agoric bounties at Gitcoin](https://bounties.gitcoin.co/agoric/bounties)
     - [Agoric \- Bug Bounty Program \| HackerOne](https://hackerone.com/agoric?type=team)
   - [Running a Validator](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide)
     - [Syncing Up on Mainnet](https://docs.agoric.com/guides/getting-started/syncing-up.html)
