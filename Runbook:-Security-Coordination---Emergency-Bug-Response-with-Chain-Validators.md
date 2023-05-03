@@ -1,41 +1,36 @@
-In the event of the active exploitation of a security vulnerability, or the discovery of a critical or emergency bug in the Agoric stack, it is highly likely that Agoric chain validators and code maintainers will need to coordinate in order to protect or restore network stability.  As security emergencies require discrete communication and quick action to defend against attacks, proactively planning for a security coordination group and developing incident response procedures for emergency situations is important for stakeholders across the Agoric ecosystem. 
+# Security Coordination: Incident Response for the Agoric Network
 
-_All participants in the security coordination group should refrain from using confidential information about security vulnerabilities for individual gain, and should report any security issues using the vulnerability coordination process outlined in the “Reporting a Security Bug” runbook._
+In the course of operating a node on any network, security incidents or adverse conditions will arise. During these times, whether the issue is a platform bug or a vulnerable dependency that requires emergency patching through an off-chain coordination process, it is important to have a rapid response plan in place to facilitate coordination between node operators and core protocol developers. 
 
+In the event of a security emergency, Agoric OpCo is committed to providing all node operators with equitable access to information, and a security notification distribution email list will be the primary contact tool to inform validators of recommended coordination activities to mitigate or remediate security risk to the network. 
 
-* Agoric code maintainers will create a Keybase team named Ag0 SERT for the purpose of security coordination for Mainnet 0 and select representatives to communicate information about security emergencies to participants. 
+## Security Disclosure Group
+There are several tools and resources to support community-lead off-chain network coordination. To be notified of emergency security coordination, we recommend that all validators: 
 
-* Validators can signal that they would like to participate in emergency security coordination by creating a governance proposal for self-nomination.  
-	* The proposal should include a Keybase username, and should be signed with a validator key. This will provide transparency about participation and an audit trail for the wider community as the proposals will be visible in a block explorer.
-	* It is not necessary for the proposal to pass, or for supporting votes to be cast for a validator to join the group.  
-	* It may take up to 48 hours for participants to access the Ag0 SERT Keybase team. 
+* Subscribe to the [network coordination distribution list](https://forms.gle/c36QBCVaHbQDcqP9A) to receive security advisories and network upgrade notifications.
+* Set a security contact email address in your validator profile.
+* Join the active set of #mainnet-validator channels (using #get-roles) in the Agoric Discord to facilitate coordination during upgrades.  
+* Learn about [coordinated vulnerability disclosure](https://agoric.com/content/the-agoric-coordinated-vulnerability-disclosure-policy/) in the Agoric Ecosystem, and review the Agoric network [validator runbooks](https://github.com/Agoric/agoric-sdk/wiki/Runbooks).
 
+All participants in the security coordination group should refrain from sharing confidential information about security vulnerabilities with others outside of a network response disclosure group. Additionally, participants should avoid using confidential information about security vulnerabilities for individual gain. 
 
-If the Agoric code maintainers have knowledge of a software vulnerability or incident of active vulnerability exploitation:
-* Code maintainers will triage and reproduce the issue to validate impact and severity. 
-* Code maintainers may consider developing detection tools to investigate active exploitation of security vulnerabilities.
-* When an issue is validated, information about it will be shared directly with the security coordination group in Keybase.
+## Security Coordination Process
+To support the operation of a robust, secure, decentralized network, the Agoric OpCo security team runs an on-call rotation, monitors network health, coordinates with external parties (e.g. Cosmos developers), and maintains emergency patch distribution processes.
 
+If the Agoric core developers have knowledge of a software vulnerability or incident of active exploitation on the network:
 
-If the chain validators have knowledge of a software vulnerability or active vulnerability exploitation: 
-* Chain validators may consider creating a working group of trusted partners to validate or confirm the issue by reproducing it. 
-* Chain validators may consider developing detection tools to investigate active exploitation of a bug on the network. 
-* Chain validators should report the issue to Agoric code maintainers by engaging with the vulnerability disclosure process outlined in the “[Reporting a Security Bug](https://github.com/Agoric/agoric-sdk/wiki/Runbook:-Reporting-a-Security-Bug)” runbook. 
+* Core developers will triage and reproduce the issue to validate impact and severity, and evaluate how to best mitigate or remediate the root cause of the issue. 
+* Core developers may consider developing detection tools to investigate active exploitation of security vulnerabilities.
+* Core developers will release a security advisory for a High or Critical severity issue to notify impacted parties to prepare for an emergency patch. 
+* If a software upgrade is necessary,  core developers will work quickly to create, validate, and distribute an emergency patch with an install guide to validators.
+* If a temporary chain halt or node configuration changes are required, core developers may make recommendations to validators, but validators will decide and coordinate any activity required to protect the chain. 
 
+Once a patch is released or consensus on emergency response actions is reached:  
+ 
+* Validators are responsible for deciding to test and apply security patches to their nodes. 
+* Validators will lead any required coordination of on-chain governance, network upgrades, chain halts, hard forks, or timing for upgrades as necessary to resolve the security emergency.
+* For incidents involving the Agoric stack, core developers will collaborate with chain validators to gather facts, confirm a timeline of events, and publish a public retrospective about the security emergency within one month of the security patch release. Once the discussion period has closed, this retrospective may be shared as a signaling proposal as a way to document off-chain coordination on the Agoric chain.
 
-Once a security issue or incident has been validated, chain validators and Agoric code maintainers will begin discussing technical remediation approaches to resolve the issue.   
-
-
-* When a solution to an issue or incident is identified, patch development or remediation steps will begin.
-* If a software update is required, Agoric code maintainers will work with validators to create and distribute an emergency patch. 
-* If node configuration changes or emergency actions are required, chain validators will create and share information and coordinate any activity required to protect the chain. 
-* If an issue is Critical or High Severity, Agoric code maintainers will release a security advisory to notify impacted parties to prepare for an emergency patch.
-
-
-Once a patch is released or emergency actions are taken: 
-* Chain validators are responsible for deciding to test and apply security patches to their nodes. 
-* Chain validators will lead any required coordination of on-chain governance, network upgrades, chain halts, hard forks, timing for upgrades (e.g. choice of block height) necessary to resolve the security emergency.
-* Agoric code maintainers will collaborate with chain validators to gather facts, confirm a timeline of events, and publish information including a retrospective timeline about the security emergency within a week of the security patch release.
-
+While core developers are troubleshooting an issue or working directly with validators during upgrades, they will not be able to respond to direct messages and will aim to share information in the channels dedicated to validator collaboration.  If validators have questions about incident response or emergency coordination, please reach out to the Agoric Security team at security@agoric.com. 
 
 Discussion of this topic, including recommendations and edits, is located in [Issue #4012](https://github.com/Agoric/agoric-sdk/issues/4012).
