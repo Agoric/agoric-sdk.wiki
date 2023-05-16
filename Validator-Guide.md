@@ -1,3 +1,5 @@
+_**Note:** See also the [Agoric community forum](https://community.agoric.com/), especially the [Validators category](https://community.agoric.com/c/validators/9) and the [Network Upgrades category](https://community.agoric.com/c/governance/network-upgrades/15)._
+
 ## Devnet
 
 Everyone is more than welcome to run a node on devnet. See:
