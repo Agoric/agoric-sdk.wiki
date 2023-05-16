@@ -1,3 +1,5 @@
+_**Note:** See also the [Agoric community forum](https://community.agoric.com/), especially the [Validators category](https://community.agoric.com/c/validators/9) and the [Network Upgrades category](https://community.agoric.com/c/governance/network-upgrades/15)._
+
 _The Agoric Devnet should not be used for production store of value. Mainnet is covered in other [[Validator Guide]] sections._
 
 ## Join Discord Chat for Technical Discussion
