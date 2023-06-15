@@ -6,6 +6,8 @@ We have a "patterns" system for defining and validating values, located [in the 
 
 Interfaces are implemented by classes or instances. InterfaceGuards consist of named MethodGuards. Aside from the special `M.await(pattern)` await guard, methodGuards use patterns to check their arguments and results. Values are tested against patterns/shapes, and either pass or fail.
 
+InterfaceGuards are used in [Exo objects and classes](https://github.com/endojs/endo/blob/master/packages/exo/docs/exo-taxonomy.md).
+
 ## Naming conventions
 
 ```js
