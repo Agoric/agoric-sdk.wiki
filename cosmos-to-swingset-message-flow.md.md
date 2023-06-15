@@ -22,4 +22,4 @@
   * then it copies any outgoing messages into `mailboxStorage`, which routes back into Go
     * that lands in [x/swingset/storage.go `storageHandler.Receive` line 58](https://github.com/Agoric/agoric-sdk/blob/cosmic-swingset-v0.11.4/packages/cosmic-swingset/x/swingset/storage.go#L58)
     * that goes to the Keeper in [x/swingset/internal/keeper.go](https://github.com/Agoric/agoric-sdk/blob/cosmic-swingset-v0.11.4/packages/cosmic-swingset/x/swingset/internal/keeper.go)
-    * that adds it to the Cosmos-SDK application state, where it gets hashed into the next block, and can be queried by clients like `ag-cosmos-helper`
+    * that adds it to the Cosmos-SDK application state, where it gets hashed into the next block, and can be queried by clients like `agd`
