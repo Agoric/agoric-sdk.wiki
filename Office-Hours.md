@@ -29,8 +29,8 @@ _For best results, put your topic in a github issue / discussion (or comment on 
     - [Syncing Up on Mainnet](https://docs.agoric.com/guides/getting-started/syncing-up.html)
   - Agoric SDK and Zoe Smart Contract Framework
     - [Getting started with the Agoric SDK](https://docs.agoric.com/guides/getting-started/)
+    - [JavaScript Framework for Secure Distributed Computing](https://agoric.com/documentation/guides/js-programming/) - short series of 10-20 minute videos summarizing the Agoric Architecture
     - [How To Build a Composable DeFi Contract \- YouTube](https://www.youtube.com/watch?v=e9dMkC2oFh8&t=2202s) 2hrs
-    - [JavaScript Framework for Secure Distributed Computing](https://agoric.com/documentation/guides/js-programming/)
-    - [agoric-sdk/discussions](https://github.com/Agoric/agoric-sdk/discussions)
+  - [agoric-sdk/discussions](https://github.com/Agoric/agoric-sdk/discussions)
 
 Other topics are welcome, though when it comes to tokens and such: we can help you find published materials, but we are not in a position to make forward-looking statements.
