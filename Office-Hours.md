@@ -28,8 +28,8 @@ _For best results, put your topic in a github issue / discussion (or comment on 
   - [Running a Validator](https://github.com/Agoric/agoric-sdk/wiki/Validator-Guide)
     - [Syncing Up on Mainnet](https://docs.agoric.com/guides/getting-started/syncing-up.html)
   - Agoric SDK and Zoe Smart Contract Framework
-    - [Getting started with the Agoric SDK](https://docs.agoric.com/guides/getting-started/)
     - [JavaScript Framework for Secure Distributed Computing](https://agoric.com/documentation/guides/js-programming/) - short series of 10-20 minute videos summarizing the Agoric Architecture
+    - [Getting started with the Agoric SDK](https://docs.agoric.com/guides/getting-started/)
     - [How To Build a Composable DeFi Contract](https://www.youtube.com/watch?v=e9dMkC2oFh8&t=2202s) 2hrs of live-coding by Kate Sills
   - [agoric-sdk/discussions](https://github.com/Agoric/agoric-sdk/discussions)
 
