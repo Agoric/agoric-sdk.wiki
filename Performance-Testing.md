@@ -6,4 +6,4 @@ Benchmarks are stored in files named `bench-*.js`, just like tests are in `test-
 
 The first benchmarks written are in `packages/vats/`.
 
-A CI job will run the benchmarks periodically (nightly, and after each push to trunk), and upload the results to a DataDog dashboard at $URL.
+A CI job will run the benchmarks periodically (nightly, and after each push to trunk), and upload the results to a DataDog dashboard at https://us3.datadoghq.com/dashboard/unf-58s-4ue/benchmarking-dashboard?from_ts=1687193947992&to_ts=1687798747992&live=true .
