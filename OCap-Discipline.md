@@ -1,4 +1,9 @@
-A "main" that should execute in a scope with lots of authority is indicated by `#!/usr/bin/env node` at the top (and +x file permissions). A test script is named `test-*.js`. No modules should export powerful objects (for example, objects that close over `fs` or `process.env`). Note that tests don't export anything. ([#2160](https://github.com/Agoric/agoric-sdk/issues/2160))
+In brief:
+
+ - modules should **not** export powerful objects (for example, objects that close over `fs` or `process.env`) ([#2160](https://github.com/Agoric/agoric-sdk/issues/2160))
+ - program scripts are indicated with `#!/usr/bin/env node` at the top (and +x file permissions). They are free to import all the authority they need and then delegate it.
+
+ - [test scripts](agoric-sdk-unit-testing) are named `test-*.js`.  Note that tests don't export anything.
 
 ## Background
 
