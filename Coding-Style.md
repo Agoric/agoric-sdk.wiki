@@ -39,8 +39,10 @@ We also have several codes for kinds of comments,
 - `TODO` notes something to come back and do. It's best to file an issue and link it so we can track it getting done.
 - `FIXME` notes something that is broken that needs fixing.
 - `XXX` acknowledges some tech debt. It's not _broken_ and doesn't need to be tracked as something to change, but it should not be emulated.
+- `UNTIL` specifies a blocking issue.
 - `HACK` acknowledges it's not pretty but doesn't recommend changing it.
 
+Using issue links helps us to keep the comments in sync with issue tracking. Whereas a link in TODO or FIXME is for making a change at the comment site, UNTIL means indicates what issue is blocking an improvement.
 
 ## vs-code eslint plugin flakiness
 
