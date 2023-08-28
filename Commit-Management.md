@@ -11,12 +11,24 @@ Once the PR is ready to land, you can apply an `automerge:*` label to instruct M
 The following merge modes are available:
 - `automerge:squash` - Merge the target branch into the PR branch (if not up to date), then squashes all commits of the PR into a single commit applied directly to the target branch.
 - `automerge:rebase` - Rebase all commits (with autosquash for commits with `fixup!`-style messages) onto the target branch, then create a merge commit of this rebased branch onto the target branch.
-- `automerge:merge` - Merge the target branch into the PR branch (if not up to date), then create a merge commit of the updated PR branch into the target branch
+- `automerge:no-update` - Merge the PR branch as-is with a merge commit into the target branch. Requires the PR branch to be up-to-date with the target branch. This is an expert option which will fail if there are any other PRs preceding it in the merge train.
 
 The recommended mode depends on the use case and individual constraints:
-- `merge` if you must keep the original commits intact, such as carrying signed commits or merging a branch containing tags (like a release branch)
+- `no-update` if you must keep the original commits intact, such as carrying signed commits or merging a branch containing tags (like a release branch)
 - `squash` if the PR started as a single commit, or is meant to be a single, small, atomic change
 - `rebase` for all other cases (considered the default)
+
+## Linear history
+
+We attempt to keep a non overlapping "merge linear" history, and checks will enforce this. Unlike Github's strict linear history which does not allow merge commits at all, we allow a single merge commit for landing a rebased PR. That allows keeping small individual commits grouped in a larger atomic change to the target branch, while avoiding unrelated overlapping changes.
+
+If for some reason you need to allow a merge commit inside your PR, you can apply the `bypass:linear-history` label to you PR. This label only has an effect on PRs merged manually or through `automerge:no-update`.
+
+Note: this label will also bypass the check for the absence of any `fixup!` or `squash!` commits that would otherwise be prohibited in `no-update` PRs.
+
+## Bypass Mergify
+
+If for some reason the PR cannot be merged through Mergify, for example it contains some mergify config changes, the label `bypass:automerge` can be applied to the PR. It will satisfy the required check for an automerge strategy to be chosen, and allow the PR to be merged using the GitHub "Merge" UI button.
 
 # CI and Mergify process
 
