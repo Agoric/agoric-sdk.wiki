@@ -45,3 +45,11 @@ If you'd like, you can see the current merge queue at https://dashboard.mergify.
 ## Protobuf / Breakage
 
 One of our CI tests verifies that there have been no breaking changes in the Protobuf `.proto` files.  If you have made a breaking change but still want the PR to be merged, add a `proto:expect-breakage` label to it, in addition to the above `automerge:*` label.  Then Mergify will only land the PR if there was a breaking proto change.  If there really wasn't a breaking change, remove the `proto:expect-breakage` label; you don't need it.
+
+## Filter email notifications
+
+Our CI jobs are configured to be cancelled if still in progress and a new run is triggered (e.g. by a new push). Unfortunately, GitHub sends an email every time Actions jobs are cancelled. To avoid cluttering your inbox you can create a GMail filter:
+```
+subject:("Run Cancelled") list:(github.com) cc:(ci_activity@noreply.github.com)
+```
+With action "Skip inbox, Mark as read"
