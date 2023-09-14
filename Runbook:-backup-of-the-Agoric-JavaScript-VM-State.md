@@ -8,7 +8,13 @@ The following sections provide details on the swing-store and 2 different approa
 
 # Raw copy of the swing-store
 
-The swing-store is an SQLite3 DB stored under `$AG_CHAIN_COSMOS_HOME/data/agoric`, where `$AG_CHAIN_COSMOS_HOME` defaults to `$HOME/.agoric`. It can simply be backed up and restored using a copy of the `swingstore.*` files. The stored commit height can be verified using any SQLite3 tool reading the entry with `key=host.height` in the `kvStore` table, or
+The swing-store is an SQLite3 DB stored under `$AG_CHAIN_COSMOS_HOME/data/agoric`, where `$AG_CHAIN_COSMOS_HOME` defaults to `$HOME/.agoric`. It can simply be backed up and restored using a copy of the `swingstore.*` files.
+
+```sh
+cp -a /path/to/.agoric/data/agoric/swingstore.* /path/to/empty/backup/dir/
+```
+
+The stored commit height can be verified using any SQLite3 tool reading the entry with `key=host.height` in the `kvStore` table, or
 ```sh
 node /path/to/agoric-sdk/packages/SwingSet/misc-tools/db-get.js /path/to/.agoric/data/agoric/ host.height
 ```
