@@ -52,6 +52,15 @@ We sometimes refer to this rule as "only use top-level `await`". Keep in mind th
 
 See ["Atomic" vs "Transactional" terminology note](https://github.com/Agoric/agoric-sdk/wiki/%22Atomic%22-vs-%22Transactional%22-terminology-note)
 
+## New workaround
+
+Often our intent is to ensure that each method can run in as few turns as possible, but sometimes the simplest way to write a method requires an `await` deep in a loop, or inside a try-catch. A work-around takes advantage of a recent improvement to the lint rule that enforces this constraint. As long as the **first appearance of `await`** is at the top level, further `await`s are allowed. So you can just write
+```
+await null;
+```
+early in a method, and this rule doesn't impose further restrictions.
+
+
 ## Audit, refinement
 
 See [#6219](https://github.com/Agoric/agoric-sdk/pull/6219)
