@@ -60,6 +60,7 @@ await null;
 ```
 early in a method, and this rule doesn't impose further restrictions.
 
+Every async function has a _synchronous prelude_: when you call an async function, every statement until the first await runs on your stack. An async function has a static synchronous prelude if it has a top-level await before all other awaits.
 
 ## Audit, refinement
 
