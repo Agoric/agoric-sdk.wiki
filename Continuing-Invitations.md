@@ -1,0 +1,3 @@
+The [[SmartWallet]] doesn't have much support for interacting with invitations. For the moment the supported approach is called "Continuing Invitations". There's [an issue requesting documentation](https://github.com/Agoric/documentation/issues/667), and a writeup of a [scenario making use of Continuing Invitations](https://gist.github.com/dckc/9c393be1bd5a147f72c6b42ca12a1aa2) with some prose and sample code.
+
+More documentation would be very helpful to dApp developers.
