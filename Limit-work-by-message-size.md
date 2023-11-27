@@ -2,4 +2,4 @@ We have [postponed metering](https://github.com/Agoric/agoric-sdk/pull/4222), bu
 
 See also:
  - [resource-exhaustion](https://github.com/Agoric/agoric-sdk/labels/resource-exhaustion) issues
- - [performance](https://github.com/Agoric/agoric-sdk/labels/performance) issue, esp. as [#6041](https://github.com/Agoric/agoric-sdk/issues/6041)
+ - [performance](https://github.com/Agoric/agoric-sdk/labels/performance) issues, for example [#6652](https://github.com/Agoric/agoric-sdk/issues/6652) or generally: [#6041](https://github.com/Agoric/agoric-sdk/issues/6041)
