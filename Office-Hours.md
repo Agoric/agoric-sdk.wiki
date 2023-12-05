@@ -2,6 +2,8 @@
 
 Getting started with Agoric smart contracts? Or are you deep into it but struggling with a detail? Join us for open discussion.
 
+<img alt="office-hours-event-background" width="400" src="https://github.com/Agoric/documentation/assets/150986/6ea262bd-e120-451e-b15f-958eee569ae6" />
+
 Wednesdays - _Usually 9am [PT](https://en.wikipedia.org/wiki/Pacific_Time_Zone)_
 but occasionally a little earlier or later for community calls etc.  
 60 to 90min but come and go as you please; don't feel obliged to stay for the whole thing.
@@ -15,8 +17,6 @@ with notes in
  - [#dev channel](https://discord.com/channels/585576150827532298/755164472397660313/910194888069484604) in [Agoric discord](https://agoric.com/discord) and
  - [office hours discussions](https://github.com/Agoric/agoric-sdk/discussions/categories/office-hours)
 
-formerly:
- - [#576](https://github.com/Agoric/documentation/issues/576) in [Agoric documentation issues](https://github.com/Agoric/documentation/issues)
 
 ### Topics: Mostly Dev
 
@@ -35,3 +35,7 @@ _For best results, put your topic in a github issue / discussion (or comment on 
   - [agoric-sdk/discussions](https://github.com/Agoric/agoric-sdk/discussions)
 
 Other topics are welcome, though when it comes to tokens and such: we can help you find published materials, but we are not in a position to make forward-looking statements.
+
+
+formerly:
+ - [#576](https://github.com/Agoric/documentation/issues/576) in [Agoric documentation issues](https://github.com/Agoric/documentation/issues)
