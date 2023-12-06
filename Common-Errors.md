@@ -13,6 +13,8 @@ Some proposals (eg. [upgrade-walletFactory](https://github.com/Agoric/agoric-sdk
 
 When it tries to use the TimerBrand as an ERTP brand, the error logs. (Followed by `TypeError: target has no method "getAllegedName", has ["isMyClock","isMyTimerService"]`)
 
+May be addressed in https://github.com/Agoric/agoric-sdk/issues/8627
+
 
 
 
