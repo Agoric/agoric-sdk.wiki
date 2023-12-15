@@ -72,12 +72,14 @@ You can set the keyring to use a [different backend](https://docs.cosmos.network
 
 **WARNING WARNING WARNING** You will **NOT** need to use your Ledger mnemonic seed phrase for these instructions. **Never** type your mnemonic into anything other than a Ledger device that you want to initialize.
 
-Now attach your Ledger device and add a reference to your ledger-stored account into the local keychain:
+Now attach your Ledger device. Exit any other applications which might be trying to talk to the device (e.g. Ledger Live). Then start the Cosmos app on the device. Now we can add a reference to your ledger-stored account into the local keychain:
 
 ```sh
 agd --home . keys add myAgoric0 --ledger --coin-type 118
 agd --home . keys show myAgoric0
 ```
+
+(The first command will block until you manually approve the request on the ledger.)
 
 The output of the last command should show the correct address of
 If you have multiple accounts associated with your Ledger and wish to use a non-default one, you can add as many entries as you need:
