@@ -21,6 +21,35 @@ cd agoric-sdk
 
 Ensure that `agd` is in your execution path by creating a link to `agoric-sdk/bin/agd` from some directory in your path.
 
+### Special note for MacOS
+
+There is a bugfix ([#8462](https://github.com/Agoric/agoric-sdk/pull/8462)) for a ledger-MacOS issues that is not yet merged. For MacOS, before you build, apply the following change:
+
+```patch
+diff --git a/golang/cosmos/go.mod b/golang/cosmos/go.mod
+index f3b06910e..30c53e90a 100644
+--- a/golang/cosmos/go.mod
++++ b/golang/cosmos/go.mod
+@@ -143,7 +143,8 @@ require (
+ 
+ // At least until post-v0.9.0 is released with
+ // https://github.com/Zondax/hid/issues/4 resolved.
+-replace github.com/zondax/hid => github.com/zondax/hid v0.9.1-0.20220302062450-5552068d2266
++// replace github.com/zondax/hid => github.com/zondax/hid v0.9.1-0.20220302062450-5552068d2266
++replace github.com/zondax/hid => github.com/zondax/hid v0.9.2
+ 
+ replace github.com/99designs/keyring => github.com/cosmos/keyring v1.2.0
+
+```
+
+then run
+
+```sh
+(cd golang/cosmos && go mod tidy)
+```
+
+and then build `agd`.
+
 ## Configure your client
 
 You'll need to configure a local client in order to use your Ledger device to sign transactions. First, establish a new empty directory somewhere and change your shell into it.
@@ -46,7 +75,7 @@ You can set the keyring to use a [different backend](https://docs.cosmos.network
 Now attach your Ledger device and add a reference to your ledger-stored account into the local keychain:
 
 ```sh
-agd --home . keys add myAgoric0 --ledger
+agd --home . keys add myAgoric0 --ledger --coin-type 118
 agd --home . keys show myAgoric0
 ```
 
@@ -54,8 +83,8 @@ The output of the last command should show the correct address of
 If you have multiple accounts associated with your Ledger and wish to use a non-default one, you can add as many entries as you need:
 
 ```sh
-agd --home . keys add myAgoric1 --ledger --account 1
-agd --home . keys add myAgoric2 --ledger --account 2
+agd --home . keys add myAgoric1 --ledger --coin-type 118 --account 1
+agd --home . keys add myAgoric2 --ledger --coin-type 118 --account 2
 ```
 
 We'll set a shell variable to the account you want to use, so you can cut and paste the subsequent instructions. Substitute the key you want to use for `myAgoric0` here.
