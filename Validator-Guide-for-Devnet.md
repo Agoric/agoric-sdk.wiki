@@ -1,19 +1,16 @@
 _**Note:** See also the [Agoric community forum](https://community.agoric.com/), especially the [Validators category](https://community.agoric.com/c/validators/9) and the [Network Upgrades category](https://community.agoric.com/c/governance/network-upgrades/15)._
 
-_The Agoric Devnet should not be used for production store of value. Mainnet is covered in other [[Validator Guide]] sections._
+_The Agoric Devnet should not be used for production store of value._
 
 ## Join Discord Chat for Technical Discussion
 
-For technical discussion, join the [Agoric Discord server](https://agoric.com/discord), especially `#devnet` and `#validators`.
+For technical discussion, join the [Agoric Discord server](https://agoric.com/discord), especially `#devnet` and `#devnet-announce`.
 
 ## Network Status
 
 You can browse the current Devnet at an Agoric block explorer:
 
 * [devnet.explorer.agoric.net](https://devnet.explorer.agoric.net/).
-
-_Participants in the [incentivized testnet](https://validate.agoric.com) should see the [[Validator Guide for Incentivized Testnet]]._
-
 
 From [devnet.agoric.net](https://devnet.agoric.net/), you can find the current [`chain.json`](https://devnet.agoric.net/network-config).
 
