@@ -6,6 +6,9 @@ Coding guidelines and best practices:
 How to Deploy a new dApp:
  * [[Dapp Deployment Guide]]
 
+Development processes:
+ * [[Upgrading the Interchain Stack]]
+
 How to set up testing in our repos:
  * [[agoric sdk unit testing]]
  * [[Cross repo integration tests]]
