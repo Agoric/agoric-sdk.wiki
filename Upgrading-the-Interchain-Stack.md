@@ -2,6 +2,7 @@ Our Cosmos layer depends on the "Interchain Stack" - a set of packages developed
 
 Once a dependency is updated, we need to update `agoric-sdk` to use it. This involves several steps that we don't face in normal development, especially the maintenance of protocol buffer definitions and generated code.
 
+* If there's a matching version of gaia, run `upgradegaia.sh` to pull in its changes.
 * Update `.go` files to import new major version.
     * Don't edit generated files. Protobuf generated files will be udpated below.
 * Update `go.mod` with new versions, if needed.
