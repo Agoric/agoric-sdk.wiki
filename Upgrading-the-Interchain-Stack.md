@@ -7,11 +7,12 @@ Once a dependency is updated, we need to update `agoric-sdk` to use it. This inv
     * Don't edit generated files. Protobuf generated files will be udpated below.
 * Update `go.mod` with new versions, if needed.
     * The `go mod tidy` below will automatically update dependencies which come from import paths.
-    * But we need to manually edit some replace directives.
+    * But we need to manually edit some replace directives. Look at the `cosmos-sdk` and `gaia` `go.mod` files.
 * Run `go mod tidy` 
 * Run `go mod download`
 * Run `make proto-update-deps`
 * Run `make proto-gen`
+# Run `govulncheck`
 * Commit
 * PR
     * add `proto:expect-breakage` tag if any protos are updated
