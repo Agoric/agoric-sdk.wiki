@@ -1,3 +1,5 @@
+See also [agoric-sdk repo's TypeScript doc](https://github.com/Agoric/agoric-sdk/blob/master/docs/typescript.md).
+
 We use [JSDoc](https://jsdoc.app/) with [Typescript extensions](https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html) so that the types written in comments are checked statically.
 
 Part of our [[Coding Style]] is to use TypeScript to annotate code. The code remains Javascript code, not TypeScript code, with the types defines in JSDoc.
