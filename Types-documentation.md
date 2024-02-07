@@ -43,8 +43,24 @@ Use `unknown` rather than `any` in type declarations (or document justification 
 
 There's a gotcha though with using either, which is that if you suppress on a key in an object the whole object is suppressed. In that case you may want to use `any`. E.g. https://github.com/Agoric/agoric-sdk/pull/4764
 
+## avoid ambient types
+
+_WIP_
+
+swingset is a good model.
+
+client code:
+
+```js
+  /** @type {import('@agoric/swingset-vat').CreateVatResults} */
+```
+
+https://github.com/Agoric/agoric-sdk/blob/8da963736b2cf147063787e811b9fe2da0b7e71e/packages/SwingSet/src/index.js
+https://github.com/Agoric/agoric-sdk/issues/6512
+
 ----
 
 see also:
+ - https://github.com/Agoric/agoric-sdk/blob/master/docs/typescript.md
  - [[Add global variables to ESLint and JSDoc annotations validated by Typescript]]
  - http://properjs.org/
