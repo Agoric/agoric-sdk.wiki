@@ -4,7 +4,9 @@ Once a dependency is updated, we need to update `agoric-sdk` to use it. This inv
 
 * Preparation
     * Plan the target versions of the various components. Use the latest minor version and patch version unless there is a compatibility issue. Note that for cometbft and cosmos-sdk which are still on a `0.x.y` semantic version, the `x` functions as a major version number.
-    * Review the upgrade/migration guides to estimate the work required. Give particular attention to breaking changes to external APIs, CLIs, RPCs, and associated formats. Disseminate these to the larger team so they can plan any necessary work.
+    * Review the upgrade/migration guides to estimate the work required. Give particular attention to breaking changes to external APIs, CLIs, RPCs, and associated formats. 
+         * Disseminate these to the larger team.
+         * Plan necessary work to adapt Agoric's codebase to these breaking changes.
 * CometBFT
     * Confirm that our fork is still needed. (We have just one substantial change that might get upstreamed some day.)
     * Log all actions for later inclusion in the PR description
