@@ -53,6 +53,7 @@ Once a dependency is updated, we need to update `agoric-sdk` to use it. This inv
     * Run `make proto-update-deps`
     * Run `make proto-gen`
     * If protos have changed, see consult `packages/cosmic-proto/MAINTAINERS.md` to see if JS stubs need to be rebuilt.
+        * After #9284 lands, this will be `yarn codegen`.
     * Run `govulncheck`
     * Commit
     * PR
