@@ -6,37 +6,6 @@ _The Agoric Devnet should not be used for production store of value._
 
 For technical discussion, join the [Agoric Discord server](https://agoric.com/discord), especially `#devnet` and `#devnet-announce`.
 
-## Network Status
-
-You can browse the current Devnet at an Agoric block explorer:
-
-* [devnet.explorer.agoric.net](https://devnet.explorer.agoric.net/).
-
-From [devnet.agoric.net](https://devnet.agoric.net/), you can find the current [`chain.json`](https://devnet.agoric.net/network-config).
-
-| launch | `agd` version | `<GIT-BRANCH>` | Git commit hash | Chain ID |
-| --- | --- | --- | --- | --- |
-| **>>CURRENT<<** | ?? | ?? | 162fdf2 | agoricdev-16 |
-| ??? | `v0.32.0` | [`v0.32.0`](/Agoric/agoric-sdk/tree/v0.32.0) | fa272e | agoricdev-16 |
-| 2022-10-05 | `v0.32.0` | [`v0.32.0`](/Agoric/agoric-sdk/tree/v0.32.0) | fa272e | agoricdev-15 |
-| 2022-09-20 | `v0.31.0` | [`agoricdev-14`](/Agoric/agoric-sdk/tree/release-pismo) | bc883b | agoricdev-14 |
-| 2022-05-27 | `v0.30.0` | [`agoricdev-13`](/Agoric/agoric-sdk/tree/agoricdev-13) | fca3db8 | agoricdev-13 |
-| 2022-05-07 | `v0.29.0` | [`agoricdev-11`](/Agoric/agoric-sdk/tree/agoricdev-11) | e9ed050 | agoricdev-11 |
-| 2022-04-18 | `v0.29.0` | [`agoricdev-10`](/Agoric/agoric-sdk/tree/agoricdev-10) | 75965ee | agoricdev-10 |
-| 2022-02-25 | `v0.28.0` | [`agoricdev-8`](/Agoric/agoric-sdk/tree/agoricdev-8) | 8eef3e3 | agoricdev-8 |
-| 2021-12-26 | `v0.27.2` | [`agoricdev-7`](/Agoric/agoric-sdk/tree/agoricdev-7) | 2b0ce50 | agoricdev-7 |
-| 2021-12-03 | `v0.27.1` | [`agoricdev-6`](/Agoric/agoric-sdk/tree/agoricdev-6) | 6bf2266 | agoricdev-6 |
-| 2021-10-14 | `v0.27.0` | [`agoricdev-5.1`](/Agoric/agoric-sdk/tree/agoricdev-5.1) | f650334 | agoricdev-5 |
-| 2021-09-22 | `v0.26.19` | [`agoricdev-4`](/Agoric/agoric-sdk/tree/agoricdev-4) | 9f3978d | agoricdev-4 |
-| 2021-07-28 | `v0.26.10` | [`agoricdev-3`](/Agoric/agoric-sdk/tree/agoricdev-3) | 65cec90 | agoricdev-3 |
-| 2021-04-22 | `v0.25.4` | [`agoricdev-2`](/Agoric/agoric-sdk/tree/agoricdev-2) | cd015a9 | agoricdev-2 |
-| 2021-03-17 | `@agoric/cosmos@0.24.2` | [`@agoric/sdk@2.14.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.14.0) | 5ad5f48 | agoricdev-1 |
-| 2021-02-17 | `@agoric/cosmos@0.24.0` | [`@agoric/sdk@2.12.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.12.1) | 3169872 | agorictest-6 |
-| 2020-12-11 | `@agoric/cosmos@0.23.0` | [`@agoric/sdk@2.11.1`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.11.1) | 940a9eb | agorictest-4 |
-| 2020-10-14 | `@agoric/cosmic-swingset@0.22.0` | [`@agoric/sdk@2.9.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.9.0) | f7e1505 | testnet-3
-| 2020-09-21T18:00:00Z | `@agoric/cosmic-swingset@0.21.0` | [`@agoric/sdk@2.8.0`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.8.0) | f5ee0a0 | testnet-2.8.0
-| 2020-09-02T18:00:00Z | `@agoric/cosmic-swingset@0.20.1` | [`@agoric/sdk@2.7.2`](/Agoric/agoric-sdk/tree/@agoric/sdk@2.7.2) | b4955e7 | testnet-2.7.2
-
 # Installing an Agoric Validator
 
 **NOTE: First see the latest [software release notes](/Agoric/agoric-sdk/tree/master/packages/cosmic-swingset/CHANGELOG.md).** Any breaking changes for this release will be described there.
