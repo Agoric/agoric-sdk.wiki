@@ -58,3 +58,7 @@ Once a dependency is updated, we need to update `agoric-sdk` to use it. This inv
     * Commit
     * PR
         * add `proto:expect-breakage` tag if any protos are updated
+* ibc-go
+    * Determine if [async version negotiation](https://github.com/cosmos/ibc-go/discussions/4272) is implemented/completed in ibc-go
+        * if yes, follow the steps in https://github.com/Agoric/agoric-sdk/issues/9358, once Agoric/agoric-sdk#9358 is resolved, delete the ibc-go section in this wiki page
+        * if no, no action is needed
