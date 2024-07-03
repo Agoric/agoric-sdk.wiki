@@ -172,7 +172,11 @@ A usage pattern that emerges from this constraint is the separation of a program
 - `feature-node-powers.js` or `feature-web-powers.js`: provides a function that takes platform capabilities (like Node.js module objects), then attenuates (makes them hardened OCaps, often with less authority) and adapts (makes them platform-agnostic) and produces the `powers` expected by `feature.js`,
 - `feature-node.js` or `feature-web.js`: if necessary, a small stub that imports and combines `feature.js` and `feature-{platform}-powers.js`. This is useful for shell scripts.
 
-## Method Naming guide
+<a id="method-naming-guide"></a>
+
+## Function naming guide
+
+Functions that return iterators or async iterators (i.e., [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*)) should be named like `generateFoo`, and the "generate" prefix should be reserved for such functions.
 
 See [Method Naming Structure](https://docs.agoric.com/ertp/guide/#method-naming-structure) for an explanation of our distinction between `makeFoo()`, `createFoo()`, `getFoo()`, `makeFooKit()`, and `provideFoo()`.
 
