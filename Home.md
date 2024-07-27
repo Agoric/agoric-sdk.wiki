@@ -2,6 +2,7 @@ Welcome to the agoric-sdk wiki!
 
 Coding guidelines and best practices:
  * [[Coding Style]]
+ * [[Logging]]
 
 How to Deploy a new dApp:
  * [[Dapp Deployment Guide]]
