@@ -1,3 +1,5 @@
+_see also: [[Logging]] errors and warnings_
+
 First a bit of terminology: There are two ways to use an error to indicate something went wrong: throw, or using the error as a rejected-promise-reason. When we don't care to distinguish these, I'll use the term "raise error" to mean both.
 
 To grok this question in its fullness, we must first distinguish two possible purposes of the information carried by a raised error.
