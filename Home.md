@@ -28,3 +28,6 @@ Security considerations:
 
 Live discussion / help:
  * [[Office Hours]]
+
+GitHub Projects
+ * [GitHub Projects Operations](https://github.com/Agoric/agoric-sdk/wiki/GitHub-Projects)
