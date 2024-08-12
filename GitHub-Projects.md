@@ -10,7 +10,7 @@
 * Mainnet Validated, 0 Days
 
 ## Github Ticket Statuses
-*** Open/ Backlog** - new or unaddressed items which are to be addressed during triage sessions
+* **Open/ Backlog** - new or unaddressed items which are to be addressed during triage sessions
 * **Up Next** - triaged and placed into the assignee's que (assignee)
 * **In Progress** - Currently being solved by the assignee (assignee)
 * **Code Complete** - Work done by assignee, needs deployment to chain
