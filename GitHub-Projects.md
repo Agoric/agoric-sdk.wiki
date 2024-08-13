@@ -48,4 +48,4 @@ all is well, done and done
 * **Delivery Date** - date by which the assignee estimates to complete the effort
 * **Sprint** - the engineering delivery sprint for which the effort is planned 
 * **Dependency** - note field for any efforts for which this effort depends
-* **Project Milestone** - defined feature, product, or effort set delivered to a customer
+* **Component** - defined feature, product, or effort set delivered to a customer
