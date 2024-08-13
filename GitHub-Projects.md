@@ -39,7 +39,7 @@ all is well, done and done
 ## Github Project Fields
 * **Project**  -The top level initiative or product set example (orchestration API)
 * **Priority** - The order in which work is to be picked up by an engineer with 1 being the highest. Priority is driven by a combination of inputs including the upgrade an item is planned for as well as other company needs and dependencies. 
-* **Release** (previously upgrade) - The planned upgrade or coreEval the item is assigned to
+* **Release** - The planned upgrade or coreEval the item is assigned to
 * **Effort** - The effort needed to complete this item, this is provided only by the engineer
 * **Start Date** - date the assignee did or estimates to start the effort
 * **Delivery Date** - date by which the assignee estimates to complete the effort
