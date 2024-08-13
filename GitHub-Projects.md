@@ -1,13 +1,13 @@
 ## Release Process Standard Timelines (19 Days)
 * Code Complete, 0 Days (date for all work items to be reviewed and closed)
 * Mainnet Clone Testing, 3 Days (testing against a network mirroring mainnet with data and infra)
-* Emerynet Announcement, 3 Days (testing on a shared public testnet for quality and transparency) 
-* Emerynet deploy & Testing, 3 Days 
-* Mainnet Announcement, 3 Days 
-* Mainnet Proposal & Voting, 3 Days 
-* Mainnet Upgrade, 0 Days 
-* Mainnet Testing, 2 Days 
-* Mainnet Validated, 0 Days
+* Emerynet Announcement, 3 Days  (We pledged to announce coming emerynet testing 3 days prior to planned testing(flexible))
+* Emerynet deploy & Testing, 3 Days (testing on a shared public test-net for quality and transparency)
+* Mainnet Announcement, 3 Days (We pledged to announce coming emerynet testing 3 days prior to planned testing)
+* Mainnet Proposal & Voting, 3 Days (required 72 open voting period per chain bylaws)
+* Mainnet Upgrade, 0 Days (The process of validators performing a coordinated synced upgrade (watchparty))
+* Mainnet Testing, 2 Days (Required testing period for validations of any changes on mainnet)
+* Mainnet Validated, 0 Days (all is well, done and done)
 
 ## Github Ticket Statuses
 * **Open/ Backlog** - new or unaddressed items which are to be addressed during triage sessions
