@@ -1,7 +1,7 @@
 ## Release Process Standard Timelines (19 Days)
-* code complete, 0 Days
-* MF Testing, 3 Days 
-* Emerynet Announcement, 3 Days 
+* Code Complete, 0 Days (date for all work items to be reviewed and closed)
+* Mainnet Clone Testing, 3 Days (testing against a network mirroring mainnet with data and infra)
+* Emerynet Announcement, 3 Days (testing on a shared public testnet for quality and transparency) 
 * Emerynet deploy & Testing, 3 Days 
 * Mainnet Announcement, 3 Days 
 * Mainnet Proposal & Voting, 3 Days 
