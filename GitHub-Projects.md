@@ -1,6 +1,6 @@
 ## Release Process Standard Timelines (19 Days)
 
-#### Code Complete, 0 Days <br>
+#### Code Complete, 0 Days 
 date for all work items to be reviewed and closed 
 
 #### Mainnet Clone Testing, 3 Days <br> 
