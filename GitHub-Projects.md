@@ -1,10 +1,10 @@
 ## Release Process Standard Timelines (13 Days)
 
 * Code Complete, 0 Days 
-* *date for all work items to be reviewed and closed 
+** date for all work items to be reviewed and closed 
 
 * Mainnet Clone Testing, 3 Days <br> 
-* *testing against a network mirroring mainnet with data and infra
+** *testing against a network mirroring mainnet with data and infra
 
 #### Emerynet Announcement, 3 Days <br>
 opco pledged to announce coming emerynet testing 3 days prior to planned testing(flexible)
