@@ -48,11 +48,13 @@ all is well, done and done
 
 
 ## Github Ticket Statuses
-* **Open/ Backlog** - new or unaddressed items which are to be addressed during triage sessions
-* **Up Next** - triaged and placed into the assignee's que (assignee)
-* **In Progress** - Currently being solved by the assignee (assignee)
-* **Code Complete** - Work done by assignee, needs deployment to chain
-* **Releasing** -  Item has been pulled into a release branch intended for deployment
-* **Emerynet Validated** - Item has been tested as part of the release branch on Emerynet
-* **Mainnet Validated** - (done) Item has been tested as part of the release branch on Mainnet
+|Status|Description| 
+|---|---|
+| **Open/ Backlog** | new or unaddressed items which are to be addressed during triage sessions |
+|**Up Next** | triaged and placed into the assignee's que (assignee) |
+|**In Progress** | Currently being solved by the assignee (assignee) |
+|**Code Complete** | Work done by assignee, needs deployment to chain |
+|**Releasing** |  Item has been pulled into a release branch intended for deployment |
+|**Emerynet Validated** | Item has been tested as part of the release branch on Emerynet |
+|**Mainnet Validated** | (done) Item has been tested as part of the release branch on Mainnet |
 
