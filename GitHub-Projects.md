@@ -1,44 +1,3 @@
-## Release Process Standard Timelines (13 Days)
-
-#### Code Complete, 0 Days 
-date for all work items to be reviewed and closed 
-
-#### Mainnet Clone Testing, 3 Days <br> 
-testing against a network mirroring mainnet with data and infra
-
-#### Emerynet Announcement, 3 Days <br>
-opco pledged to announce coming emerynet testing 3 days prior to planned testing(flexible)
-
-#### Emerynet deploy & Testing, 3 Days <br>
-validators and opco testing on a shared public test-net for quality and transparency
-
-#### Mainnet Announcement, 3 Days <br>
-We pledged to announce coming emerynet testing 3 days prior to planned testing
-
-#### Mainnet Proposal & Voting, 3 Days <br>
-required 72 open voting period per chain bylaws
-
-#### Mainnet Upgrade, 0 Days <br>
-The process of validators performing a coordinated synced upgrade (watchparty)
-
-#### Mainnet Testing, 2 Days <br>
-Required testing period for validations of any changes on mainnet
-
-#### Mainnet Validated, 0 Days <br>
-all is well, done and done
-
-
-
-
-## Github Ticket Statuses
-* **Open/ Backlog** - new or unaddressed items which are to be addressed during triage sessions
-* **Up Next** - triaged and placed into the assignee's que (assignee)
-* **In Progress** - Currently being solved by the assignee (assignee)
-* **Code Complete** - Work done by assignee, needs deployment to chain
-* **Releasing** -  Item has been pulled into a release branch intended for deployment
-* **Emerynet Validated** - Item has been tested as part of the release branch on Emerynet
-* **Mainnet Validated** - (done) Item has been tested as part of the release branch on Mainnet
-
 ## Github Project Fields
 |Field|Description|
 |---|---|
@@ -51,3 +10,46 @@ all is well, done and done
 | **Sprint** | when a team has committed to deliver it (set in sprint kickoff) |
 
 Dependencies between issues are expressed in a Tasklist named "Dependencies"
+
+
+## Release Process Standard Timelines (13 Days)
+
+[Software Release Standard Process](https://github.com/Agoric/project-management/blob/main/standard%20release%20timelines.png)
+
+**Code Complete**, 0 Days 
+date for all work items to be reviewed and closed 
+
+**Mainnet Clone Testing**, 3 Days <br> 
+testing against a network mirroring mainnet with data and infra
+
+**Emerynet Announcement**, 3 Days <br>
+opco pledged to announce coming emerynet testing 3 days prior to planned testing(flexible)
+
+**Emerynet deploy & Testing**, 3 Days <br>
+validators and opco testing on a shared public test-net for quality and transparency
+
+**Mainnet Announcement**, 3 Days <br>
+We pledged to announce coming emerynet testing 3 days prior to planned testing
+
+**Mainnet Proposal & Voting**, 3 Days <br>
+required 72 open voting period per chain bylaws
+
+**Mainnet Upgrade**, 0 Days <br>
+The process of validators performing a coordinated synced upgrade (watchparty)
+
+**Mainnet Testing**, 2 Days <br>
+Required testing period for validations of any changes on mainnet
+
+**Mainnet Validated**, 0 Days <br>
+all is well, done and done
+
+
+## Github Ticket Statuses
+* **Open/ Backlog** - new or unaddressed items which are to be addressed during triage sessions
+* **Up Next** - triaged and placed into the assignee's que (assignee)
+* **In Progress** - Currently being solved by the assignee (assignee)
+* **Code Complete** - Work done by assignee, needs deployment to chain
+* **Releasing** -  Item has been pulled into a release branch intended for deployment
+* **Emerynet Validated** - Item has been tested as part of the release branch on Emerynet
+* **Mainnet Validated** - (done) Item has been tested as part of the release branch on Mainnet
+
