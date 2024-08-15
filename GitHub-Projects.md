@@ -10,7 +10,8 @@
 | **Sprint** | when a team has committed to deliver it (set in sprint kickoff) |
 
 Dependencies between issues are expressed in a Tasklist named "Dependencies"
-
+<br> 
+<br> 
 
 ## Release Process Standard Timelines (13 Days)
 
