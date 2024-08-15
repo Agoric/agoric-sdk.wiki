@@ -13,7 +13,7 @@ Dependencies between issues are expressed in a Tasklist named "Dependencies"
 <br> 
 <br> 
 
-## Release Process Standard Timelines (13 Days)
+## Software Release Standard Process (13 Days)
 
 ![Software Release Standard Process](https://github.com/Agoric/project-management/blob/main/standard%20release%20timelines.png)
 
