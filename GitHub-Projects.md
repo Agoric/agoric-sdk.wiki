@@ -21,8 +21,6 @@ Dependencies between issues are expressed in a Tasklist named "Dependencies"
 
 | Phase | Days | Description | 
 |---|---|---|
-
-
 | **Code Complete** | 0 Days | date for all work items to be reviewed and closed |
 
 | **Mainnet Clone Testing** | 3 Days |  testing against a network mirroring mainnet with data and infra |
