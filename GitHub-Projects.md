@@ -40,12 +40,14 @@ all is well, done and done
 * **Mainnet Validated** - (done) Item has been tested as part of the release branch on Mainnet
 
 ## Github Project Fields
-* **Project**  -The top level initiative or product set example (orchestration API)
-* **Priority** - The order in which work is to be picked up by an engineer with 1 being the highest. Priority is driven by a combination of inputs including the upgrade an item is planned for as well as other company needs and dependencies. 
-* **Release** - The planned upgrade or coreEval the item is assigned to
-* **Effort** - The effort needed to complete this item, this is provided only by the engineer
-* **Start Date** - date the assignee did or estimates to start the effort
-* **Delivery Date** - date by which the assignee estimates to complete the effort
-* **Sprint** - the engineering delivery sprint for which the effort is planned 
-* **Dependency** - note field for any efforts for which this effort depends
-* **Component** - defined feature, product, or effort set delivered to a customer
+|Field|Description|
+|---|---|
+| **Project**  |The top level initiative or product set example (orchestration API) |
+| **Component** | area within a project (defined feature, product, or effort set delivered to a customer) |
+| **Release** | The planned upgrade or coreEval the item is assigned to |
+| **Priority** | Importance to a release. P1 must ship in the release. P2 is good. P3 should not. P0 trumps all. Engineers should work on the highest priority items in their purview. Priority is driven by a combination of inputs including the upgrade an item is planned for as well as other company needs and dependencies.  |
+| **Effort** | The effort needed to complete this item, in number of days expected. Estimated by assignee and their peers. Range 0.5 - 5.0|
+| **Delivery Estimate** | used in project management to generate reports, forecasted from Effort estimates and backlog (optional, dates for open issues never in the past) |
+| **Sprint** | when a team has committed to deliver it (set in sprint kickoff) |
+
+Dependencies between issues are expressed in a Tasklist named "Dependencies"
