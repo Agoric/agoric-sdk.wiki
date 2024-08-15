@@ -19,32 +19,27 @@ Dependencies between issues are expressed in a Tasklist named "Dependencies"
 <br>
 <br>
 
-**Code Complete**, 0 Days <br> 
-date for all work items to be reviewed and closed 
+| Phase | Days | Description | 
+|---|---|---|
 
-**Mainnet Clone Testing**, 3 Days <br> 
-testing against a network mirroring mainnet with data and infra
 
-**Emerynet Announcement**, 3 Days <br>
-opco pledged to announce coming emerynet testing 3 days prior to planned testing(flexible)
+| **Code Complete** | 0 Days | date for all work items to be reviewed and closed |
 
-**Emerynet deploy & Testing**, 3 Days <br>
-validators and opco testing on a shared public test-net for quality and transparency
+| **Mainnet Clone Testing** | 3 Days |  testing against a network mirroring mainnet with data and infra |
 
-**Mainnet Announcement**, 3 Days <br>
-We pledged to announce coming emerynet testing 3 days prior to planned testing
+| **Emerynet Announcement** | 3 Days | opco pledged to announce coming emerynet testing 3 days prior to planned testing(flexible) |
 
-**Mainnet Proposal & Voting**, 3 Days <br>
-required 72 open voting period per chain bylaws
+| **Emerynet deploy & Testing** | 3 Days | validators and opco testing on a shared public test-net for quality and transparency |
 
-**Mainnet Upgrade**, 0 Days <br>
-The process of validators performing a coordinated synced upgrade (watchparty)
+| **Mainnet Announcement** | 3 Days | Opco pledged to announce coming emerynet testing 3 days prior to planned testing |
 
-**Mainnet Testing**, 2 Days <br>
-Required testing period for validations of any changes on mainnet
+| **Mainnet Proposal & Voting** | 3 Days | required 72 open voting period per chain bylaws |
 
-**Mainnet Validated**, 0 Days <br>
-all is well, done and done
+| **Mainnet Upgrade** | 0 Days | The process of validators performing a coordinated synced upgrade (watchparty) |
+
+| **Mainnet Testing** | 2 Days | Required testing period for validations of any changes on mainnet |
+
+| **Mainnet Validated** | 0 Days | all is well, done and done |
 
 
 ## Github Ticket Statuses
