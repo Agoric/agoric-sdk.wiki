@@ -17,7 +17,7 @@ Dependencies between issues are expressed in a Tasklist named "Dependencies"
 
 ![Software Release Standard Process](https://github.com/Agoric/project-management/blob/main/standard%20release%20timelines.png)
 
-**Code Complete**, 0 Days 
+**Code Complete**, 0 Days <br> 
 date for all work items to be reviewed and closed 
 
 **Mainnet Clone Testing**, 3 Days <br> 
