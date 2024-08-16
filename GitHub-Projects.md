@@ -32,7 +32,7 @@ Dependencies between issues are expressed in a Tasklist named "Dependencies"
 | **Mainnet Validated** | 0 | all is well, done and done |
 
 
-## Github Ticket Statuses
+## Github Projects Ticket Phases
 |Status|Description| 
 |---|---|
 | **Open/ Backlog** | new or unaddressed items which are to be addressed during triage sessions |
