@@ -18,6 +18,10 @@ The recommended mode depends on the use case and individual constraints:
 - `squash` if the PR started as a single commit, or is meant to be a single, small, atomic change
 - `rebase` for all other cases (considered the default)
 
+## Merging with high priority
+
+If a PR needs to be merged quickly, you can use the `priority:high` label to assign it a higher priority than other PRs. Higher priority PRs preempt lower priority ones, and therefore are merged first. 
+
 ## Linear history
 
 We attempt to keep a non overlapping "merge linear" history, and checks will enforce this. Unlike Github's strict linear history which does not allow merge commits at all, we allow a single merge commit for landing a rebased PR. That allows keeping small individual commits grouped in a larger atomic change to the target branch, while avoiding unrelated overlapping changes.
