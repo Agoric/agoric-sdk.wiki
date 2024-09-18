@@ -86,7 +86,7 @@ The answer to this is YES. Let's see how:
 2. Go to Team settings page (ed: https://github.com/orgs/Agoric/teams/engprodexec/edit/review_assignment)
 3. Check "Enable Auto Assignment" and "Only notify requested team members"
 4. Select "1" under "How many team members should be assigned to review?" option.
-5. Check "Never assign certain team members" and unselect all team members while keeping the dummyUser selected.
+5. Check "Never assign certain team members" and select all team members while keeping the dummyUser un-selected.
 
 FINAL PICTURE:
 
