@@ -36,7 +36,7 @@ Dependencies between issues are expressed in a Tasklist named "Dependencies"
 |Status|Description| 
 |---|---|
 | **Open/ Backlog** | new or unaddressed items which are to be addressed during triage sessions |
-|**Readyt** | triaged and placed into the assignee's que (assignee) |
+|**Ready** | triaged and placed into the assignee's queue (assignee) |
 |**In Progress** | Currently being solved by the assignee (assignee) |
 |**Code Complete** | Work done by assignee, needs deployment to chain |
 |**Releasing** |  Item has been pulled into a release branch intended for deployment |
