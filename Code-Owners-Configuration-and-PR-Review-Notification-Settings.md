@@ -114,7 +114,7 @@ To avoid this noise, follow this recommended notification settings:
    - "Review requests assigned to your team".
    - "Your team is assigned a review"
 
-Here's quick ecreenshot pointing out the relevant options
+Here's quick screenshot pointing out the relevant options
 ![1000034160](https://github.com/user-attachments/assets/f855191c-b699-4465-beed-63d324a5d18a)
 
 
