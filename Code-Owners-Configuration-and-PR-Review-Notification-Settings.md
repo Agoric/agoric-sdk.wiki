@@ -102,3 +102,21 @@ Here's filter to see the PRs assigned to your team:
 
 External discussion on this hack:
 https://github.com/orgs/community/discussions/35673
+
+## Recommended Notification Settings for GH Slack App
+
+If you're using GH slack app for notifications, you'll be having noise of "Team Review Assigned" alerts.
+
+To avoid this noise, follow this recommended notification settings:
+
+1. Go to https://github.com/settings/reminders/Agoric
+2. Uncheck following options:
+   - "Review requests assigned to your team".
+   - "Your team is assigned a review"
+
+Here's quick ecreenshot pointing out the relevant options
+![1000034160](https://github.com/user-attachments/assets/f855191c-b699-4465-beed-63d324a5d18a)
+
+
+
+ 
