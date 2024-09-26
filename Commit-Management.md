@@ -26,7 +26,7 @@ If a PR needs to be merged quickly, you can use the `priority:high` label to ass
 
 We attempt to keep a non overlapping "merge linear" history, and checks will enforce this. Unlike Github's strict linear history which does not allow merge commits at all, we allow a single merge commit for landing a rebased PR. That allows keeping small individual commits grouped in a larger atomic change to the target branch, while avoiding unrelated overlapping changes.
 
-If for some reason you need to allow a merge commit inside your PR, you can apply the `bypass:linear-history` label to you PR. This label only has an effect on PRs merged manually or through `automerge:no-update`.
+If for some reason you need to allow a merge commit inside your PR, you can apply the `bypass:linear-history` label to your PR. This label only has an effect on PRs merged manually or through `automerge:no-update`.
 
 Note: this label will also bypass the check for the absence of any `fixup!` or `squash!` commits that would otherwise be prohibited in `no-update` PRs.
 
