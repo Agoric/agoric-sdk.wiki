@@ -2,7 +2,7 @@
 
 In this guide, we will cover how to configure **Code Owners** in agoric-sdk repository to allow external contributors to request reviews for pull requests (PRs) but not approve them. This setup is essential for maintaining a high level of code quality and ensuring that the right people are reviewing contributions. Additionally, Code Owners help external collaborators contribute effectively while adhering to project standards.
 
-## Why Use Code Owners?
+## ❓ Why Use Code Owners?
 
 Implementing Code Owners provides several key benefits:
 
@@ -12,7 +12,7 @@ Implementing Code Owners provides several key benefits:
 
 By setting up Code Owners, our repository will be better equipped to handle external contributions and maintain a high standard for incoming code.
 
-## Steps to Configure Code Owners
+## ✅ Steps to Configure Code Owners
 
 To achieve this, we'll need to follow these steps:
 
