@@ -65,7 +65,7 @@ For Code Owners to approve PRs, they need **write access** to our repository. To
 
 
 
-## Review Assigned Notifications:
+## 🔔 Review Assigned Notifications:
 
 After getting done with code-owners configuration, we'll be having auto assignment of code-owners review on new opening PRs. This will create hassle and noise of "Review Requested" notifications to every team member. Is there any way to reduce that noise? Can we stop this notification while team-assignment? Let's get answer to these concerns in detail:
 
@@ -97,13 +97,18 @@ So what have we achieved from above steps?
 
 The dummyUser here is taking one for the team. Assignment/notification will only be sent to that dummyUser and the remaining code-owners will still be able to approve/review having their review the same weightage.
 
-Here's filter to see the PRs assigned to your team:
-`team-review-requested:Agoric/engprodexec`
+
+## 🔍 Filtering Your Requested Reviews:
+
+1) You'll need to update the review filter to `user-review-requested:@me` to see the reviews where you are individually requested instead of team.
+2) Incase to see reviews not assigned to you BUT assigned to your team, `-user-review-requested:@me team-review-requested:Agoric/engprodexec`
+
+
 
 External discussion on this hack:
 https://github.com/orgs/community/discussions/35673
 
-## Recommended Notification Settings for GH Slack App
+## 🔔 Recommended Notification Settings for GH Slack App
 
 If you're using GH slack app for notifications, you'll be having noise of "Team Review Assigned" alerts.
 
