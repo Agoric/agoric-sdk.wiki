@@ -97,6 +97,9 @@ So what have we achieved from above steps?
 
 The dummyUser here is taking one for the team. Assignment/notification will only be sent to that dummyUser and the remaining code-owners will still be able to approve/review having their review the same weightage.
 
+External discussion on this hack:
+https://github.com/orgs/community/discussions/35673
+
 
 ## 🔍 Filtering Your Requested Reviews:
 
@@ -104,9 +107,6 @@ The dummyUser here is taking one for the team. Assignment/notification will only
 2) Incase to see reviews not assigned to you BUT assigned to your team, `-user-review-requested:@me team-review-requested:Agoric/engprodexec`
 
 
-
-External discussion on this hack:
-https://github.com/orgs/community/discussions/35673
 
 ## 🔔 Recommended Notification Settings for GH Slack App
 
