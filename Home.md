@@ -14,6 +14,7 @@ How to set up testing in our repos:
  * [[agoric sdk unit testing]]
  * [[Cross repo integration tests]]
  * [[Static types testing]]
+ * [[Upgrade testing with a3p-integration]]
 
 These documents discuss [Agoric's](https://agoric.com) smart contract integration for the [Cosmos blockchain](https://cosmos.network).
 
