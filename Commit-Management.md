@@ -1,17 +1,17 @@
-Because CI takes so long, we use a bot to facilitate landing changes in branches under branch protection rules such as `master` and release related branches.
+Because CI takes so long, we use a bot to facilitate landing changes in branches under branch protection rules such as `master` and hopefully in the future, release related branches.
 
 The bot and merge process is currently coordinated by Mergify, and triggered by `automerge:*` labels. While GitHub will still allow you to manually land a PR if all conditions are met, we ask that you do not use the GitHub "Merge" UI button or GitHub CLI to land a PR, and solely rely on the Mergify system.
 
 # Pull request "merge" instructions
 
 Once the PR is ready to land, you can apply an `automerge:*` label to instruct Mergify to "merge" the PR once all conditions are satisfied. The conditions are as follow:
-- One approving reviewer (with write permissions), no request for changes.
-- All required checks pass (denotated as "Required" in the list of checks)
+- One approving reviewer (with write permissions, and satisfying any code owner rule), no request for changes.
+- All required checks pass (denotated as "Required" in the list of checks, except for the "Merge strategy (chosen)" check, see below)
 
 The following merge modes are available:
 - `automerge:squash` - Merge the target branch into the PR branch (if not up to date), then squashes all commits of the PR into a single commit applied directly to the target branch.
 - `automerge:rebase` - Rebase all commits (with autosquash for commits with `fixup!`-style messages) onto the target branch, then create a merge commit of this rebased branch onto the target branch.
-- `automerge:no-update` - Merge the PR branch as-is with a merge commit into the target branch. Requires the PR branch to be up-to-date with the target branch. This is an expert option which will fail if there are any other PRs preceding it in the merge train.
+- `automerge:no-update` - Merge the PR branch as-is with a merge commit into the target branch. Requires the PR branch to be up-to-date with the target branch, and that the PR branch has no merge commits. This is an expert option which will fail if there are any other PRs preceding it in the merge train.
 
 The recommended mode depends on the use case and individual constraints:
 - `no-update` if you must keep the original commits intact, such as carrying signed commits or merging a branch containing tags (like a release branch)
@@ -24,7 +24,7 @@ If a PR needs to be merged quickly, you can use the `priority:high` label to ass
 
 ## Linear history
 
-We attempt to keep a non overlapping "merge linear" history, and checks will enforce this. Unlike Github's strict linear history which does not allow merge commits at all, we allow a single merge commit for landing a rebased PR. That allows keeping small individual commits grouped in a larger atomic change to the target branch, while avoiding unrelated overlapping changes.
+We attempt to keep a [non overlapping "merge linear" history](https://github.com/Agoric/agoric-sdk/wiki/Tidy-Commit-History), and checks will enforce this. Unlike Github's strict linear history which does not allow merge commits at all, we allow a single merge commit for landing an up-to-date PR. That allows keeping small individual commits grouped in a larger atomic change to the target branch, while avoiding unrelated overlapping changes.
 
 If for some reason you need to allow a merge commit inside your PR, you can apply the `bypass:linear-history` label to your PR. This label only has an effect on PRs merged manually or through `automerge:no-update`.
 
@@ -34,11 +34,20 @@ Note: this label will also bypass the check for the absence of any `fixup!` or `
 
 If for some reason the PR cannot be merged through Mergify, for example it contains some mergify config changes, the label `bypass:automerge` can be applied to the PR. It will satisfy the required check for an automerge strategy to be chosen, and allow the PR to be merged using the GitHub "Merge" UI button.
 
-# CI and Mergify process
+# Pull Requests, CI and Mergify process
+
+## Review process
 
 All GitHub actions (CI jobs) run on a simulated merge of the PR branch onto the target branch. If there are merge conflicts, the actions do not run, and merge conflicts must first be manually resolved (e.g. merge the target branch locally into the PR branch, resolve conflicts, and push the branch).
 
+During the PR review process (once the PR is no longer draft and reviewers are assigned), there is usually no need to keep the branch up-to-date with the target (CI checks run on a simulated merge). If for some reason the PR must be updated while reviews are in progress, favor updating the branch by merging the target into the PR branch. GitHub UI can elide merge commits making it obvious where changes occurred.
+
+Avoid rebasing the PR while reviews are in progress as it makes it very difficult to understand what changes happen during a force-push, and GitHub can lose track of where PR comments belong. If you must rebase the PR while reviews are in progress, coordinate with reviewers first. Prefer first updating the PR branch with a merge of the target branch, then rebase the branch onto that merged commit so that the force-push of the rebase introduces no changes.
+
+## Merge process
+
 Once all conditions are satisfied, aka once the PR is approved and all required status checks pass, Mergify will add the PR to the merge queue.
+One of the required checks is that a merge strategy is chosen, i.e. an `automerge:*` label is applied. This means that until the label is applied, the GitHub UI will show that some checks are pending, and that the PR cannot be merged. This is to avoid triggering a manual merge by mistake.
 
 Once the PR is at the top of the merge queue, Mergify will update the PR according to the merge mode (rebase or merge), re-run required checks if needed, run integration tests, then merge the PR following the mode requested (squash or merge).
 
