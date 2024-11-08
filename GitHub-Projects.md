@@ -8,6 +8,8 @@
 | **Effort** | The effort needed to complete this item, in number of days expected. Estimated by assignee and their peers. Range 0.5 - 5.0|
 | **Delivery Estimate** | used in project management to generate reports, forecasted from Effort estimates and backlog (optional, dates for open issues never in the past) |
 | **Sprint** | when a team has committed to deliver it (set in sprint kickoff) |
+| **Validation** | Information of how we plan to validate this ticket prior to mainnet deployment. Including info on specific needs such as test nets, oracles, volume transactions etc. Information here will be compiled into an Upgrade validation approach. Required for all tickets needing validation and required prior to being considered code complete.  |
+
 
 Dependencies between issues are expressed in a Tasklist named "Dependencies"
 <br> 
