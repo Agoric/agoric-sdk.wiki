@@ -12,7 +12,6 @@ This guide provides an overview of key components in the [exo](https://endojs.gi
 - unique value store, similar to native `Set`
 - Can live on its own or referenced by other exos in the same lexical scope
 
-
 ### zone.exo()
 - Creates an exo object with methods
 -   _The exo object itself is Passable, not its individual methods_
@@ -50,5 +49,8 @@ All exo state needs to be **Passable**
 ### Synchronous Prelude
 - In a previous version of this post, "synchronous prelude" was conflated with "prepare in first crank". Synchronous prelude refers to code that's called before the first `await` in a function, and is used to explain `await` safety rules.
 - `await null` is used in the top-level of functions that rely on synchronous calls before the first `await`, to ensure an empty stack. Without this, there is no guarantee that the synchronous calls happen promptly.
+
+
+
 
 Originally posted in discussions: https://github.com/Agoric/agoric-sdk/discussions/9651
