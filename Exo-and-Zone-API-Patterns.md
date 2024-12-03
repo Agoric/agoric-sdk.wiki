@@ -1,6 +1,6 @@
 # Agoric Zone API Quick Guide
 
-This guide provides an overview of key components in the [exo](https://endojs.github.io/endo/modules/_endo_exo.html) API. Please note that this guide may contain simplifications, and you should refer to the official documentation for complete information.
+This guide provides an overview of key components in the [exo](https://endojs.github.io/endo/modules/_endo_exo.html) API. Please note that this guide may contain simplifications, and you should refer to the official documentation for complete information. e.g., here's [SwingSet on Vat Upgrade](https://github.com/Agoric/agoric-sdk/blob/master/packages/SwingSet/docs/vat-upgrade.md#zone-api).
 
 ## Key Components
 
