@@ -13,3 +13,9 @@ At a turn boundary, state may change, invalidating preconditions.
 **The commit operation must be atomic.** `try / catch` can be used to make an atomic
 operation out of multiple steps: in the `catch`, **abort the vat** so that the
 partially committed state is not observable. **Death before confusion!**
+
+See also:
+ - [What if a contract dies when it is holding assets? · #5469](https://github.com/Agoric/agoric-sdk/discussions/5469)
+ - [ability to terminate an incarnation without terminating the contract #10684](https://github.com/Agoric/agoric-sdk/issues/10684)
+
+
