@@ -3,6 +3,7 @@ In brief:
  - exported functions should only depend on their arguments. I/O, clocks, random number generators and such should be injected. ([#2160](https://github.com/Agoric/agoric-sdk/issues/2160))
    - default args that the caller can override provide a transitional approach ([#10038](https://github.com/Agoric/agoric-sdk/issues/10038))
    - modules should **not** export powerful objects (for example, objects that close over `fs` or `process.env`)
+   - static mutable state should be avoided
 
  - program scripts are indicated with `#!/usr/bin/env node` at the top (and +x file permissions). They are free to import all the authority they need and then delegate it.
 
